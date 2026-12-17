@@ -1,43 +1,45 @@
-# Plot My Learning — Public Edition (Foundation to Year 10)
+# Plot My Learning
 
-**From where you are to where you want to go.**
+**A free, offline learning planner for families: from where your child is to where they want to go.**
 
-Plot My Learning is a free learning planner for families, especially homeschooling families.
-Choose your child's current level and something they would like to learn. The planner suggests
-the earlier topics to cover first, step by step, and lets you save the path as a Word or PDF file.
+![Plot My Learning home page](docs/screenshots/home.png)
+
+Choose your child's current level and something they would like to learn. Plot My Learning suggests the earlier topics to cover first, step by step, and lets you save the path as a Word or PDF file.
+
+![A suggested learning path for electrical circuits, starting from Year 2](docs/screenshots/learning-path.png)
 
 - 2,445 topics from the **Australian Curriculum, Version 9.0, Foundation to Year 10**
-- Search in plain words (for example “adding fractions” or “water cycle”), with help for small spelling mistakes
+- Search in plain words, such as “adding fractions” or “water cycle”, with help for small spelling mistakes
 - A rotating 3D map of topics, coloured by subject
-- Save your path as **Word** or **PDF**
+- Save a path as **Word** or **PDF**
 - Works **completely offline**. No account, no sign-in, no payment, no tracking. Nothing you type leaves your computer.
 
-## Download and open
+## Download and use in 3 steps
 
-1. Go to the **Releases** page of this repository and download `PlotMyLearning-6.7-Public.html`.
-2. Open it:
-   - **Windows:** double-click the file. It opens in Edge, Chrome or Firefox.
-   - **Mac:** double-click the file. It opens in Safari or Chrome. (If it opens in another app, right-click → Open With → Safari.)
-   - **iPad / phone:** save the file to Files, then tap it.
-3. Pick a level, type what your child wants to learn, and choose a topic.
+1. **Download.** Open the [Releases](../../releases) page and download `PlotMyLearning-6.7-Public.html` (or the `.zip`, then unzip it).
+2. **Double-click the file.**
+   - **Windows:** it opens in Edge, Chrome or Firefox.
+   - **Mac:** it opens in Safari or Chrome. If it opens in another app, right-click the file, choose **Open With**, then **Safari**.
+3. **Use it.** Pick a level, type what your child wants to learn, choose a topic, and look at the suggested steps. Use **Save path** to download the path as Word or PDF.
 
-The file is about 5 MB and needs no internet connection after download.
+The file is about 5 MB. After downloading, it does not need the internet.
 
 ## Please keep in mind
 
-- **Years Foundation to 10 only.** Senior years (11–12) are not included in this edition.
-- **This is not an official curriculum tool.** It is not made, checked or endorsed by ACARA or any education authority.
-- **Paths are suggestions.** Most links between topics were generated from school level and subject similarity and have not been checked one by one by a teacher. Use your own judgement, and your child's teacher's if they have one.
+- **Foundation to Year 10 only.** Senior years (11–12) are not included.
+- **Not official.** Plot My Learning is not made, checked or endorsed by ACARA or any education authority.
+- **Paths are suggestions.** Most links between topics were generated from school level and subject similarity and have not been checked one by one by a teacher. Use your own judgement.
 - A grade is only a starting estimate. It never stops you choosing a harder goal.
 
-## Feedback
+## Send feedback
 
-**Send feedback:** wzsgrant-asncta+feedback@mail.grokbot.com
+Email: **wzsgrant-asncta+feedback@mail.grokbot.com**
 
-The Feedback button opens an email to this address in your email app, already filled in. If you have no
-email app, use the Copy button and send it yourself. Nothing is sent automatically.
-If you report a problem on GitHub, **please do not include your child's name, age, school
-or any other personal details.**
+In the app, the **Feedback** button opens an email to this address with the details filled in. If your computer has no email app, use **Copy feedback** and send it yourself. Nothing is sent automatically. You can also open an [Issue](../../issues) here on GitHub.
+
+**Please do not include your child's name, age, school or any other personal details.**
+
+Want to help improve it? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## For developers
 
@@ -46,17 +48,19 @@ You need Python 3 and Node.js. No packages to install.
 ```sh
 python3 tools/build.py            # builds release/PlotMyLearning-6.7-Public.html
 sh tests/run-all.sh               # builds into a temporary folder and runs all offline tests
-python3 tests/browser_test.py release/PlotMyLearning-6.7-Public.html   # optional, needs Playwright
+python3 tests/browser_test.py release/PlotMyLearning-6.7-Public.html    # optional, needs Playwright
+python3 tests/feedback_test.py release/PlotMyLearning-6.7-Public.html   # optional, needs Playwright
 ```
 
 - `src/` — the app (HTML, CSS and JavaScript).
 - `data/curriculum.sql` — all curriculum data as plain SQL text.
 - `tools/` — build script, route reference (`route.py`) and link builders (`link.py`, `map.py`).
 - `tests/` — offline tests.
+- `docs/screenshots/` — screenshots used in this README.
 
 ## Licence
 
-- Program code: MIT — see [LICENSE](LICENSE).
-- Curriculum content: © ACARA, CC BY 4.0, modified — see [DATA-LICENSE.md](DATA-LICENSE.md) for the full attribution.
+- **Program code:** MIT Licence — see [LICENSE](LICENSE).
+- **Curriculum content:** © Australian Curriculum, Assessment and Reporting Authority (ACARA), licensed under CC BY 4.0 and modified — see [DATA-LICENSE.md](DATA-LICENSE.md) for the full attribution.
 
 ACARA does not endorse this product.
