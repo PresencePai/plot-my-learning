@@ -28,7 +28,7 @@ Please keep changes small and focused. Do not add curriculum content from other 
 
 ## Who reviews
 
-The project owner reviews issues and pull requests and decides what is included. Learning-path suggestions are checked with a teacher's eye where possible. Not every suggestion can be accepted, but all of them are read.
+The project owner reviews issues and pull requests and decides what is included. Learning-path suggestions are checked with a teacher's eye where possible. Not every suggestion can be accepted.
 
 ## Licence of contributions
 

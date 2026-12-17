@@ -41,3 +41,6 @@ footer #stats:empty{display:none}
 @media(max-height:345px){#family:has(#pathBar:not([hidden])) #fields label{display:none}#fields{display:grid;grid-template-columns:36% minmax(0,1fr);gap:5px}#fields label{display:none}#pathBar .line{gap:3px}}
 
 #inside .rich p,#inside .rich div{margin:10px 0 16px}#inside .auslan-line{font-weight:600;letter-spacing:.02em;margin:4px 0}#inside .auslan{font-weight:600}
+
+#fields .intro{color:#506660;font-size:clamp(15px,1.15vw,18px);line-height:1.5;max-width:520px;margin:0 0 8px}#fields .intro.free{color:var(--jade);font-weight:600;margin:0 0 14px}
+@media(max-height:730px){#fields .intro{font-size:14px;margin-bottom:4px}#fields .intro.free{margin-bottom:6px}}

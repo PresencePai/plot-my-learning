@@ -1,18 +1,22 @@
 # Plot My Learning
 
-**A free, offline learning planner for families: from where your child is to where they want to go.**
+**From where you are to where you want to go.**
+
+Choose your child's current level and what they'd like to learn. Plot My Learning maps out a suggested path between the two.
+
+**Free. Offline. No account required.**
 
 ![Plot My Learning home page](docs/screenshots/home.png)
 
-Choose your child's current level and something they would like to learn. Plot My Learning suggests the earlier topics to cover first, step by step, and lets you save the path as a Word or PDF file.
+You can save the suggested path as a Word or PDF file.
 
 ![A suggested learning path for electrical circuits, starting from Year 2](docs/screenshots/learning-path.png)
 
 - 2,445 topics from the **Australian Curriculum, Version 9.0, Foundation to Year 10**
-- Search in plain words, such as “adding fractions” or “water cycle”, with help for small spelling mistakes
+- Search using everyday language, such as “adding fractions” or “water cycle”, even with minor spelling mistakes
 - A rotating 3D map of topics, coloured by subject
 - Save a path as **Word** or **PDF**
-- Works **completely offline**. No account, no sign-in, no payment, no tracking. Nothing you type leaves your computer.
+- Works **completely offline**. No account, no sign-in, no payment, no tracking. Your learning data stays on your device. Feedback is only sent if you choose to send it.
 
 ## Download and use in 3 steps
 
@@ -24,11 +28,11 @@ Choose your child's current level and something they would like to learn. Plot M
 
 The file is about 5 MB. After downloading, it does not need the internet.
 
-## Please keep in mind
+## Good to know
 
 - **Foundation to Year 10 only.** Senior years (11–12) are not included.
 - **Not official.** Plot My Learning is not made, checked or endorsed by ACARA or any education authority.
-- **Paths are suggestions.** Most links between topics were generated from school level and subject similarity and have not been checked one by one by a teacher. Use your own judgement.
+- **Paths are suggestions.** Most links between topics were generated from school level and subject similarity and have not been checked one by one by a teacher. Adapt the suggested path to your child's needs.
 - A grade is only a starting estimate. It never stops you choosing a harder goal.
 
 ## Send feedback

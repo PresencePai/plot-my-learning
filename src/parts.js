@@ -58,7 +58,7 @@ function feedback(){
  let f=el('form'),rating=el('select'),note=el('textarea'),msg=el('p','','muted'),submit=el('button','Send feedback','primary'),extra=el('div');
  const topic=mode==='path'&&goal?goal:null;
  for(let x of ['Helpful','Confusing','Missing a step'])rating.append(new Option(x,x));rating.setAttribute('aria-label','Experience');note.maxLength=800;note.placeholder='What worked? What should we change?';note.setAttribute('aria-label','Your feedback');
- f.append(el('h3','Help improve the atlas'),el('p','Send feedback opens an email to '+FEEDBACK_EMAIL+' in your email app. Nothing is sent until you press Send there. Leave out names and contact details.'),rating,note,submit,msg,extra);
+ f.append(el('h3','Help improve Plot My Learning'),el('p','Send feedback opens an email to '+FEEDBACK_EMAIL+' in your email app. Nothing is sent until you press Send there. Leave out names and contact details.'),rating,note,submit,msg,extra);
  f.onsubmit=e=>{
   e.preventDefault();
   const name=i=>D[i][3]+' \u2013 '+title(i),gradeText=level.options[level.selectedIndex]?.textContent||'Not sure yet';
