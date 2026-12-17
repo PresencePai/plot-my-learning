@@ -1,0 +1,21 @@
+<header><button class="brand" id="home"><svg width="37" height="37" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" transform="rotate(-32)"><ellipse cx="20" cy="20" rx="17" ry="9"/><ellipse cx="20" cy="20" rx="9" ry="17"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg>Plot My Learning</button>
+<button id="feedback">Feedback</button></header>
+<main id="intro">
+<section id="family">
+<div id="fields">
+<h1>From where you are<br><em>to where you want to go.</em></h1>
+<label for="level">What level is your child working at?</label>
+<select id="level"><option value="">Not sure yet</option><option value="0">Foundation (Kindergarten / Prep)</option></select>
+<label for="q">What would they like to learn?</label>
+<form id="search"><input id="q" type="search" placeholder="Try fractions, gravity or the water cycle" autocomplete="off" disabled><button id="go" aria-label="Search" disabled>→</button></form>
+</div>
+<div id="pathBar" hidden></div>
+<div id="flow" tabindex="0" role="region" aria-label="Topics and learning steps">
+<div id="hits" hidden></div>
+<div id="quick"></div>
+<div id="result" aria-live="polite"><p>Loading topics…</p></div>
+</div>
+</section>
+<div id="scene"><div id="maptitle"></div><canvas id="world" aria-label="3D topic map. Drag to rotate · Tap a dot or use the subject buttons."></canvas><div id="labels"></div><div id="tools"><span>Drag to rotate</span><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="reset" aria-label="Reset map">↺</button></div></div>
+</main><footer><button id="about">About this curriculum</button><span id="stats"></span></footer>
+<dialog id="panel"><button id="close" aria-label="Close">×</button><div id="inside"></div></dialog>

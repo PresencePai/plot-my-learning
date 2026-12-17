@@ -1,0 +1,7 @@
+release/
+__pycache__/
+*.pyc
+*.sqlite
+*.docx
+*.pdf
+.DS_Store
