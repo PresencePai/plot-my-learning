@@ -103,3 +103,35 @@ footer #stats:empty{display:none}
 .glass.compact .glass-pill{margin-top:7px;padding:4px 10px;font-size:12px}
 .glass.compact .glass-examples{margin-top:8px;padding-top:6px}
 .glass.compact .glass-close{width:24px;height:24px;font-size:16px}
+
+/* Hex globe: pale glass on a quiet navy field. Subject names sit on the ball. */
+#scene{background:radial-gradient(ellipse at 50% 42%, #2e384a 0%, #1a2230 52%, #10161f 100%)}
+#tools{z-index:8}
+#labels{z-index:4}
+#labels button.region{background:transparent;border:0;box-shadow:none;color:rgba(36,44,58,.8);font-weight:560;letter-spacing:.01em;padding:2px 4px;font-size:15px;text-shadow:0 1px 0 rgba(255,255,255,.55),0 0 10px rgba(255,255,255,.35)}
+#labels button.region:hover{color:rgba(20,28,40,.95);text-decoration:none;border-color:transparent}
+@media(max-width:840px){#labels button.region{font-size:12px;padding:1px 3px}}
+
+/* Topic text drawn inside a hexagon, not in a floating card. */
+.glass.in-hex{z-index:6;color:#2c3140;border:0;border-radius:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.72);opacity:1;transform:none;transition:none;overflow:hidden;
+ -webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%)}
+.glass.in-hex::before{background:linear-gradient(180deg,rgba(255,255,255,.34),rgba(255,255,255,0));height:34%;border-radius:0}
+.glass.in-hex .glass-head{padding:2px 2px 4px 0}
+.glass.in-hex .glass-body{padding:0 2px 6px 0;min-height:0;flex:1}
+.glass.in-hex .glass-foot{padding:8px 0 0}
+.glass.in-hex h3{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:650;color:#243044;letter-spacing:-.02em;font-size:1.35em;line-height:1.2;margin:0 0 .35em}
+.glass.in-hex.long-title h3{font-size:1.05em;line-height:1.28}
+.glass.in-hex .glass-subject{color:#6d6280!important;text-transform:none;letter-spacing:.01em;font-weight:500;font-size:.78em}
+.glass.in-hex .glass-code{color:#8a8196;border-color:rgba(70,60,90,.16);background:rgba(255,255,255,.42);font-size:.72em}
+.glass.in-hex .glass-desc,.glass.in-hex .glass-desc .rich,.glass.in-hex .glass-desc p,.glass.in-hex .glass-example,.glass.in-hex .glass-example .rich,.glass.in-hex .glass-example p,.glass.in-hex .rich,.glass.in-hex .rich p,.glass.in-hex .rich div,.glass.in-hex .rich li{color:#3c4352;font-size:.92em}
+.glass.in-hex .glass-label{color:#7a7288;font-size:.68em;letter-spacing:.08em}
+.glass.in-hex .glass-example small{color:#8a8196}
+.glass.in-hex .glass-close{width:22px;height:22px;font-size:15px;color:#3d4554;background:rgba(255,255,255,.45);border-color:rgba(255,255,255,.8)}
+.glass.in-hex .glass-close:hover{background:rgba(255,255,255,.72);color:#243044}
+.glass.in-hex .glass-pill{color:#3d4554;background:rgba(255,255,255,.55);border-color:rgba(255,255,255,.85);font-size:.86em}
+.glass.in-hex .glass-pill:hover{background:rgba(255,255,255,.82);color:#243044}
+.glass.in-hex .glass-goal{color:#243044;background:rgba(255,255,255,.78);border-color:rgba(255,255,255,.95);box-shadow:none;font-size:.95em}
+.glass.in-hex .glass-goal:hover{color:#243044;filter:none;background:#fff}
+.glass.in-hex button:hover{color:#243044;text-decoration:none}
+.glass.in-hex .glass-body{scrollbar-color:rgba(60,50,80,.35) transparent}
+.glass.in-hex .glass-body::-webkit-scrollbar-thumb{background:rgba(60,50,80,.35)}
