@@ -1,9 +1,15 @@
+const AI_TIP='Tip: This is raw curriculum material. Share it with your AI to break down each topic, explain it at your child\u2019s level, and generate tailored examples or practice materials.';
+// Plain text for exports: strip formatting tags, decode entities, normalise spaces, then render \\( ... \\) maths as plain text.
+function exportDecode(s){return s.replace(/&#(\d+);|&#x([0-9a-f]+);|&[a-z]+;/gi,(m,d,h)=>{const named={'&nbsp;':' ','&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'",'&apos;':"'"};let n=d?+d:h?parseInt(h,16):0;if(n)return n>0&&n<=0x10ffff?String.fromCodePoint(n):m;return named[m.toLowerCase()]??m})}
+function exportText(s){return mathText(exportDecode(String(s||'').replace(/<br\s*\/?>/gi,' ').replace(/<\/?p\b[^<>]*>/gi,' ').replace(/<[^<>]*>/g,'')).replace(/\s+/g,' ').trim())}
 function makePlan(){
- const rows=[['title','Learning path']];
+ const rows=[['title','Learning path'],['tip',AI_TIP]];
  if(startValue!=='')rows.push(['p',startLabel()]);
  routeIDs.forEach((i,k)=>{
   const [topic,course,level,reference]=D[i];
-  rows.push(['sub',(k+1)+'. '+course+' · '+level+(i===goal?' · Goal':'')],['p',mathText(topic)])
+  rows.push(['sub',(k+1)+'. '+course+' · '+level+(reference?' · '+reference:'')+(i===goal?' · Goal':'')],['p',mathText(topic)]);
+  const ex=(T[i]||[]).map(r=>exportText(r[2])).filter(Boolean);
+  if(ex.length){rows.push(['h2','Examples / elaborations:']);ex.forEach(t=>rows.push(['li','•  '+t]))}
  });
  if(routeIDs.length)rows.push(['ref','Topics: © ACARA 2010 to present, Australian Curriculum V9, CC BY 4.0, modified. Suggested path by Plot My Learning. Not endorsed by ACARA.']);
  return rows
@@ -22,7 +28,11 @@ function zipFiles(files){
 }
 function word(rows){
  const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
- let doc=rows.map(([tag,s])=>{let bold=['title','h','sub'].includes(tag),size={title:42,h:30,sub:24,ref:18,p:22}[tag];return '<w:p><w:pPr>'+(bold?'<w:keepNext/>':'')+'<w:spacing w:before="'+(bold?200:0)+'" w:after="110"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>'+(bold?'<w:b/>':'')+'<w:color w:val="'+(bold?'116353':tag==='ref'?'526D76':'21353D')+'"/><w:sz w:val="'+size+'"/></w:rPr><w:t>'+escape(s)+'</w:t></w:r></w:p>'}).join('');
+ let doc=rows.map(([tag,s])=>{let bold=['title','h','sub'].includes(tag),size={title:42,h:30,sub:24,h2:21,tip:21,li:21,ref:18,p:22}[tag]||22;
+  let ppr=(bold?'<w:keepNext/>':'')+(tag==='h2'?'<w:keepNext/>':'')+'<w:spacing w:before="'+(bold?200:tag==='h2'?80:tag==='tip'?60:0)+'" w:after="'+(tag==='li'?60:tag==='tip'?160:110)+'"/>'+(tag==='li'?'<w:ind w:left="420" w:hanging="300"/>':'')+(tag==='tip'?'<w:shd w:val="clear" w:color="auto" w:fill="EAF3EE"/><w:ind w:left="120" w:right="120"/>':'');
+  let rpr='<w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>'+(bold||tag==='h2'?'<w:b/>':'')+(tag==='tip'?'<w:i/>':'')+'<w:color w:val="'+(bold||tag==='h2'?'116353':tag==='ref'||tag==='tip'?'526D76':'21353D')+'"/><w:sz w:val="'+size+'"/>';
+  return '<w:p><w:pPr>'+ppr+'</w:pPr><w:r><w:rPr>'+rpr+'</w:rPr><w:t xml:space="preserve">'+escape(s)+'</w:t></w:r></w:p>'}).join('');
+
  return zipFiles({'[Content_Types].xml':'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>','_rels/.rels':'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>','word/document.xml':'<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+doc+'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1100" w:bottom="1100" w:left="1100" w:right="1100"/></w:sectPr></w:body></w:document>'})
 }
 function makePDF(rows){
@@ -33,13 +43,20 @@ function makePDF(rows){
  pages.push(atob(c.toDataURL('image/jpeg',.94).split(',')[1]))}
  page();
  for(let [tag,text] of rows){
-  let bold=['h','title','sub'].includes(tag),size={h:36,title:52,sub:29,p:27,ref:21}[tag],h=Math.ceil(size*1.4);
-  if(y+(bold?170:h)>1620){finish();page()}
-  y+=bold?23:8;
-  const font=(bold?'bold ':'')+size+'px Arial, sans-serif';
+  let bold=['h','title','sub'].includes(tag),size={h:36,title:52,sub:29,h2:25,tip:25,li:25,ref:21,p:27}[tag]||27,h=Math.ceil(size*1.4);
+  const indent=tag==='li'?34:tag==='tip'?18:0,right=tag==='tip'?18:0,width=1050-indent-right;
+  if(y+(bold||tag==='h2'?170:h)>1620){finish();page()}
+  y+=bold?23:tag==='h2'?10:8;
+  const font=(bold||tag==='h2'?'bold ':'')+(tag==='tip'?'italic ':'')+size+'px Arial, sans-serif';
   ctx.font=font;
-  function line(t){if(y+h>1620){finish();page()}ctx.font=font;ctx.fillStyle=bold?'#116353':tag==='ref'?'#53716b':'#182f2c';ctx.fillText(t,95,y,1050);y+=h}
-  let s='';for(let w of text.split(/\s+/)){let next=s?s+' '+w:w;if(s&&ctx.measureText(next).width>1050){line(s);s=w}else s=next}if(s)line(s)
+  const lines=[];let s='';for(let w of text.split(/\s+/)){let next=s?s+' '+w:w;if(s&&ctx.measureText(next).width>width){lines.push(s);s=w}else s=next}if(s)lines.push(s);
+  if(tag==='tip'){let top=y-size-6;ctx.fillStyle='#eaf3ee';ctx.fillRect(85,top,1070,lines.length*h+16)}
+  for(let [n,t] of lines.entries()){
+   if(y+h>1620){finish();page();if(tag==='tip'){ctx.fillStyle='#eaf3ee';ctx.fillRect(85,y-size-6,1070,(lines.length-n)*h+16)}}
+   ctx.font=font;ctx.fillStyle=bold||tag==='h2'?'#116353':tag==='ref'||tag==='tip'?'#53716b':'#182f2c';
+   ctx.fillText(t,95+indent-(tag==='li'&&n===0?0:0)+(tag==='li'&&n>0?30:0),y,width);y+=h
+  }
+  if(tag==='tip')y+=12
  }
  finish();
  let pdf='%PDF-1.4\n',offset=[0];

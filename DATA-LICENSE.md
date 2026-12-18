@@ -5,7 +5,7 @@ repository and in the released app is licensed separately, as described below.
 
 ## What the data is
 
-`data/curriculum.sql` (and the copy embedded in `PlotMyLearning-6.7-Public.html`) contains:
+`data/curriculum.sql` (and the copy embedded in `PlotMyLearning-6.8-Public.html`) contains:
 
 | Part | Source | Licence |
 |---|---|---|

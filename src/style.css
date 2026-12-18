@@ -3,7 +3,7 @@
 @media(max-width:840px){#intro,.grid{grid-template-columns:100%;gap:15px}#intro{padding:45px 0 30px}.copy{padding:0}h1{font-size:clamp(40px,8.9vw,64px);margin:18px 0}.copy p{margin-bottom:20px}#scene{height:min(100vw,560px);min-height:340px;margin:0 auto;width:min(100%,620px)}header{height:74px}button.brand{font-size:20px;gap:4px}.brand svg{width:28px}nav{gap:12px;font-size:13px}#feedback{padding:6px 10px}#atlas{display:none}.grid{padding-top:0}.card,dialog{padding:18px}#labels button{padding:5px 7px;font-size:11px;gap:4px}footer{font-size:12px}#box{max-width:none}#tools{bottom:-11px}.pill{font-size:13px}#quick{gap:5px}#search{padding:7px 7px 7px 12px;gap:8px}}
 @media(max-width:410px){button.brand{font-size:17px}#feedback{padding:5px 7px}header{width:94%}nav{gap:8px}#labels button{font-size:10px}#quick .pill{padding:6px 9px}h1{font-size:10vw}}
 @media print{header,footer,.bar,.actions,details,dialog,button.primary,#quick{display:none!important}.grid{display:block}.row{break-inside:avoid}.card{border:0}.done{display:none}}
-.tip{position:absolute;pointer-events:none;width:240px;background:#fff;padding:12px;font-size:13px;border:1px solid #cadad0;border-radius:12px;box-shadow:0 8px 30px #243f321a}.tip div{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}#tools span{font-size:12px}@media(max-width:365px){#tools span{font-size:10px}}
+#tools span{font-size:12px}@media(max-width:365px){#tools span{font-size:10px}}
 #scene{background:radial-gradient(ellipse at 49% 50%,#112f44,#061626 77%);border-radius:30px;box-shadow:0 22px 46px -28px #07293e99;overflow:hidden;isolation:isolate;width:100%;height:min(73vh,51vw,750px);min-height:480px}#intro{grid-template-columns:44% 54%;gap:2%}.copy{padding:0}h1{font-size:clamp(38px,4.52vw,72px);line-height:1.065;margin-right:0}#maptitle{position:absolute;top:21px;left:0;width:100%;text-align:center;font-size:10px;color:#a5c5d7;font-weight:600;letter-spacing:2px;pointer-events:none}#tools{bottom:14px}#tools span{color:#b3c8d8}#tools button{background:#132c40;color:#e0f8ff;border-color:#345165}#labels button{background:#0b2133ed;color:#effaff;border:1px solid #436175;font-size:13px;box-shadow:0 5px 14px #03152566}#labels .dot{box-shadow:0 0 8px var(--lit)}#labels button:hover{border-color:var(--lit)}#planner{max-height:78svh;overflow:auto;padding-right:14px;scrollbar-width:thin}#planner .bar{padding:0 0 12px}#planner h2{font-size:30px;margin:8px 0}#planner h2.long{font-size:21px;line-height:1.28}.startbox{padding:16px;border-radius:16px;background:#e5f0ea}.options{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}.options button{padding:6px 12px;font-size:14px;border:1px solid #b9d4c6;border-radius:12px;background:white}.options .chosen{background:#115947;color:white}.startbox select{width:100%;font-size:15px}.time{display:flex;gap:12px}.time label{display:block;flex:1;min-width:0}.time input{display:block;width:100%;margin-top:8px}#planner .actions{margin:12px 0}#planner .card{margin-top:14px;padding:18px}#planner h3{margin:8px 0 14px}#planner .row{font-size:15px}#planner button.primary{font-size:15px}#planner .row:hover{background:#e1f6ed}
 @media(max-width:840px){#intro{grid-template-columns:100%;gap:22px;padding:26px 0}#scene{min-height:335px;height:min(104vw,560px);max-width:600px}#labels button{font-size:10px;padding:4px 7px}#tools{bottom:7px}#maptitle{top:11px;font-size:9px}.planning #scene{grid-row:1;position:sticky;top:0;height:33svh;min-height:235px;z-index:4}.planning #tools span{display:none}.planning #tools{left:auto;right:9px;transform:none;flex-direction:column}.planning #tools button{width:29px;height:29px}#planner{max-height:none;overflow:visible;padding:0}h1{font-size:clamp(35px,9.3vw,55px)}.time label{font-size:12px}}
 @media print{#scene,#planner .bar,#planner .actions,.startbox button,.startbox select,#planner label,progress{display:none!important}#intro{display:block}#planner{max-height:none;overflow:visible}#planner .row{break-inside:avoid}}
@@ -44,3 +44,62 @@ footer #stats:empty{display:none}
 
 #fields .intro{color:#506660;font-size:clamp(15px,1.15vw,18px);line-height:1.5;max-width:520px;margin:0 0 8px}#fields .intro.free{color:var(--jade);font-weight:600;margin:0 0 14px}
 @media(max-height:730px){#fields .intro{font-size:14px;margin-bottom:4px}#fields .intro.free{margin-bottom:6px}}
+
+/* Frosted-glass topic card on the 3D map */
+.glass{position:absolute;z-index:6;display:flex;flex-direction:column;width:min(366px,calc(100% - 24px));max-height:min(60vh,430px);border-radius:20px;color:#eef8ff;overflow:hidden;
+ background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.04) 38%,rgba(9,26,42,.42)),rgba(10,28,44,.52);
+ -webkit-backdrop-filter:blur(22px) saturate(185%);backdrop-filter:blur(22px) saturate(185%);
+ border:1px solid rgba(255,255,255,.24);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 0 0 .5px rgba(255,255,255,.06),0 18px 44px rgba(0,6,16,.48),0 2px 8px rgba(0,6,16,.3);
+ opacity:0;transform:translateY(10px) scale(.92);transform-origin:50% 60%;
+ transition:opacity .2s ease,transform .2s ease;overscroll-behavior:contain;touch-action:pan-y;font-size:14.5px;line-height:1.5}
+.glass[hidden]{display:none}
+.glass.in{opacity:1;transform:none;transition:opacity .24s cubic-bezier(.2,.9,.25,1.05),transform .24s cubic-bezier(.2,.9,.25,1.05)}
+.glass.closing{opacity:0;transform:translateY(6px) scale(.96)}
+.glass::before{content:'';position:absolute;inset:0 0 auto 0;height:46%;border-radius:20px 20px 0 0;background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,0));pointer-events:none}
+.glass-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 14px 6px 18px}
+.glass-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+.glass-subject{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.glass-code{font-size:11px;color:#9fbdd0;letter-spacing:.03em;padding:1px 7px;border-radius:20px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06)}
+.glass-close{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.10);color:#f2fbff;font-size:18px;line-height:1;display:grid;place-items:center;padding:0}
+.glass-close:hover{background:rgba(255,255,255,.2)}
+.glass-body{position:relative;overflow-y:auto;overscroll-behavior:contain;padding:2px 18px 12px;min-height:0;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.32) transparent}
+.glass-body::-webkit-scrollbar{width:6px}.glass-body::-webkit-scrollbar-thumb{background:rgba(255,255,255,.3);border-radius:6px}.glass-body::-webkit-scrollbar-track{background:transparent}
+.glass-body:focus-visible{outline:none}
+.glass h3{margin:2px 0 8px;font-size:19px;line-height:1.3;font-weight:650;color:#ffffff;letter-spacing:-.005em}
+.glass-desc,.glass-desc .rich{color:#dcecf6;font-size:14.5px}
+.glass .rich p{margin:0 0 8px}.glass .rich p:last-child{margin-bottom:0}
+.glass-examples{margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.14)}
+.glass-label{font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8fe9d8;margin-bottom:6px}
+.glass-example,.glass .rich{color:#eaf5fb;font-size:14px}
+.glass-example small{display:block;font-size:11px;color:#9fbdd0;margin:8px 0 2px}
+.glass-more{margin-top:4px}
+.glass-pill{margin-top:10px;padding:6px 13px;border-radius:30px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.10);color:#f1fbff;font-size:13px;font-weight:500}
+.glass-pill:hover{background:rgba(255,255,255,.18)}
+.glass-foot{position:relative;padding:10px 18px 14px;border-top:1px solid rgba(255,255,255,.12)}
+.glass-foot[hidden]{display:none}
+.glass-goal{width:100%;padding:10px 16px;border-radius:30px;border:1px solid rgba(160,255,235,.45);background:linear-gradient(180deg,rgba(98,242,209,.92),rgba(52,196,170,.92));color:#04261f;font-weight:650;font-size:14.5px;box-shadow:0 4px 14px rgba(40,200,175,.25)}
+.glass-goal:hover{filter:brightness(1.06)}
+@media(max-width:560px){.glass{border-radius:18px;max-height:min(62%,430px);font-size:14px}.glass h3{font-size:17px}.glass-head{padding:11px 11px 4px 15px}.glass-body{padding:2px 15px 10px}.glass-foot{padding:8px 15px 11px}}
+@media(prefers-reduced-motion:reduce){.glass,.glass.in{transition:opacity .12s linear;transform:none}}
+@media print{.glass{display:none!important}}
+.glass button:hover{color:#ffffff;text-decoration:none}.glass .glass-goal:hover{color:#04261f}
+@media(max-width:840px){.glass{max-height:calc(100% - 20px);font-size:13.5px}.glass-head{padding:9px 10px 3px 14px}.glass h3{font-size:16px;margin:1px 0 5px}.glass-body{padding:1px 14px 8px}.glass-examples{margin-top:8px;padding-top:7px}.glass-foot{padding:7px 14px 9px}.glass-goal{padding:8px 14px;font-size:14px}.glass-pill{margin-top:7px;padding:5px 11px}}
+/* Glass card: override the page-wide p{color:#506660} so description/example text is light on the dark glass */
+.glass .glass-desc,.glass .glass-desc .rich,.glass .glass-desc p,.glass .glass-example,.glass .glass-example .rich,.glass .glass-example p,.glass .rich,.glass .rich p,.glass .rich div,.glass .rich li{color:rgba(235,245,255,.92)}
+.glass .glass-example small,.glass .glass-code{color:rgba(180,215,238,.78)}
+
+/* Glass card scales with zoom (size set by sizeGlass) */
+.glass{transition:opacity .2s ease,transform .2s ease,width .18s ease,max-height .18s ease}
+.glass.compact{border-radius:16px}
+.glass.compact .glass-head{padding:9px 10px 3px 13px}
+.glass.compact .glass-body{padding:1px 13px 8px}
+.glass.compact h3{font-size:15.5px;margin:1px 0 5px}
+.glass.compact .glass-desc,.glass.compact .glass-desc .rich{font-size:12.5px}
+.glass.compact .glass-example,.glass.compact .glass .rich,.glass.compact .rich{font-size:12.5px}
+.glass.compact .glass-subject{font-size:10.5px}
+.glass.compact .glass-foot{padding:7px 13px 9px}
+.glass.compact .glass-goal{padding:7px 12px;font-size:13px}
+.glass.compact .glass-pill{margin-top:7px;padding:4px 10px;font-size:12px}
+.glass.compact .glass-examples{margin-top:8px;padding-top:6px}
+.glass.compact .glass-close{width:24px;height:24px;font-size:16px}

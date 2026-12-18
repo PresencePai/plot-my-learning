@@ -1,6 +1,6 @@
 """Browser test for the offline feedback button (needs Playwright and Chrome).
 
-Usage: python3 tests/feedback_test.py path/to/PlotMyLearning-6.7-Public.html
+Usage: python3 tests/feedback_test.py path/to/PlotMyLearning-6.8-Public.html
 Checks the mailto link (address, subject, encoded body), the fallback copy text, length limits,
 and that no network request is made.
 """
@@ -48,7 +48,7 @@ with sync_playwright() as p:
     ok('address is the feedback inbox', addr == ADDRESS and href.startswith('mailto:' + ADDRESS + '?'), addr)
     ok('subject is clear', subject == '[Plot My Learning feedback] Confusing – Electrical circuits and energy transfer', subject)
     ok('body is URL-encoded', '%20' in href and '%26' in href and '&odd' not in href.split('body=')[1])
-    for label in ['Rating: Confusing', 'Topic: AC9S6U03 – Electrical circuits and energy transfer (ID ', 'Goal: AC9S6U03', 'Path shown: AC9S2I03 > AC9S3U03 > AC9S4U04 > AC9S6U03', 'Grade selected: Grade / Year 2', 'App: Plot My Learning 6.7 Public Edition', 'Note:\n' + note]:
+    for label in ['Rating: Confusing', 'Topic: AC9S6U03 – Electrical circuits and energy transfer (ID ', 'Goal: AC9S6U03', 'Path shown: AC9S2I03 > AC9S3U03 > AC9S4U04 > AC9S6U03', 'Grade selected: Grade / Year 2', 'App: Plot My Learning 6.8 Public Edition', 'Note:\n' + note]:
         ok('body contains: ' + label[:40], label in body)
     ok('fallback shows the address', ADDRESS in pg.inner_text('#inside'))
     pg.click('#inside button:has-text("Copy feedback")'); pg.wait_for_timeout(300)

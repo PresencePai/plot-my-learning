@@ -12,17 +12,17 @@ function wipe(){q.placeholder='Try fractions, gravity or the water cycle';hits.h
 function setURL(){if(!offline)history.replaceState(null,'',location.pathname+(goal?'#topic-'+goal:''))}
 function choose(i,term=''){
  if(!D[i])return;
- wipe();$('panel').close();q.blur();goal=previous=i;mode='path';currentTerm=term;chosenText=mathText(title(i));q.value=chosenText;q.scrollLeft=0;rot=tilt=0;zoom=1;setURL();save();render()
+ wipe();$('panel').close();q.blur();goal=previous=i;mode='path';currentTerm=term;chosenText=mathText(title(i));q.value=chosenText;q.scrollLeft=0;rot=tilt=panX=panY=0;zoom=1;typeof closeGlass==="function"&&closeGlass(true);setURL();save();render()
 }
 function home(){
- wipe();goal=null;mode='home';q.value=chosenText='';setURL();rot=tilt=0;zoom=1;render()
+ wipe();goal=null;mode='home';q.value=chosenText='';setURL();rot=tilt=panX=panY=0;zoom=1;typeof closeGlass==="function"&&closeGlass(true);render()
 }
 function browse(k){subject=k;q.value='';q.placeholder='Search '+names[k].toLowerCase();search()}
 // SEARCH_MODULE
 function search(){
  const query=norm(q.value);
  if(!query&&subject<0){home();return}
- if(mode==='path'){mode='home';rot=tilt=0;zoom=1;draw()}searching=true;$('pathBar').hidden=true;hits.hidden=false;out.hidden=true;$('quick').hidden=true;hits.replaceChildren();flow.scrollTop=0;
+ if(mode==='path'){mode='home';rot=tilt=panX=panY=0;zoom=1;typeof closeGlass==="function"&&closeGlass(true);draw()}searching=true;$('pathBar').hidden=true;hits.hidden=false;out.hidden=true;$('quick').hidden=true;hits.replaceChildren();flow.scrollTop=0;
  const {picks,suggested}=ranked(query,subject,level.value===''?null:+level.value);
  const top=el('div','','line');top.append(el('b',subject>=0?names[subject]:'Choose a topic'),button('Cancel',cancelSearch,'link'));hits.append(top);
  if(suggested)hits.append(el('small','Showing results for “'+suggested+'”'));
@@ -41,7 +41,7 @@ level.onchange=()=>{startKind='grade';startValue=level.value;savePrefs();if(sear
 
 function render(){
  const bar=$('pathBar');bar.replaceChildren();bar.hidden=!goal;
- highlight=null;tip.hidden=true;out.replaceChildren();flow.scrollTop=0;$('quick').hidden=!!goal;
+ highlight=null;out.replaceChildren();flow.scrollTop=0;$('quick').hidden=!!goal;
  if(!goal){
  if(previous)out.append(button('Continue with '+title(previous),()=>choose(previous),'link resume'));
  draw();return

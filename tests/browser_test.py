@@ -1,6 +1,6 @@
 """Optional headless browser test (needs: pip install playwright, plus Chrome or 'playwright install chromium').
 
-Usage: python3 tests/browser_test.py path/to/PlotMyLearning-6.7-Public.html [screenshot-folder]
+Usage: python3 tests/browser_test.py path/to/PlotMyLearning-6.8-Public.html [screenshot-folder]
 Opens the file with all network access blocked and checks the main features.
 """
 import os, sys, zipfile, subprocess, tempfile

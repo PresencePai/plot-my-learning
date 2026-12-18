@@ -10,4 +10,4 @@ node tests/verify.js
 node tests/flow-test.js
 node tests/export-test.js
 python3 tests/check_docx.py "${TMPDIR:-/tmp}/pml-fractions.docx" "${TMPDIR:-/tmp}/pml-circuit.docx"
-echo "All offline tests passed. Built app: $OUT/PlotMyLearning-6.7-Public.html"
+echo "All offline tests passed. Built app: $OUT/PlotMyLearning-6.8-Public.html"

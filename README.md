@@ -20,7 +20,7 @@ You can save the suggested path as a Word or PDF file.
 
 ## Download and use in 3 steps
 
-1. **Download.** Open the [Releases](../../releases) page and download `PlotMyLearning-6.7-Public.html` (or the `.zip`, then unzip it).
+1. **Download.** Open the [Releases](../../releases) page and download `PlotMyLearning-6.8-Public.html` (or the `.zip`, then unzip it).
 2. **Double-click the file.**
    - **Windows:** it opens in Edge, Chrome or Firefox.
    - **Mac:** it opens in Safari or Chrome. If it opens in another app, right-click the file, choose **Open With**, then **Safari**.
@@ -50,10 +50,10 @@ Want to help improve it? See [CONTRIBUTING.md](CONTRIBUTING.md).
 You need Python 3 and Node.js. No packages to install.
 
 ```sh
-python3 tools/build.py            # builds release/PlotMyLearning-6.7-Public.html
+python3 tools/build.py            # builds release/PlotMyLearning-6.8-Public.html
 sh tests/run-all.sh               # builds into a temporary folder and runs all offline tests
-python3 tests/browser_test.py release/PlotMyLearning-6.7-Public.html    # optional, needs Playwright
-python3 tests/feedback_test.py release/PlotMyLearning-6.7-Public.html   # optional, needs Playwright
+python3 tests/browser_test.py release/PlotMyLearning-6.8-Public.html    # optional, needs Playwright
+python3 tests/feedback_test.py release/PlotMyLearning-6.8-Public.html   # optional, needs Playwright
 ```
 
 - `src/` — the app (HTML, CSS and JavaScript).

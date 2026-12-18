@@ -1,14 +1,14 @@
 """Build the offline single-file app from src/ and data/curriculum.sql.
 
 Usage: python3 tools/build.py [output-folder]   (default: release/)
-Writes PlotMyLearning-6.7-Public.html (the download for families) and curriculum.json (used by tests).
+Writes PlotMyLearning-6.8-Public.html (the download for families) and curriculum.json (used by tests).
 """
 import json, sys
 from pathlib import Path
 from db import ROOT
 from route import db, catalog, identify
 
-NAME = 'PlotMyLearning-6.7-Public.html'
+NAME = 'PlotMyLearning-6.8-Public.html'
 SRC = ROOT / 'src'
 OUT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / 'release'
 

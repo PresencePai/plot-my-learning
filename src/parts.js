@@ -52,7 +52,7 @@ function inspect(i,term=''){
 }
 // Feedback goes to this address through the user's own email app (mailto:). Change it here only.
 const FEEDBACK_EMAIL='wzsgrant-asncta+feedback@mail.grokbot.com';
-const APP_VERSION='Plot My Learning 6.7 Public Edition';
+const APP_VERSION='Plot My Learning 6.8 Public Edition';
 const MAILTO_LIMIT=1800;
 function feedback(){
  let f=el('form'),rating=el('select'),note=el('textarea'),msg=el('p','','muted'),submit=el('button','Send feedback','primary'),extra=el('div');
