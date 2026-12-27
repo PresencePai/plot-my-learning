@@ -1,0 +1,780 @@
+"""Foundation Year, Year 1 and Year 2 Mathematics skills, authored bottom-up."""
+from math_skill_lib import block, bridge
+
+# --- Supplementary foundations used across later years ---
+bridge(
+    'PML.MATH.BRIDGE.equals', 1, 'Number',
+    'Read the equals sign as “the same as”',
+    'Understand that the equals sign means both sides of a number sentence have the same value, not just “write the answer”.',
+    '4 + 3 = 7 means the left side and the right side name the same amount.',
+    ['AC9MFN04.2'],
+)
+bridge(
+    'PML.MATH.BRIDGE.missing-number', 1, 'Algebra',
+    'Find a missing number in a simple story',
+    'Find an unknown amount in a joining or take-away story by using part-part-whole thinking.',
+    'There are 9 apples. Some are eaten and 4 remain. How many were eaten?',
+    ['AC9MFN04.1', 'AC9MFN05.4'],
+)
+bridge(
+    'PML.MATH.BRIDGE.number-line', 1, 'Number',
+    'Place numbers on a simple number line',
+    'Locate whole numbers on a marked number line and use the line to see which number is larger.',
+    'On a 0 to 20 line, 14 sits to the right of 9, so 14 is greater.',
+    ['AC9MFN01.3'],
+)
+bridge(
+    'PML.MATH.BRIDGE.common-denom', 6, 'Number',
+    'Rewrite fractions with a common denominator',
+    'Use equivalent fractions to write two or more fractions with the same denominator so they can be compared or added.',
+    '1/2 and 1/3 become 3/6 and 2/6.',
+    ['AC9M4N03.1', 'AC9M5N02.2'],
+)
+bridge(
+    'PML.MATH.BRIDGE.unit-rate', 8, 'Measurement',
+    'Find a unit rate',
+    'Rewrite a rate so that one quantity is compared with 1 unit of the other quantity.',
+    '180 km in 3 hours is 60 km per hour.',
+    ['AC9M7N08.2', 'AC9M7N06.4'],
+)
+
+# ===================== FOUNDATION YEAR =====================
+
+block('AC9MFA01', 0, 'Algebra', [
+    ('Copy a repeating pattern',
+     'Copy a repeating pattern made with objects, sounds, movements or pictures so the same order is kept.',
+     'Copy red, blue, red, blue using counters.',
+     []),
+    ('Continue a repeating pattern',
+     'Look at a repeating pattern and add the next items so the pattern keeps going.',
+     'Continue circle, square, circle, square, …',
+     ['AC9MFA01.1']),
+    ('Name the repeating unit',
+     'Find the smallest chunk that repeats and say what that chunk is.',
+     'In clap, stamp, clap, stamp the repeating unit is clap-stamp.',
+     ['AC9MFA01.2']),
+    ('Create a repeating pattern',
+     'Make a new repeating pattern and explain how it repeats.',
+     'Create a pattern with two hops then one jump, and repeat it.',
+     ['AC9MFA01.3']),
+])
+
+block('AC9MFM01', 0, 'Measurement', [
+    ('Identify length, mass, capacity and duration',
+     'Name which attribute is being talked about: how long, how heavy, how much it holds, or how long it takes.',
+     'A pencil is about length; a school day is about duration.',
+     []),
+    ('Compare length by placing objects together',
+     'Compare the length of two objects directly and say which is longer or shorter.',
+     'Place two ribbons side by side to see which is longer.',
+     ['AC9MFM01.1']),
+    ('Compare mass and capacity directly',
+     'Compare which object is heavier or which container holds more, using direct comparison.',
+     'Hold two bags to feel which is heavier.',
+     ['AC9MFM01.1']),
+    ('Compare how long events take',
+     'Compare the duration of two familiar events and say which takes longer.',
+     'Cleaning up takes longer than packing a pencil case.',
+     ['AC9MFM01.1']),
+    ('Explain a comparison in everyday language',
+     'Say why one object or event is longer, heavier, holds more, or takes more time.',
+     'This bottle holds more because the water from the cup does not fill it.',
+     ['AC9MFM01.2', 'AC9MFM01.3']),
+])
+
+block('AC9MFM02', 0, 'Measurement', [
+    ('Say the days of the week in order',
+     'Name the days of the week in the usual order, starting from any day.',
+     'After Wednesday comes Thursday.',
+     []),
+    ('Sequence times of the day',
+     'Put morning, lunchtime, afternoon and night in order.',
+     'Lunchtime comes after morning and before afternoon.',
+     []),
+    ('Connect times of day to familiar events',
+     'Match daily events to the time of day when they usually happen.',
+     'Breakfast is in the morning; bedtime is at night.',
+     ['AC9MFM02.1', 'AC9MFM02.2']),
+])
+
+block('AC9MFN01', 0, 'Number', [
+    ('Count collections to at least 20',
+     'Count objects one by one up to at least 20, saying one number name for each object.',
+     'Count 17 buttons without skipping or counting one twice.',
+     []),
+    ('Read and write numerals to 20',
+     'Recognise and write the numerals from 0 to at least 20.',
+     'Write 14 when you see fourteen dots.',
+     ['AC9MFN01.1']),
+    ('Order numbers to 20',
+     'Put numbers up to 20 in order from smallest to largest or largest to smallest.',
+     'Order 8, 3 and 12 as 3, 8, 12.',
+     ['AC9MFN01.2']),
+    ('Represent numbers to 20 with materials',
+     'Show a number to 20 with objects, fingers, drawings or virtual materials.',
+     'Show 15 as a ten-frame filled plus 5 extra counters.',
+     ['AC9MFN01.1']),
+])
+
+block('AC9MFN02', 0, 'Number', [
+    ('Recognise small collections without counting',
+     'See a collection of up to 5 objects and know how many there are without counting one by one.',
+     'See 4 counters in a square arrangement and say “four”.',
+     []),
+    ('Name subitised amounts to 5',
+     'Name the number of objects in a small collection after recognising it at a glance.',
+     'A dice face with 5 dots is “five”.',
+     ['AC9MFN02.1']),
+    ('Use subitising to check a count',
+     'Use instant recognition of small groups to check that a count of a larger collection is reasonable.',
+     'See two groups of 3 and know there are 6 without recounting every object.',
+     ['AC9MFN02.2', 'AC9MFN01.1']),
+])
+
+block('AC9MFN03', 0, 'Number', [
+    ('Count to find how many in a collection',
+     'Use counting to say how many objects are in a collection of up to 20.',
+     'Count 19 leaves in a pile.',
+     ['AC9MFN01.1']),
+    ('Compare two collections as more, fewer or the same',
+     'Compare two groups and say which has more, which has fewer, or that they are equal.',
+     '8 shells is more than 5 shells.',
+     ['AC9MFN03.1']),
+    ('Match collections one-to-one',
+     'Pair objects from two collections to decide which has more or whether they match.',
+     'Give each cup one spoon; leftover spoons mean there are more spoons.',
+     ['AC9MFN03.2']),
+    ('Explain a counting comparison',
+     'Explain how counting or matching showed which collection is larger.',
+     'I counted 11 and 7, so 11 is more.',
+     ['AC9MFN03.2']),
+])
+
+block('AC9MFN04', 0, 'Number', [
+    ('Split a collection up to 10 into parts',
+     'Partition a collection of up to 10 objects into two parts.',
+     'Split 8 counters into 5 and 3.',
+     ['AC9MFN02.2', 'AC9MFN01.1']),
+    ('Combine parts to make a whole',
+     'Join two parts and name the whole collection.',
+     '4 red and 3 blue counters make 7 altogether.',
+     ['AC9MFN04.1']),
+    ('Name both parts and the whole',
+     'Say the part-part-whole relationship for a collection up to 10.',
+     '7 is 5 and 2; the whole is 7 and the parts are 5 and 2.',
+     ['AC9MFN04.2']),
+    ('Find a missing part using the whole',
+     'When the whole and one part are known, find the other part.',
+     'The whole is 9 and one part is 6, so the other part is 3.',
+     ['AC9MFN04.3']),
+])
+
+block('AC9MFN05', 0, 'Number', [
+    ('Show an adding story with objects',
+     'Represent a joining story with physical or virtual materials.',
+     '3 toy cars join 2 more cars.',
+     ['AC9MFN04.2']),
+    ('Show a take-away story with objects',
+     'Represent a take-away or separating story with materials.',
+     'There are 6 grapes and 2 are eaten.',
+     ['AC9MFN04.1']),
+    ('Find a total by counting on',
+     'Find how many altogether by counting on from one part.',
+     'Start at 5 and count on 3 more: 6, 7, 8.',
+     ['AC9MFN05.1', 'AC9MFN01.1']),
+    ('Find how many are left',
+     'Find how many remain after some objects are taken away.',
+     '9 crayons, 4 given away, 5 left.',
+     ['AC9MFN05.2']),
+])
+
+block('AC9MFN06', 0, 'Number', [
+    ('Share a collection equally',
+     'Share objects so that each person or group gets the same number.',
+     'Share 8 crackers between 2 children: 4 each.',
+     ['AC9MFN03.3']),
+    ('Make equal groups',
+     'Make groups that each have the same number of objects.',
+     'Put 12 counters into groups of 3.',
+     ['AC9MFN06.1']),
+    ('Check that shares or groups are equal',
+     'Check that each share or group has the same amount and none are left unfairly.',
+     'Each plate has 3 apple slices, so the sharing is equal.',
+     ['AC9MFN06.2']),
+])
+
+block('AC9MFSP01', 0, 'Space', [
+    ('Name familiar shapes',
+     'Name common shapes such as circle, triangle, square and rectangle.',
+     'A clock face is a circle.',
+     []),
+    ('Sort objects by shape',
+     'Sort a mixed set of objects or pictures into groups by shape.',
+     'Put all the triangles in one group and all the circles in another.',
+     ['AC9MFSP01.1']),
+    ('Find shapes in the environment',
+     'Recognise familiar shapes in everyday objects and say why.',
+     'A window pane is a rectangle because it has 4 sides and square corners.',
+     ['AC9MFSP01.1']),
+    ('Create a familiar shape',
+     'Make a familiar shape with drawings, blocks or other materials.',
+     'Build a square with four equal sticks.',
+     ['AC9MFSP01.1']),
+])
+
+block('AC9MFSP02', 0, 'Space', [
+    ('Use everyday position words',
+     'Use words such as on, under, next to, in front of and behind.',
+     'The bag is under the table.',
+     []),
+    ('Describe where an object is',
+     'Describe the position of an object in relation to another object.',
+     'The pencil is next to the book.',
+     ['AC9MFSP02.1']),
+    ('Describe your own position in a space',
+     'Say where you are in relation to people and objects in a familiar place.',
+     'I am standing behind Mia and in front of the door.',
+     ['AC9MFSP02.2']),
+])
+
+block('AC9MFST01', 0, 'Statistics', [
+    ('Collect objects or pictures for a question',
+     'Collect simple data that answers a question about a familiar situation.',
+     'Collect the fruit each child chose for snack.',
+     []),
+    ('Sort collected data into groups',
+     'Sort objects or images into groups that belong together.',
+     'Sort the fruit into apples, bananas and oranges.',
+     ['AC9MFST01.1']),
+    ('Compare data groups by how many',
+     'Compare the groups and say which has more, fewer or the same.',
+     'More children chose apples than oranges.',
+     ['AC9MFST01.2', 'AC9MFN03.2']),
+])
+
+# ===================== YEAR 1 =====================
+
+block('AC9M1A01', 1, 'Algebra', [
+    ('Skip count by twos, fives and tens',
+     'Count forwards by twos, fives and tens from a given start.',
+     'Skip count 5, 10, 15, 20.',
+     ['AC9MFN01.1']),
+    ('Continue a skip-counting pattern',
+     'Continue a number, shape or object pattern made by skip counting.',
+     'Continue 2, 4, 6, 8, …',
+     ['AC9M1A01.1', 'AC9MFA01.2']),
+    ('Create a skip-counting pattern',
+     'Make a pattern sequence using skip counting with numbers, symbols or objects.',
+     'Create a tower pattern that grows by 2 blocks each time.',
+     ['AC9M1A01.2']),
+    ('Describe the skip-counting rule',
+     'Say how a skip-counting pattern grows, such as “add 5 each time”.',
+     'The pattern 10, 20, 30, 40 grows by tens.',
+     ['AC9M1A01.2']),
+])
+
+block('AC9M1A02', 1, 'Algebra', [
+    ('Identify the repeating unit in a pattern',
+     'Find and name the repeating unit in a pattern of numbers, symbols, shapes or objects.',
+     'In ABCABCABC the unit is ABC.',
+     ['AC9MFA01.3']),
+    ('Continue a repeating pattern with a named unit',
+     'Continue a repeating pattern by repeating the identified unit.',
+     'Continue red, red, blue, red, red, blue, …',
+     ['AC9M1A02.1']),
+    ('Create a repeating pattern with a chosen unit',
+     'Create a repeating pattern and identify the unit that repeats.',
+     'Create clap-clap-stamp and say the unit is clap-clap-stamp.',
+     ['AC9M1A02.1']),
+])
+
+block('AC9M1M01', 1, 'Measurement', [
+    ('Compare length, mass, capacity or duration directly',
+     'Compare two objects or events directly using one attribute.',
+     'Stand two children back to back to see who is taller.',
+     ['AC9MFM01.2', 'AC9MFM01.3']),
+    ('Compare using an indirect copy',
+     'Compare two objects indirectly, for example by using a string or a third object as a copy.',
+     'Use a string to compare the length of a desk and a shelf.',
+     ['AC9M1M01.1']),
+    ('Order three or more objects by an attribute',
+     'Order objects or events from least to greatest for length, mass, capacity or duration.',
+     'Order three ribbons from shortest to longest.',
+     ['AC9M1M01.1']),
+    ('Explain a measurement comparison',
+     'Communicate why one object is longer, heavier, holds more, or lasts longer.',
+     'The jug holds more because it filled three cups.',
+     ['AC9M1M01.3', 'AC9MFM01.5']),
+])
+
+block('AC9M1M02', 1, 'Measurement', [
+    ('Measure length with informal units',
+     'Measure length by placing informal units such as paper clips or blocks along an object.',
+     'The book is 8 paper clips long.',
+     ['AC9MFM01.2']),
+    ('Use uniform units end to end',
+     'Use units that are the same size and place them end to end with no gaps or overlaps.',
+     'Line identical blocks along a pencil with no gaps.',
+     ['AC9M1M02.1']),
+    ('Explain why units must be uniform',
+     'Explain that mixed-size units give different measurements for the same length.',
+     'Measuring with big and small blocks gives two different answers.',
+     ['AC9M1M02.2']),
+])
+
+block('AC9M1M03', 1, 'Measurement', [
+    ('Name years, months, weeks, days and hours',
+     'Name common units used to describe duration and calendar time.',
+     'A week has 7 days.',
+     ['AC9MFM02.1']),
+    ('Sequence events using calendar units',
+     'Put events in order using days, weeks, months or years.',
+     'Sports day is next week; the concert is next month.',
+     ['AC9M1M03.1', 'AC9MFM02.3']),
+    ('Describe how long an event lasts',
+     'Describe duration using hours, days, weeks, months or years.',
+     'The holiday lasts 2 weeks.',
+     ['AC9M1M03.1', 'AC9MFM01.4']),
+])
+
+block('AC9M1N01', 1, 'Number', [
+    ('Count and represent numbers to at least 120',
+     'Count, read and show numbers to at least 120 with materials and numerals.',
+     'Show 114 with bundles of ten and leftover ones.',
+     ['AC9MFN01.2', 'AC9MFN01.4']),
+    ('Place numbers to 120 on a number line or chart',
+     'Locate numbers to at least 120 on a number line or hundreds chart.',
+     'Find 87 on a hundreds chart.',
+     ['AC9M1N01.1', 'PML.MATH.BRIDGE.number-line']),
+    ('Order numbers to at least 120',
+     'Compare and order numbers to at least 120.',
+     '109 is greater than 98.',
+     ['AC9M1N01.2', 'AC9MFN01.3']),
+    ('Count forwards and backwards across tens',
+     'Count forwards and backwards through decade crossings such as 39 to 40.',
+     'Count 38, 39, 40, 41.',
+     ['AC9M1N01.1']),
+])
+
+block('AC9M1N02', 1, 'Number', [
+    ('Partition a two-digit number into tens and ones',
+     'Split a two-digit number into tens and ones.',
+     '47 is 4 tens and 7 ones.',
+     ['AC9M1N01.1']),
+    ('Partition one- and two-digit numbers in different ways',
+     'Partition a number in more than one way, not only into tens and ones.',
+     '16 can be 10 and 6, or 8 and 8.',
+     ['AC9MFN04.3', 'AC9M1N02.1']),
+    ('Rename tens and ones',
+     'Show that 1 ten is the same as 10 ones.',
+     '3 tens and 4 ones is the same as 34 ones.',
+     ['AC9M1N02.1']),
+])
+
+block('AC9M1N03', 1, 'Number', [
+    ('Make equal groups to count a large collection',
+     'Count a collection of up to 120 by grouping objects equally.',
+     'Count 36 counters by making groups of 10.',
+     ['AC9MFN06.2', 'AC9M1N01.1']),
+    ('Use skip counting to find a total',
+     'Use skip counting by twos, fives or tens to quantify a grouped collection.',
+     'Five groups of 10 is 50.',
+     ['AC9M1N03.1', 'AC9M1A01.1']),
+    ('Explain a grouped count',
+     'Explain how equal groups and leftover objects give the total.',
+     '4 groups of 5 and 2 left over make 22.',
+     ['AC9M1N03.2']),
+])
+
+block('AC9M1N04', 1, 'Number', [
+    ('Add numbers within 20',
+     'Add two numbers with a total within 20 using materials or a known strategy.',
+     '8 + 7 = 15.',
+     ['AC9MFN05.3', 'AC9MFN04.3']),
+    ('Subtract numbers within 20',
+     'Subtract within 20 using materials, counting back or part-part-whole thinking.',
+     '15 − 6 = 9.',
+     ['AC9MFN05.4', 'AC9MFN04.4']),
+    ('Use part-part-whole to 10 in calculations',
+     'Use known part-part-whole facts to 10 to help add or subtract within 20.',
+     'To add 8 + 5, make 10 with 8 + 2, then add 3 more.',
+     ['AC9M1N04.1', 'AC9MFN04.3']),
+    ('Choose a calculation strategy within 20',
+     'Choose counting on, counting back, doubles or a known fact to add or subtract within 20.',
+     'For 9 + 9, use the double 9 + 9 = 18.',
+     ['AC9M1N04.1', 'AC9M1N04.2']),
+])
+
+block('AC9M1N05', 1, 'Number', [
+    ('Represent an additive money or sharing story',
+     'Represent a simple additive situation, including money, with a diagram or materials.',
+     'I have 8 dollars and spend 3 dollars.',
+     ['AC9M1N04.1', 'AC9MFN05.1']),
+    ('Solve a simple additive practical problem',
+     'Solve a practical adding or subtracting problem and say what the answer means.',
+     '8 − 3 = 5, so 5 dollars are left.',
+     ['AC9M1N05.1', 'AC9M1N04.2']),
+    ('Check an additive solution against the story',
+     'Check that the calculated answer fits the original situation.',
+     'If 5 dollars are left and 3 were spent, the start amount should be 8.',
+     ['AC9M1N05.2']),
+])
+
+block('AC9M1N06', 1, 'Number', [
+    ('Represent an equal-sharing problem',
+     'Represent a practical equal-sharing or grouping problem with materials or a diagram.',
+     'Share 12 grapes among 3 children.',
+     ['AC9MFN06.1', 'AC9M1N03.1']),
+    ('Solve an equal-sharing problem by counting or grouping',
+     'Find how many each person gets, or how many groups can be made.',
+     '12 shared by 3 is 4 each.',
+     ['AC9M1N06.1']),
+    ('Explain the result of sharing or grouping',
+     'Explain what the sharing or grouping result means in the situation.',
+     'Each child gets 4 grapes and none are left over.',
+     ['AC9M1N06.2', 'AC9MFN06.3']),
+])
+
+block('AC9M1SP01', 1, 'Space', [
+    ('Make and compare familiar shapes',
+     'Make familiar shapes and compare them by looking at their features.',
+     'Compare a square and a rectangle by side lengths.',
+     ['AC9MFSP01.4']),
+    ('Classify shapes by a shared feature',
+     'Sort shapes into groups using a feature such as number of sides or curved edges.',
+     'Put all shapes with 3 sides together.',
+     ['AC9M1SP01.1', 'AC9MFSP01.2']),
+    ('Describe similarities and differences between shapes',
+     'Say how two shapes or objects are alike and how they are different.',
+     'A square and a rectangle both have 4 sides; a square has equal sides.',
+     ['AC9M1SP01.2']),
+])
+
+block('AC9M1SP02', 1, 'Space', [
+    ('Follow directions to move in a space',
+     'Follow spoken or pictured directions to move a person or object.',
+     'Take two steps forward and turn to the window.',
+     ['AC9MFSP02.2']),
+    ('Give directions to a location',
+     'Give simple directions so someone else can move to a place.',
+     'Walk to the door, then turn left.',
+     ['AC9M1SP02.1']),
+    ('Describe a path using position language',
+     'Describe a movement using position and direction words.',
+     'The toy moved from beside the chair to under the table.',
+     ['AC9M1SP02.2', 'AC9MFSP02.1']),
+])
+
+block('AC9M1ST01', 1, 'Statistics', [
+    ('Collect data for a categorical question',
+     'Collect answers that fall into categories, such as favourite fruit or pet type.',
+     'Ask classmates how they travel to school.',
+     ['AC9MFST01.1']),
+    ('Record categorical data in different ways',
+     'Record categorical data with objects, drawings, lists, tally marks or symbols.',
+     'Use tally marks to record each travel method.',
+     ['AC9M1ST01.1']),
+    ('Use a digital tool to record simple data',
+     'Enter simple categorical data into a digital tool when it is available.',
+     'Type each chosen fruit into a simple list or chart tool.',
+     ['AC9M1ST01.2']),
+])
+
+block('AC9M1ST02', 1, 'Statistics', [
+    ('Make a one-to-one data display',
+     'Represent each data value with one object, picture or mark.',
+     'Place one block for each child who walks to school.',
+     ['AC9M1ST01.2', 'AC9MFST01.2']),
+    ('Compare categories using frequencies',
+     'Compare categories by counting how many are in each group.',
+     '12 children walk and 7 come by car, so more children walk.',
+     ['AC9M1ST02.1', 'AC9MFST01.3']),
+    ('Discuss what a data display shows',
+     'Say what the display tells you about the question that was asked.',
+     'Most children in the class walk to school.',
+     ['AC9M1ST02.2']),
+])
+
+# ===================== YEAR 2 =====================
+
+block('AC9M2A01', 2, 'Algebra', [
+    ('Recognise an additive pattern',
+     'Recognise a pattern that increases or decreases by the same amount each time.',
+     '3, 6, 9, 12 increases by 3 each time.',
+     ['AC9M1A01.4']),
+    ('Describe the constant change in a pattern',
+     'Say how much an additive pattern goes up or down each step.',
+     '20, 17, 14, 11 decreases by 3.',
+     ['AC9M2A01.1']),
+    ('Find a missing element in an additive pattern',
+     'Find a missing number, shape or object in an additive pattern.',
+     '5, 8, __, 14. The missing number is 11.',
+     ['AC9M2A01.2', 'AC9M1N04.1']),
+    ('Create an additive pattern',
+     'Create a growing or shrinking pattern with a constant change.',
+     'Create a block pattern that grows by 2 each time.',
+     ['AC9M2A01.2']),
+])
+
+block('AC9M2A02', 2, 'Algebra', [
+    ('Recall addition facts to 20',
+     'Recall addition facts with totals to 20 quickly and accurately.',
+     '7 + 8 = 15.',
+     ['AC9M1N04.1']),
+    ('Use addition facts to find related subtraction facts',
+     'Use an addition fact to work out the matching subtraction facts.',
+     'If 7 + 8 = 15, then 15 − 8 = 7 and 15 − 7 = 8.',
+     ['AC9M2A02.1', 'AC9M1N04.2', 'PML.MATH.BRIDGE.equals']),
+    ('Apply addition and subtraction facts to 20',
+     'Use known facts to solve simple problems within 20 without recounting from one.',
+     'I know 9 + 6 = 15, so 15 − 9 = 6.',
+     ['AC9M2A02.2']),
+])
+
+block('AC9M2A03', 2, 'Algebra', [
+    ('Recall multiplication facts for twos',
+     'Recall the twos facts by doubling and skip counting.',
+     '2 × 7 = 14 because 7 + 7 = 14.',
+     ['AC9M1A01.1', 'AC9M1N04.1']),
+    ('Connect doubling and halving',
+     'Use doubling and halving as opposite actions.',
+     'Double 6 is 12, so half of 12 is 6.',
+     ['AC9M2A03.1', 'AC9M1N06.2']),
+    ('Find related division facts for twos',
+     'Use a twos multiplication fact to find the related division fact.',
+     'If 2 × 8 = 16, then 16 ÷ 2 = 8.',
+     ['AC9M2A03.2']),
+])
+
+block('AC9M2M01', 2, 'Measurement', [
+    ('Measure length, capacity and mass with uniform informal units',
+     'Measure length, capacity or mass using the same informal unit each time.',
+     'The bottle holds 6 cups of water.',
+     ['AC9M1M02.2', 'AC9M1M01.1']),
+    ('Choose a smaller unit for a more accurate measure',
+     'Use a smaller informal unit when a more accurate measurement is needed.',
+     'Measure a short ribbon with centimetre cubes rather than hand spans.',
+     ['AC9M2M01.1']),
+    ('Compare measurements made with the same unit',
+     'Compare two measurements only when they use the same unit.',
+     '12 blocks is longer than 9 blocks.',
+     ['AC9M2M01.1', 'AC9M1M01.3']),
+])
+
+block('AC9M2M02', 2, 'Measurement', [
+    ('Identify a half, quarter or eighth of a shape or object',
+     'Recognise halves, quarters and eighths as equal parts of a shape, object or event.',
+     'A pizza cut into 4 equal slices shows quarters.',
+     ['AC9MFN06.3']),
+    ('Represent halves, quarters and eighths',
+     'Show halves, quarters and eighths with drawings, folding or objects.',
+     'Fold a paper strip into 8 equal parts and shade one eighth.',
+     ['AC9M2M02.1']),
+    ('Use halves, quarters and eighths in everyday situations',
+     'Use these fractions to describe everyday measures such as half an hour or a quarter of a cake.',
+     'Half of the lesson is spent reading.',
+     ['AC9M2M02.2']),
+])
+
+block('AC9M2M03', 2, 'Measurement', [
+    ('Read a date on a calendar',
+     'Identify the date, including day and month, on a calendar.',
+     'Find 14 March on a calendar.',
+     ['AC9M1M03.1']),
+    ('Find the number of days between two events',
+     'Count the days from one calendar date to another.',
+     'From Monday 3rd to Friday 7th is 4 days later.',
+     ['AC9M2M03.1', 'AC9MFN01.1']),
+    ('Use a calendar to plan or compare events',
+     'Use calendar dates to say which event comes first or how far apart events are.',
+     'The excursion is 10 days after the concert.',
+     ['AC9M2M03.2']),
+])
+
+block('AC9M2M04', 2, 'Measurement', [
+    ('Read the hour on an analog clock',
+     'Read an analog clock when the time is exactly on the hour.',
+     'The hour hand on 4 and the minute hand on 12 is 4 o’clock.',
+     ['AC9MFM02.2']),
+    ('Read half-past on an analog clock',
+     'Read half past an hour on an analog clock.',
+     'Half past 4 is 4:30.',
+     ['AC9M2M04.1', 'AC9M2M02.1']),
+    ('Read quarter-past and quarter-to',
+     'Read quarter past and quarter to an hour on an analog clock.',
+     'Quarter past 2 is 2:15; quarter to 3 is 2:45.',
+     ['AC9M2M04.2']),
+])
+
+block('AC9M2M05', 2, 'Measurement', [
+    ('Recognise a quarter, half and full turn',
+     'Identify quarter, half, three-quarter and full turns in everyday movement.',
+     'A clock hand moving from 12 to 3 makes a quarter turn.',
+     ['AC9M1SP02.1']),
+    ('Demonstrate turns with the body or objects',
+     'Show quarter, half, three-quarter and full turns by moving.',
+     'Face the door, then make a half turn to face the back wall.',
+     ['AC9M2M05.1']),
+    ('Describe a turn using fraction language',
+     'Describe a turn as a quarter, half, three-quarter or full turn.',
+     'The dancer made a full turn and faced the same way again.',
+     ['AC9M2M05.2', 'AC9M2M02.1']),
+])
+
+block('AC9M2N01', 2, 'Number', [
+    ('Represent numbers to at least 1000',
+     'Read, write and show numbers to at least 1000 with materials and numerals.',
+     'Show 352 as 3 hundreds, 5 tens and 2 ones.',
+     ['AC9M1N01.1', 'AC9M1N02.1']),
+    ('Place numbers to 1000 on a number line',
+     'Locate numbers to at least 1000 on a number line.',
+     'Place 750 halfway between 700 and 800.',
+     ['AC9M2N01.1', 'AC9M1N01.2']),
+    ('Order numbers to at least 1000',
+     'Compare and order numbers to at least 1000.',
+     '409 < 490 < 904.',
+     ['AC9M2N01.2']),
+])
+
+block('AC9M2N02', 2, 'Number', [
+    ('Partition three-digit numbers into hundreds, tens and ones',
+     'Split a three-digit number using place value.',
+     '608 is 6 hundreds, 0 tens and 8 ones.',
+     ['AC9M2N01.1', 'AC9M1N02.1']),
+    ('Regroup and rename two- and three-digit numbers',
+     'Rename numbers using standard and non-standard groupings.',
+     '4 hundreds and 13 tens is the same as 5 hundreds and 3 tens.',
+     ['AC9M2N02.1', 'AC9M1N02.3']),
+    ('Explain the role of zero in place value',
+     'Explain that a zero digit holds a place so the other digits keep their value.',
+     'In 405, the 0 shows there are no tens.',
+     ['AC9M2N02.1']),
+])
+
+block('AC9M2N03', 2, 'Number', [
+    ('Recognise one-half as one of two equal parts',
+     'Explain that one-half is one of two equal parts of a whole.',
+     'Half of a sandwich is one of two equal pieces.',
+     ['AC9M2M02.1', 'AC9MFN06.1']),
+    ('Connect halves, quarters and eighths by repeated halving',
+     'Show that halving a half gives quarters, and halving a quarter gives eighths.',
+     'Half of a half is a quarter.',
+     ['AC9M2N03.1', 'AC9M2M02.2']),
+    ('Name the fraction for a unit part after halving',
+     'Name 1/2, 1/4 or 1/8 after a whole has been halved repeatedly.',
+     'A strip folded into 8 equal parts shows eighths.',
+     ['AC9M2N03.2']),
+])
+
+block('AC9M2N04', 2, 'Number', [
+    ('Write a number sentence for an additive problem',
+     'Represent an adding or subtracting problem with a number sentence.',
+     '27 + 15 = 42.',
+     ['AC9M1N04.4', 'PML.MATH.BRIDGE.equals']),
+    ('Add one- and two-digit numbers',
+     'Add one- and two-digit numbers using place value or another strategy.',
+     '36 + 27 = 63.',
+     ['AC9M2N04.1', 'AC9M1N02.1']),
+    ('Subtract one- and two-digit numbers',
+     'Subtract one- and two-digit numbers using place value or another strategy.',
+     '52 − 18 = 34.',
+     ['AC9M2N04.1', 'AC9M1N04.2']),
+    ('Use part-part-whole reasoning to add or subtract',
+     'Use part-part-whole thinking to solve additive problems with two-digit numbers.',
+     'If 45 is the whole and 20 is one part, the other part is 25.',
+     ['AC9M2N04.2', 'AC9MFN04.4']),
+])
+
+block('AC9M2N05', 2, 'Number', [
+    ('Multiply using repeated addition or equal groups',
+     'Multiply one-digit numbers by thinking of equal groups or repeated addition.',
+     '4 groups of 3 is 3 + 3 + 3 + 3 = 12.',
+     ['AC9M1N06.2', 'AC9M2A03.1']),
+    ('Represent multiplication with an array',
+     'Show a multiplication as rows and columns in an array.',
+     'A 3 by 5 array shows 15.',
+     ['AC9M2N05.1']),
+    ('Divide using equal grouping',
+     'Divide by sharing equally or making equal groups.',
+     '18 shared into groups of 3 makes 6 groups.',
+     ['AC9M1N06.2', 'AC9M2A03.3']),
+    ('Choose a strategy to multiply or divide',
+     'Choose repeated addition, arrays, grouping or a known fact to multiply or divide.',
+     'To find 6 × 4, double 6 to get 12, then double again to get 24.',
+     ['AC9M2N05.2', 'AC9M2N05.3']),
+])
+
+block('AC9M2N06', 2, 'Number', [
+    ('Represent an additive or multiplicative money problem',
+     'Represent a practical problem, including money, with a diagram or number sentence.',
+     '3 notebooks at 4 dollars each.',
+     ['AC9M2N04.1', 'AC9M2N05.1']),
+    ('Choose addition, subtraction, multiplication or division',
+     'Choose the operation that matches a practical situation.',
+     'Sharing 20 stickers among 5 children uses division.',
+     ['AC9M2N06.1', 'AC9M2N05.3']),
+    ('Solve and interpret the result in context',
+     'Calculate the answer and explain what it means in the original situation.',
+     '20 ÷ 5 = 4, so each child gets 4 stickers.',
+     ['AC9M2N06.2']),
+])
+
+block('AC9M2SP01', 2, 'Space', [
+    ('Classify shapes by number of sides',
+     'Sort and name shapes using the number of sides.',
+     'A pentagon has 5 sides.',
+     ['AC9M1SP01.2']),
+    ('Describe sides as straight, curved, opposite or parallel',
+     'Use spatial terms to describe the sides of shapes.',
+     'A rectangle has two pairs of opposite sides that are parallel.',
+     ['AC9M2SP01.1']),
+    ('Compare shapes using sides and spatial language',
+     'Compare shapes by referring to sides and terms such as opposite or parallel.',
+     'A square has 4 equal sides; a triangle has 3 sides.',
+     ['AC9M2SP01.2', 'AC9M1SP01.3']),
+])
+
+block('AC9M2SP02', 2, 'Space', [
+    ('Locate a position on a simple map or drawing',
+     'Find a place on a two-dimensional drawing of a familiar space.',
+     'Find the library on a classroom map.',
+     ['AC9M1SP02.2']),
+    ('Follow a pathway on a map',
+     'Follow directions to move from one place to another on a map or plan.',
+     'From the door, go forward two squares and turn right.',
+     ['AC9M2SP02.1', 'AC9M1SP02.1']),
+    ('Describe a position and a path on a representation',
+     'Describe where something is and how to get there on a drawing of a space.',
+     'The bag is two steps left of the desk.',
+     ['AC9M2SP02.2']),
+])
+
+block('AC9M2ST01', 2, 'Statistics', [
+    ('Collect categorical data by survey or observation',
+     'Collect categorical data using a survey, observation, experiment or digital tool.',
+     'Survey the class about favourite playground games.',
+     ['AC9M1ST01.1']),
+    ('Sort data into relevant categories',
+     'Sort collected data into categories that match the question.',
+     'Sort answers into tag, soccer and skipping.',
+     ['AC9M2ST01.1', 'AC9MFST01.2']),
+    ('Display categorical data in a list or table',
+     'Show sorted categorical data in a list or table.',
+     'A table shows tag: 8, soccer: 6, skipping: 5.',
+     ['AC9M2ST01.2', 'AC9M1ST02.1']),
+])
+
+block('AC9M2ST02', 2, 'Statistics', [
+    ('Create more than one graph of the same data',
+     'Represent the same data with different graphs, using software if available.',
+     'Show the same survey as a picture graph and a column graph.',
+     ['AC9M2ST01.3', 'AC9M1ST02.1']),
+    ('Compare features of different data displays',
+     'Identify what is the same and what is different about two representations of the same data.',
+     'Both graphs show soccer as the second most popular game.',
+     ['AC9M2ST02.1']),
+    ('Answer a question using a data display',
+     'Use a graph or table to answer a question about the data.',
+     'Which game was chosen most often?',
+     ['AC9M2ST02.2', 'AC9M1ST02.3']),
+])
