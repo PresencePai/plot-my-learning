@@ -16,6 +16,7 @@ from route import catalog, identify  # noqa: E402
 
 SRC = ROOT / 'src'
 DATA = ROOT / 'data' / 'math_skills.json'
+SENIOR = ROOT / 'data' / 'acara_senior_math.json'
 OUT = ROOT / 'preview'
 NAME = 'PlotMyLearning-math-skills-preview.html'
 
@@ -54,6 +55,9 @@ def math_ids(focus):
 def build_preview_data():
     db, focus, links, source, content, adj, examples, official = official_payload()
     graph = json.loads(DATA.read_text(encoding='utf-8'))
+    senior = {}
+    if SENIOR.exists():
+        senior = {item['code']: item for item in json.loads(SENIOR.read_text(encoding='utf-8'))['items']}
     drop = math_ids(focus)
     keep = {i: row for i, row in focus.items() if i not in drop}
 
@@ -79,7 +83,11 @@ def build_preview_data():
         code = skill['source_code'] or ''
         ref = (code + ' ' + sid).strip()
         new_focus[sid] = [skill['title'], 'Mathematics', skill['level'], ref, 'Mathematics']
-        official_text = official[code]['description'] if code in official else ''
+        official_text = ''
+        if code in official:
+            official_text = official[code]['description']
+        elif code in senior:
+            official_text = senior[code]['description']
         notes = [
             ['Skill', '', skill['description'], sid, ''],
             ['Example', '', skill['example'], sid, ''],
@@ -88,6 +96,8 @@ def build_preview_data():
             notes.append(['Official ACARA description', '', official_text, code, ''])
         if skill['foundation_bridge']:
             notes.append(['Note', '', 'Supplementary foundational skill added by Plot My Learning. This is not an official ACARA code.', sid, ''])
+        if skill.get('supplementary'):
+            notes.append(['Note', '', 'Original supplementary skill added by Plot My Learning for an upper-secondary gap. This is not an official ACARA code.', sid, ''])
         new_content[sid] = notes
         strand = skill['strand']
         label = ' · '.join(filter(None, [
@@ -155,6 +165,10 @@ def patch_search(js, skill_by_code):
         " ['simultaneous equations|simultaneous linear equations|solve simultaneous equations','%s'],\n"
         " ['conditional probability|given that probability','%s'],\n"
         " ['adding fractions with different denominators','%s'],\n"
+        " ['area under a curve|integration|definite integral','ACMMM132.1'],\n"
+        " ['volume of revolution|volumes of revolution','ACMSM125.1'],\n"
+        " ['annuity|compound interest loan','ACMGM099.1'],\n"
+        " ['complex numbers|argand plane','ACMSM086.1'],\n"
     ) % (
         (skill_by_code.get('AC9M10A02') or ['AC9M10A02.2'])[1] if len(skill_by_code.get('AC9M10A02', [])) > 1 else 'AC9M10A02.2',
         (skill_by_code.get('AC9M10P01') or ['AC9M10P01.3'])[2] if len(skill_by_code.get('AC9M10P01', [])) > 2 else 'AC9M10P01.3',
@@ -166,9 +180,37 @@ def patch_search(js, skill_by_code):
 
 
 def patch_parts(js):
-    return js.replace(
+    js = js.replace(
         "Suggested paths use topic relationships and school levels.",
-        "Mathematics uses atomic skills and a rebuilt prerequisite path. Other subjects keep the v6.8 topics. Suggested paths use topic relationships and school levels.",
+        "Mathematics uses atomic skills and a rebuilt prerequisite path from Foundation to Year 12. Other subjects keep the v6.8 topics. Suggested paths use topic relationships and school levels.",
+    )
+    return js.replace(
+        'Foundation to Year 10.',
+        'Foundation to Year 10, with Mathematics extended through Year 12 in this preview.',
+    )
+
+
+def patch_logic(js):
+    old = "function plan(i,skip,full){let draft=[],trail=new Set(),other=new Map();function visit(k,why){if(skip.has(k))return;if(trail.has(k))throw Error('Cycle');trail.add(k);for(let [j,kind] of E[k]||[]){if(kind.startsWith('grade_')){if(k===i&&!skip.has(j))draft.push([j,kind]);continue}if(['suggested','sequence_advice'].includes(kind))visit(j,kind);else other.set(j,kind)}draft.push([k,why]);trail.delete(k)}visit(i,'goal');let seq=new Map();for(let [id,r] of draft)if(!seq.has(id))seq.set(id,r);for(let j of [...seq.keys(),...skip])other.delete(j);return [seq,other,draft]}"
+    new = """function plan(i,skip,full){let nodes=new Set(),other=new Map();function collect(k){if(skip.has(k)||nodes.has(k))return;nodes.add(k);for(let [j,kind] of E[k]||[]){if(kind.startsWith('grade_'))continue;if(['suggested','sequence_advice'].includes(kind))collect(j);else other.set(j,kind)}}collect(i);let remain={},succ={};for(let k of nodes){remain[k]=0;succ[k]=[]}for(let k of nodes){for(let [j,kind] of E[k]||[]){if(nodes.has(j)&&['suggested','sequence_advice'].includes(kind)){remain[k]++;succ[j].push(k)}}}let ready=[...nodes].filter(k=>remain[k]===0),order=[];while(ready.length){ready.sort((a,b)=>(endYear(a)??99)-(endYear(b)??99)||(a<b?-1:1));let k=ready.shift();order.push(k);for(let n of succ[k]){remain[n]--;if(remain[n]===0)ready.push(n)}}if(order.length!==nodes.size)throw Error('Cycle');let seq=new Map();for(let k of order)seq.set(k,k===i?'goal':'suggested');for(let j of [...seq.keys(),...skip])other.delete(j);return [seq,other,order.map(k=>[k,k===i?'goal':'suggested'])]}"""
+    if old not in js:
+        raise SystemExit('Could not patch plan() for year-first ordering')
+    js = js.replace(old, new)
+    js = js.replace(
+        "if(level==='Foundation Year')return 0;\n if(level.startsWith('Years'))return Number(level.split(' ').pop());\n return parseInt(level.slice(5),10)",
+        "if(level==='Foundation Year')return 0;\n if(level.startsWith('Years'))return Number(level.split(' ').pop());\n let m=String(level).match(/Year (\\d+)/);return m?Number(m[1]):parseInt(level.slice(5),10)",
+    )
+    js = js.replace(
+        "let level=kind==='age'?Math.min(10,Math.max(0,Number(value)-5)):Number(value);",
+        "let level=kind==='age'?Math.min(12,Math.max(0,Number(value)-5)):Number(value);",
+    )
+    return js
+
+
+def patch_family_years(js):
+    return js.replace(
+        "for(let y=1;y<=10;y++)level.append(new Option('Grade / Year '+y,y));",
+        "for(let y=1;y<=12;y++)level.append(new Option('Grade / Year '+y,y));",
     )
 
 
@@ -176,7 +218,7 @@ def main():
     if not DATA.exists():
         raise SystemExit('Run python3 tools/compile_math_skills.py first')
     payload, graph, skill_by_code = build_preview_data()
-    family = patch_family(read('family.js'), skill_by_code)
+    family = patch_family_years(patch_family(read('family.js'), skill_by_code))
     search = patch_search(read('search.js'), skill_by_code)
     parts = patch_parts(read('parts.js'))
     ui = '\n'.join([
@@ -184,7 +226,7 @@ def main():
         read('sphere.js'), family,
     ]).replace('// SEARCH_MODULE', search)
     packed = json.dumps(payload, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
-    code = 'const [D,E,C,X,G,S,T,A,F]=data;\n' + read('logic.js') + ui
+    code = 'const [D,E,C,X,G,S,T,A,F]=data;\n' + patch_logic(read('logic.js')) + ui
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / 'curriculum-math-preview.json').write_text(packed, encoding='utf-8')
     html = (

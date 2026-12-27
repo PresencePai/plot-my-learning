@@ -14,6 +14,8 @@ import math_skills_y3_y6  # noqa: F401,E402
 import math_skills_y7_y10  # noqa: F401,E402
 import math_skills_extra  # noqa: E402
 math_skills_extra.load_extras()
+import math_skills_senior  # noqa: E402
+math_skills_senior.load_senior()
 
 OUT = ROOT / 'data' / 'math_skills.json'
 
@@ -33,7 +35,7 @@ def main():
     payload = {
         'meta': {
             'title': 'Plot My Learning Mathematics atomic skills',
-            'curriculum': 'Australian Curriculum V9 Mathematics, Foundation to Year 10',
+            'curriculum': 'Australian Curriculum Mathematics, Foundation to Year 12',
             'note': 'Atomic skills and suggested prerequisite links are by Plot My Learning. Official content descriptions remain © ACARA, CC BY 4.0. ACARA does not endorse this product.',
             'skill_count': len(skills),
             'edge_count': len(edges),

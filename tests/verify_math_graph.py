@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 from db import load  # noqa: E402
 
 SKILLS_PATH = ROOT / 'data' / 'math_skills.json'
+SENIOR_PATH = ROOT / 'data' / 'acara_senior_math.json'
 MIN_SKILLS, MAX_SKILLS = 800, 1200
 
 
@@ -55,6 +56,30 @@ def ancestry(goal, preds):
     return seen
 
 
+def year_first_path(goal, skills, preds):
+    nodes = ancestry(goal, preds)
+    remaining = {i: 0 for i in nodes}
+    succs = defaultdict(list)
+    for node in nodes:
+        for pre in preds[node]:
+            if pre in nodes:
+                remaining[node] += 1
+                succs[pre].append(node)
+    ready = [i for i, n in remaining.items() if n == 0]
+    order = []
+    while ready:
+        ready.sort(key=lambda i: (skills[i]['year'], i))
+        node = ready.pop(0)
+        order.append(node)
+        for nxt in succs[node]:
+            remaining[nxt] -= 1
+            if remaining[nxt] == 0:
+                ready.append(nxt)
+    if len(order) != len(nodes):
+        fail('year-first path could not order every ancestor of ' + goal)
+    return order
+
+
 def print_chain(title, goal, skills, preds, limit=18):
     nodes = ancestry(goal, preds)
     ordered = sorted(nodes, key=lambda i: (skills[i]['year'], i))
@@ -85,22 +110,37 @@ def main():
     data, skills, edges = load_graph()
     print('loaded', len(skills), 'skills and', len(edges), 'edges')
 
+    senior = json.loads(SENIOR_PATH.read_text(encoding='utf-8'))
+    senior_codes = {item['code'] for item in senior['items']}
+    if len(senior_codes) != 610:
+        fail('expected 610 senior codes, found %d' % len(senior_codes))
+
     mapped = {s['source_code'] for s in skills.values() if s.get('source_code')}
     missing = sorted(set(official) - mapped)
-    extra_codes = sorted(mapped - set(official))
+    missing_senior = sorted(senior_codes - mapped)
+    extra_codes = sorted(mapped - set(official) - senior_codes)
     if missing:
-        fail('official codes with no atomic skill: ' + ', '.join(missing))
+        fail('F–10 codes with no atomic skill: ' + ', '.join(missing))
+    if missing_senior:
+        fail('senior codes with no atomic skill: ' + ', '.join(missing_senior[:12]))
     if extra_codes:
-        fail('skills mapped to unknown codes: ' + ', '.join(extra_codes))
-    ok('100% official coverage: 240/240 ACARA V9 Mathematics F–10 codes')
+        fail('skills mapped to unknown codes: ' + ', '.join(extra_codes[:12]))
+    ok('100% official coverage: 240/240 F–10 codes and 610/610 senior codes')
 
-    if not MIN_SKILLS <= len(skills) <= MAX_SKILLS:
-        fail('skill count %d is outside the MVP range %d–%d' % (len(skills), MIN_SKILLS, MAX_SKILLS))
-    ok('target granularity: %d atomic skills (range %d–%d)' % (len(skills), MIN_SKILLS, MAX_SKILLS))
+    f10_skills = [s for s in skills.values() if s['year'] <= 10]
+    if not MIN_SKILLS <= len(f10_skills) <= MAX_SKILLS:
+        fail('F–10 skill count %d is outside the MVP range %d–%d' % (len(f10_skills), MIN_SKILLS, MAX_SKILLS))
+    ok('F–10 granularity: %d atomic skills (range %d–%d); K–12 total %d' % (
+        len(f10_skills), MIN_SKILLS, MAX_SKILLS, len(skills)))
 
     per_code = defaultdict(int)
     for skill in skills.values():
-        if skill['foundation_bridge']:
+        if skill.get('supplementary'):
+            if skill.get('source_code'):
+                fail('supplementary skill has an ACARA code: ' + skill['id'])
+            if not skill['id'].startswith('PML.MATH.SUPP.'):
+                fail('supplementary id is not labelled: ' + skill['id'])
+        elif skill['foundation_bridge']:
             if skill.get('source_code'):
                 fail('bridge skill has an ACARA code: ' + skill['id'])
             if not skill['id'].startswith('PML.MATH.BRIDGE.'):
@@ -112,10 +152,16 @@ def main():
         for field in ('title', 'description', 'example'):
             if not str(skill.get(field, '')).strip():
                 fail('missing English %s for %s' % (field, skill['id']))
-    bad_split = [c for c, n in per_code.items() if not 3 <= n <= 5]
-    if bad_split:
-        fail('codes outside 3–5 skills: ' + ', '.join(bad_split[:12]))
-    ok('every official code splits into 3–5 atomic skills; bridges are labelled and uncoded')
+        blob = ' '.join(str(skill.get(k, '')) for k in ('title', 'description', 'example', 'id'))
+        if 'NESA' in blob or 'NSW' in blob:
+            fail('NESA/NSW wording found in ' + skill['id'])
+    bad_f10 = [c for c, n in per_code.items() if c.startswith('AC9') and not 3 <= n <= 5]
+    bad_senior = [c for c, n in per_code.items() if c in senior_codes and not 1 <= n <= 3]
+    if bad_f10:
+        fail('F–10 codes outside 3–5 skills: ' + ', '.join(bad_f10[:12]))
+    if bad_senior:
+        fail('senior codes outside 1–3 skills: ' + ', '.join(bad_senior[:12]))
+    ok('F–10 codes split into 3–5 skills; senior codes split into 1–3 skills; bridges and supplementary skills are uncoded')
 
     preds = defaultdict(list)
     succs = defaultdict(list)
@@ -156,10 +202,10 @@ def main():
         if not (ancestry(skill_id, preds) & foundation):
             no_path.append(skill_id)
     if orphans:
-        fail('Year 1–10 skills with no prerequisite: ' + ', '.join(orphans[:12]))
+        fail('Year 1–12 skills with no prerequisite: ' + ', '.join(orphans[:12]))
     if no_path:
-        fail('Year 1–10 skills with no path to Foundation: ' + ', '.join(no_path[:12]))
-    ok('every Year 1–10 skill has a prerequisite and a path back to Foundation')
+        fail('Year 1–12 skills with no path to Foundation: ' + ', '.join(no_path[:12]))
+    ok('every Year 1–12 skill has a prerequisite and a path back to Foundation')
 
     # Cross-strand / pedagogical spot checks
     checks = [
@@ -214,9 +260,47 @@ def main():
         fail('graphical simultaneous equations do not trace back to gradient')
     ok('AC9M10A02 graphical interpretation traces back to gradient')
 
+    senior_checks = [
+        ('Year 12 Methods integration', 'ACMMM132.1', {
+            'F–10 algebra or gradient': lambda s: (s.get('source_code') or '').startswith('AC9M') and s['year'] <= 10,
+            'Year 11 Methods': lambda s: s.get('course') == 'Mathematical Methods' and s['year'] == 11,
+            'derivative or anti-derivative': lambda s: 'deriv' in s['title'].lower() or 'integr' in s['title'].lower() or (s.get('source_code') or '').startswith('ACMMM'),
+        }),
+        ('Year 12 Specialist complex numbers or mechanics', 'ACMSM125.1', {
+            'complex numbers or integration': lambda s: 'complex' in s['title'].lower() or 'integr' in s['title'].lower() or (s.get('source_code') or '').startswith('ACMSM'),
+            'Year 11 Specialist or Methods': lambda s: s['year'] == 11 and s.get('course') in {'Specialist Mathematics', 'Mathematical Methods'},
+            'F–10 foundation': lambda s: s['year'] == 0,
+        }),
+        ('Year 12 General networks or finance', 'ACMGM099.1', {
+            'annuity or loan or network': lambda s: any(w in s['title'].lower() for w in ('annuit', 'loan', 'interest', 'network')),
+            'Year 10 networks or finance': lambda s: (s.get('source_code') or '') in {'AC9M10SP02', 'AC9M10A04'} or s['year'] == 10,
+            'F–10 foundation': lambda s: s['year'] == 0,
+        }),
+    ]
+    for title, goal, requirements in senior_checks:
+        if goal not in skills:
+            fail('senior spot-check skill missing: ' + goal)
+        nodes = print_chain(title, goal, skills, preds)
+        ancestor_skills = [skills[i] for i in nodes]
+        for label, pred in requirements.items():
+            if not any(pred(s) for s in ancestor_skills):
+                fail('%s ancestry is missing %s' % (title, label))
+            print('  connected:', label)
+        ok(title + ' ancestry includes the required earlier branches')
+
+    path = year_first_path('ACMMM132.1', skills, preds)
+    years = [skills[i]['year'] for i in path]
+    if years != sorted(years):
+        fail('year-first path is not ordered by year: ' + ', '.join(map(str, years[:20])))
+    if path[-1] != 'ACMMM132.1':
+        fail('year-first path does not end at the goal')
+    ok('generated learning path respects year-level-first topological ordering')
+
     print('\nAll Mathematics graph self-checks passed.')
-    print('skills=%d edges=%d bridges=%d' % (
-        len(skills), len(edges), sum(1 for s in skills.values() if s['foundation_bridge'])))
+    print('skills=%d edges=%d bridges=%d supplementary=%d' % (
+        len(skills), len(edges),
+        sum(1 for s in skills.values() if s['foundation_bridge']),
+        sum(1 for s in skills.values() if s.get('supplementary'))))
 
 
 if __name__ == '__main__':

@@ -60,13 +60,15 @@ python3 tests/feedback_test.py release/PlotMyLearning-6.8-Public.html   # option
 - `data/curriculum.sql` — all curriculum data as plain SQL text.
 - `data/math_skills.json` — Mathematics atomic skills and the rebuilt prerequisite graph (preview only).
 - `tools/` — build script, route reference (`route.py`) and link builders (`link.py`, `map.py`).
-- `preview/PlotMyLearning-math-skills-preview.html` — offline preview that keeps the other 7 subjects and uses the new Mathematics skills.
+- `data/acara_senior_math.json` — senior ACARA Mathematics codes and official descriptions used by the Year 11–12 preview.
+- `preview/PlotMyLearning-math-skills-preview.html` — offline preview that keeps the other 7 subjects and uses the Foundation to Year 12 Mathematics skills.
 - `tests/` — offline tests.
 - `docs/screenshots/` — screenshots used in this README.
 
 Rebuild the Mathematics preview:
 
 ```sh
+python3 tools/extract_senior_math.py
 python3 tools/compile_math_skills.py
 python3 tests/verify_math_graph.py
 python3 tools/build_math_preview.py

@@ -60,20 +60,26 @@ def main():
         if a['strand'] != b['strand']:
             cross += 1
 
-    year_order = ['Foundation Year'] + ['Year %d' % n for n in range(1, 11)]
+    senior = json.loads((ROOT / 'data' / 'acara_senior_math.json').read_text(encoding='utf-8'))
+    by_course = Counter((s.get('course') or 'F–10 Mathematics') for s in skills.values() if s['year'] >= 11)
+    year_order = ['Foundation Year'] + ['Year %d' % n for n in range(1, 13)]
     lines = [
         '# Mathematics skill decomposition — audit report',
         '',
-        'Plot My Learning preview. Australian Curriculum V9 Mathematics, Foundation to Year 10.',
+        'Plot My Learning preview. Foundation to Year 10 uses Australian Curriculum V9.',
+        'Year 11–12 uses the supplied ACARA Senior Secondary Mathematics code list, with Units 1–2 mapped to Year 11 and Units 3–4 mapped to Year 12.',
         'Official content descriptions remain © ACARA, licensed under CC BY 4.0.',
         'The atomic skills and suggested prerequisite links are by Plot My Learning.',
         'ACARA does not endorse this product. This report is not an official ACARA document.',
+        'No NSW/NESA curriculum material is included.',
         '',
         '## Coverage summary',
         '',
         '- Official ACARA V9 Mathematics F–10 content descriptions: **%d / %d** mapped' % (len(official), len(official)),
+        '- Official senior ACARA Mathematics codes: **%d / %d** mapped' % (senior['count'], senior['count']),
         '- Atomic Mathematics skills: **%d**' % len(skills),
         '- Supplementary foundational bridges (no invented ACARA code): **%d**' % sum(1 for s in skills.values() if s['foundation_bridge']),
+        '- Original upper-secondary supplementary skills: **%d**' % sum(1 for s in skills.values() if s.get('supplementary')),
         '- Prerequisite edges: **%d**' % len(DATA['edges']),
         '- Cross-strand prerequisite edges: **%d**' % cross,
         '',
@@ -83,7 +89,17 @@ def main():
         '|---|---:|',
     ]
     for level in year_order:
-        lines.append('| %s | %d |' % (level, by_year[level]))
+        count = sum(1 for s in skills.values() if s['level'] == level or s['level'].startswith(level + ' ·'))
+        lines.append('| %s | %d |' % (level, count))
+    lines += [
+        '',
+        '### Senior skills by course',
+        '',
+        '| Course | Atomic skills |',
+        '|---|---:|',
+    ]
+    for course, count in sorted(by_course.items()):
+        lines.append('| %s | %d |' % (course, count))
     lines += [
         '',
         '### Skills by strand',
@@ -160,6 +176,41 @@ def main():
             'AC9M3N02', 'AC9M5N04', 'AC9M6N07', 'AC9M3P01', 'AC9M6P01', 'AC9M7P01',
             'AC9M8P02', 'AC9M10ST04',
         } or s['id'] == 'AC9M10P01.3',
+    ])
+    lines += [
+        '',
+        '### 5. Year 12 Mathematical Methods integration (`ACMMM132`)',
+        '',
+        'Goal skill: `ACMMM132.1` — Calculate the area under a curve.',
+        '',
+    ]
+    lines += chain_lines('ACMMM132.1', skills, preds, [
+        lambda s: s['year'] in {0, 10, 11, 12} and (
+            s['id'] == 'ACMMM132.1' or (s.get('course') == 'Mathematical Methods' and s['id'].endswith('.1'))
+            or (s.get('source_code') or '') in {'AC9M9A03', 'AC9M10A03', 'AC9M8A02'}
+        ),
+    ])
+    lines += [
+        '',
+        '### 6. Year 12 Specialist Mathematics volumes of revolution (`ACMSM125`)',
+        '',
+        'Goal skill: `ACMSM125.1` — Determine volumes of solids of revolution about either axis.',
+        '',
+    ]
+    lines += chain_lines('ACMSM125.1', skills, preds, [
+        lambda s: s['id'] == 'ACMSM125.1' or (s.get('course') == 'Specialist Mathematics' and 'complex' in s['title'].lower())
+        or (s.get('source_code') or '') in {'AC9M10A03', 'AC9M8M06'},
+    ])
+    lines += [
+        '',
+        '### 7. Year 12 General Mathematics annuities (`ACMGM099`)',
+        '',
+        'Goal skill: `ACMGM099.1` — Use a recurrence relation to model an annuity.',
+        '',
+    ]
+    lines += chain_lines('ACMGM099.1', skills, preds, [
+        lambda s: s['id'] == 'ACMGM099.1' or 'annuit' in s['title'].lower() or 'interest' in s['title'].lower()
+        or (s.get('source_code') or '') in {'AC9M10A04', 'AC9M10SP02'},
     ])
     lines += [
         '',

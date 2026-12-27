@@ -46,6 +46,9 @@ with sync_playwright() as p:
     ok('Science subject still intact', page.is_visible('#hits') and page.locator('#hits .item').count() > 0)
     page.click('#hits button:has-text("Cancel")')
 
+    opts = page.eval_on_selector_all('#level option', 'o=>o.map(x=>x.textContent)')
+    ok('grade picker includes Year 11 and Year 12', any('Year 11' in o for o in opts) and any('Year 12' in o for o in opts), opts[-2:])
+
     page.select_option('#level', '')
     page.fill('#q', 'simultaneous equations')
     page.press('#q', 'Enter')
@@ -53,9 +56,27 @@ with sync_playwright() as p:
     goal_text = page.inner_text('#result')
     steps = page.locator('#result .step').count()
     ok('Year 10 simultaneous equations path opens', steps > 20, '%d steps' % steps)
+    labels = page.locator('#result .step small').all_inner_texts()
+    years = []
+    for label in labels:
+        if 'Foundation' in label:
+            years.append(0)
+        else:
+            digits = ''.join(ch for ch in label.split('Year')[-1] if ch.isdigit())
+            years.append(int(digits) if digits else 99)
+    ok('path steps stay in year order', years == sorted(years), years[:6])
     ok('path mentions simultaneous equations', 'simultaneous' in goal_text.lower(), goal_text.split('\n')[0][:80])
     page.wait_for_timeout(800)
     page.screenshot(path=str(shots / 'math-preview-path.png'))
+
+    page.fill('#q', 'area under a curve')
+    page.press('#q', 'Enter')
+    page.wait_for_selector('#pathBar:not([hidden])', timeout=20000)
+    y12_steps = page.locator('#result .step').count()
+    y12_text = page.inner_text('#result')
+    ok('Year 12 Methods path opens', y12_steps > 40 and 'Year 12' in y12_text, '%d steps' % y12_steps)
+    page.wait_for_timeout(800)
+    page.screenshot(path=str(shots / 'math-preview-y12-path.png'))
 
     page.click('#pathBar button:has-text("Save path")')
     with page.expect_download() as download:
