@@ -1,42 +1,31 @@
-"""Fast check: glass card is zoom-gated on the globe and scales with zoom.
-Usage: python3 tests/zoom_glass_check.py path/to/PlotMyLearning-Preview.html [screenshot-folder]"""
+"""Check the hex globe and the learning-path topic card.
+Usage: python3 tests/zoom_glass_check.py path/to/PlotMyLearning.html [screenshot-folder]
+
+On the globe, hovering never opens a floating card. Zooming in shows topic names,
+and zooming further draws the old card inside the hexagon under the pointer.
+The learning path still uses the floating card.
+"""
 import sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 html = Path(sys.argv[1]).resolve()
 shots = Path(sys.argv[2]) if len(sys.argv) > 2 else html.parent
+shots.mkdir(parents=True, exist_ok=True)
 results = []; errors = []; external = []
 SHOWN = '(()=>{const g=document.getElementById("glass");return !g.hidden&&!g.classList.contains("closing")})()'
+INHEX = '(()=>{const g=document.getElementById("glass");return !g.hidden&&g.classList.contains("in-hex")})()'
 
 def ok(name, cond, detail=''):
     results.append(bool(cond)); print(('PASS ' if cond else 'FAIL ') + name + (' - ' + str(detail) if detail else ''), flush=True)
 
-def zoom(pg): return float(pg.get_attribute('#world', 'data-zoom'))
+def state(pg):
+    return pg.evaluate("""()=>{const c=document.getElementById('world');return {zoom:+c.dataset.zoom,hex:c.dataset.hex,ap:+c.dataset.ap,mode:c.dataset.mode}}""")
 
-def candidates(pg):
-    return pg.evaluate("""()=>{const c=document.getElementById('world'),d=c.getContext('2d').getImageData(0,0,c.width,c.height).data,s=c.width/c.clientWidth,out=[];
-      for(let y=20;y<c.clientHeight-60;y+=3)for(let x=20;x<c.clientWidth-20;x+=3){const k=(Math.round(y*s)*c.width+Math.round(x*s))*4;const R=d[k],G=d[k+1],B=d[k+2];if(Math.max(R,G,B)>200&&Math.max(R,G,B)-Math.min(R,G,B)>60)out.push([x,y])}
-      return out}""")
-
-def hover_dot(pg, r):
-    pg.mouse.move(r[0] + 4, r[1] + r[3] - 4)
-    for x, y in candidates(pg)[::2]:
-        pg.mouse.move(r[0] + x, r[1] + y)
-        if pg.evaluate(SHOWN):
-            return (r[0] + x, r[1] + y)
-    return None
-
-def boxes(pg):
-    g = pg.locator('#glass').bounding_box(); s = pg.locator('#scene').bounding_box(); t = pg.locator('#tools').bounding_box()
-    return g, s, t
-
-def inside(g, s, t):
-    return g['x'] >= s['x'] and g['y'] >= s['y'] and g['x'] + g['width'] <= s['x'] + s['width'] + 1 and g['y'] + g['height'] <= t['y'] + 1
-
+chrome = '/usr/local/bin/google-chrome' if Path('/usr/local/bin/google-chrome').exists() else '/usr/bin/google-chrome'
 with sync_playwright() as p:
-    b = p.chromium.launch(executable_path='/usr/bin/google-chrome')
-    ctx = b.new_context(viewport={'width': 1440, 'height': 900})
+    b = p.chromium.launch(executable_path=chrome if Path(chrome).exists() else None)
+    ctx = b.new_context(viewport={'width': 1440, 'height': 900}, offline=True)
     ctx.set_default_timeout(10000)
     ctx.route('**/*', lambda r: r.continue_() if r.request.url.startswith(('file:', 'data:', 'blob:')) else (external.append(r.request.url), r.abort()))
     pg = ctx.new_page()
@@ -44,78 +33,78 @@ with sync_playwright() as p:
     pg.on('pageerror', lambda e: errors.append(str(e)))
     pg.goto(html.as_uri()); pg.wait_for_function("!document.getElementById('q').disabled")
     pg.wait_for_timeout(400)
-    r = pg.evaluate("()=>{const r=document.getElementById('world').getBoundingClientRect();return [r.x,r.y,r.width,r.height]}")
+    box = pg.locator('#world').bounding_box()
+    cx, cy = box['x'] + box['width'] * .55, box['y'] + box['height'] * .46
     ok('old white tooltip removed', pg.locator('.tip').count() == 0)
-
-    # 1. zoom 1: hovering anywhere on the globe must not open the card
-    opened = False
-    for x, y in candidates(pg)[::2]:
-        pg.mouse.move(r[0] + x, r[1] + y)
-        if pg.evaluate(SHOWN): opened = True; break
-    ok('home zoom 1: hovering dots does not open the glass card', zoom(pg) == 1 and not opened and not pg.evaluate(SHOWN))
-
-    # 2. ~2.6x compact card
-    pg.mouse.move(r[0] + r[2] * .55, r[1] + r[3] * .45)
-    while zoom(pg) < 2.6: pg.mouse.wheel(0, -60); pg.wait_for_timeout(20)
+    pg.mouse.move(cx, cy); pg.wait_for_timeout(200)
+    st = state(pg)
+    ok('home zoom 1 is the far hex map and hovering does not open a card', st['zoom'] == 1 and st['hex'] == 'far' and not pg.evaluate(SHOWN), st)
+    pg.locator('#scene').screenshot(path=str(shots / 'hex-far.png'))
+    for _ in range(48):
+        if state(pg)['hex'] == 'mid' and state(pg)['ap'] >= 60: break
+        pg.mouse.wheel(0, -100); pg.wait_for_timeout(16)
     pg.wait_for_timeout(200)
-    d = hover_dot(pg, r); pg.wait_for_timeout(350)
-    g, s, t = boxes(pg) if d else (None, None, None)
-    ok('home ~2.6x: hovering a dot opens the card', d is not None and pg.evaluate(SHOWN), (zoom(pg), d))
+    st = state(pg)
+    ok('zooming in shows topic names and still no card', st['hex'] == 'mid' and st['ap'] >= 28 and not pg.evaluate(SHOWN), st)
+    pg.locator('#scene').screenshot(path=str(shots / 'hex-mid.png'))
+    for _ in range(40):
+        st = state(pg)
+        if st['hex'] == 'deep' and pg.evaluate(INHEX): break
+        pg.mouse.wheel(0, -120); pg.wait_for_timeout(16)
+    pg.wait_for_timeout(300)
+    st = state(pg)
+    text = pg.locator('#glass').inner_text() if pg.evaluate(INHEX) else ''
+    ok('zooming further opens the topic inside the hexagon', st['hex'] == 'deep' and pg.evaluate(INHEX) and 'Make this my goal' in text and '·' in text, (st, text[:80]))
+    ok('in-hex card is clipped to a polygon', 'polygon' in (pg.locator('#glass').evaluate('g=>g.style.clipPath') or ''), )
+    pg.locator('#scene').screenshot(path=str(shots / 'hex-deep.png'))
+    z0 = state(pg)['zoom']
+    g = pg.locator('#glass').bounding_box()
     if g:
-        ok('home ~2.6x: card is compact (about 235-265px wide)', 230 <= g['width'] <= 268, round(g['width']))
-        ok('home ~2.6x: card inside scene and above tools', inside(g, s, t), [round(g['height'])])
-        pg.mouse.move(r[0] + 4, r[1] + 4); pg.screenshot(path=str(shots / 'preview-zoom-compact.png'))
-        pg.mouse.move(*d)
-    compact_w = g['width'] if g else 0
+        pg.mouse.move(g['x'] + g['width'] / 2, g['y'] + min(g['height'] * .45, 80))
+        pg.mouse.wheel(0, 180); pg.wait_for_timeout(200)
+        ok('wheel inside the hex scrolls the topic and does not zoom the globe', state(pg)['zoom'] == z0 and pg.evaluate(INHEX), (z0, state(pg)['zoom']))
+    pg.mouse.move(box['x'] + 8, box['y'] + 8); pg.wait_for_timeout(400)
+    ok('moving the pointer away leaves the open hex in place', pg.evaluate(INHEX))
+    pg.keyboard.press('Escape'); pg.wait_for_timeout(200)
+    ok('escape closes the in-hex topic', not pg.evaluate(SHOWN) and state(pg)['hex'] == 'deep')
+    pg.click('#reset'); pg.wait_for_timeout(250)
+    ok('reset returns to the far map', state(pg)['zoom'] == 1 and state(pg)['hex'] == 'far' and not pg.evaluate(SHOWN))
 
-    # 5a. glide into card keeps it open; wheel inside scrolls card not map
-    if g:
-        pg.mouse.move(g['x'] + g['width'] / 2, g['y'] + g['height'] / 2, steps=10); pg.wait_for_timeout(700)
-        ok('pointer inside card keeps it open', pg.evaluate(SHOWN))
-
-    # 3. zoom further to ~9x with card... zoom via wheel on canvas
-    pg.keyboard.press('Escape'); pg.wait_for_timeout(300)
-    pg.mouse.move(r[0] + r[2] * .55, r[1] + r[3] * .45)
-    while zoom(pg) < 9: pg.mouse.wheel(0, -80); pg.wait_for_timeout(20)
+    # Learning path keeps the floating card.
+    pg.click('#labels button:has-text("Science")')
     pg.wait_for_timeout(200)
-    d = hover_dot(pg, r); pg.wait_for_timeout(350)
-    ok('home ~9x: hovering a dot opens the card', d is not None and pg.evaluate(SHOWN), (zoom(pg), d))
-    if d:
-        g, s, t = boxes(pg)
-        ok('home ~9x: card is full reading size (about 350px wide) and larger than compact', g['width'] >= 340 and g['width'] > compact_w, [round(g['width']), round(compact_w)])
-        ok('home ~9x: card inside scene and above tools', inside(g, s, t), [round(g['height'])])
-        pg.screenshot(path=str(shots / 'preview-zoom-full.png'))
-        pg.mouse.move(g['x'] + g['width'] / 2, g['y'] + min(60, g['height'] / 2), steps=10); pg.wait_for_timeout(600)
-        ok('home ~9x: pointer inside card keeps it open', pg.evaluate(SHOWN))
-        z0 = zoom(pg)
-        pg.mouse.wheel(0, 150); pg.wait_for_timeout(300)
-        ok('wheel inside card does not change map zoom', zoom(pg) == z0, (z0, zoom(pg)))
-        # 5b. move away closes
-        pg.mouse.move(r[0] + r[2] - 6, r[1] + 6, steps=8); pg.wait_for_timeout(800)
-        ok('moving away closes the card', pg.locator('#glass').evaluate('g=>g.hidden'))
-
-    # 4. zoom back out below 2.2 closes automatically
-    d = hover_dot(pg, r); pg.wait_for_timeout(300)
-    was = pg.evaluate(SHOWN)
-    pg.mouse.move(r[0] + r[2] * .5, r[1] + r[3] * .92); pg.wait_for_timeout(700)  # leave the card
-    n = 0
-    while zoom(pg) > 2.1 and n < 60: pg.click('#minus'); pg.wait_for_timeout(30); n += 1  # zoom out with the minus button
+    ok('subject name still opens the topic list', pg.locator('#hits .item').count() > 0)
+    pg.click('#hits button:has-text("Cancel")')
+    pg.select_option('#level', '2'); pg.fill('#q', 'circuits'); pg.press('#q', 'Enter')
+    pg.wait_for_selector('#pathBar:not([hidden])')
     pg.wait_for_timeout(400)
-    ok('zooming back out below 2.2x closes the card', was and zoom(pg) < 2.2 and pg.locator('#glass').evaluate('g=>g.hidden'), (was, zoom(pg)))
+    ok('learning path is not a hex map', state(pg)['mode'] == 'path' and state(pg)['hex'] == 'path')
+    r = pg.evaluate("()=>{const c=document.getElementById('world').getBoundingClientRect();return [c.x,c.y,c.width,c.height]}")
+    opened = False
+    for x in range(40, int(r[2]) - 40, 28):
+        for y in range(40, int(r[3]) - 50, 28):
+            pg.mouse.move(r[0] + x, r[1] + y)
+            pg.wait_for_timeout(30)
+            if pg.evaluate(SHOWN) and not pg.evaluate(INHEX):
+                opened = True; break
+        if opened: break
+    ok('path view still opens the floating card, not an in-hex card', opened)
+    if opened:
+        pg.locator('#scene').screenshot(path=str(shots / 'path-card.png'))
 
-    # touch: tap on unzoomed globe does not open card
-    pg.click('#reset'); pg.wait_for_timeout(300)
-    m = b.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True)
-    m.set_default_timeout(10000)
+    m = b.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True, offline=True)
     mp = m.new_page(); mp.on('pageerror', lambda e: errors.append(str(e)))
     mp.goto(html.as_uri()); mp.wait_for_function("!document.getElementById('q').disabled")
-    mp.wait_for_timeout(400)
-    rr = mp.evaluate("()=>{const r=document.getElementById('world').getBoundingClientRect();return [r.x,r.y,r.width,r.height]}")
-    tapped = False
-    for x, y in candidates(mp)[::3]:
-        mp.touchscreen.tap(rr[0] + x, rr[1] + y); mp.wait_for_timeout(30)
-        if not mp.locator('#glass').evaluate('g=>g.hidden'): tapped = True; break
-    ok('phone home zoom 1: tapping the globe does not open the card', not tapped)
+    mp.wait_for_timeout(300)
+    rr = mp.locator('#world').bounding_box()
+    mp.touchscreen.tap(rr['x'] + rr['width'] / 2, rr['y'] + rr['height'] / 2)
+    mp.wait_for_timeout(250)
+    ok('phone far map: a tap does not open a card', not mp.evaluate(SHOWN) and mp.evaluate("document.getElementById('world').dataset.hex")=='far')
+    for _ in range(24):
+        mp.click('#plus'); mp.wait_for_timeout(20)
+    mp.wait_for_timeout(250)
+    phone = mp.evaluate("""()=>{const c=document.getElementById('world'),g=document.getElementById('glass');return {hex:c.dataset.hex,ap:+c.dataset.ap,open:!g.hidden&&g.classList.contains('in-hex')}}""")
+    ok('phone can zoom until a topic opens inside a hexagon', phone['open'] and phone['hex'] == 'deep', phone)
 
     ok('no network requests', not external, external[:3])
     ok('no JavaScript errors', not errors, errors[:3])

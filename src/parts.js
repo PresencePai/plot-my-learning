@@ -83,7 +83,7 @@ function feedback(){
 $('feedback').onclick=feedback;
 $('about').onclick=()=>{
  const box=el('div');
- box.append(el('h3','About this curriculum'),el('p','Explore '+ids.length.toLocaleString('en')+' topics from the Australian Curriculum, Version 9.0, Foundation to Year 10. Suggested paths use topic relationships and school levels. They are estimates, not official course requirements, and they do not replace a teacher’s judgement.'),el('p','Each dot represents a topic. Colours show subjects. Lines show selected connections.'));
+ box.append(el('h3','About this curriculum'),el('p','Explore '+ids.length.toLocaleString('en')+' topics from the Australian Curriculum, Version 9.0, Foundation to Year 10. Suggested paths use topic relationships and school levels. They are estimates, not official course requirements, and they do not replace a teacher’s judgement.'),el('p','Each hexagon on the globe is one topic. Colours show subjects. On a learning path, dots and lines show the suggested steps.'));
  const credits=el('details');credits.append(el('summary','Sources & copyright'));
  for(const [label,url,note] of [
   ['ACARA · Copyright and terms of use','https://www.australiancurriculum.edu.au/copyright-and-terms-of-use/','© Australian Curriculum, Assessment and Reporting Authority (ACARA) 2010 to present, unless otherwise indicated. This material was downloaded from the Australian Curriculum website (accessed 17 December 2026) and was modified (topics are shown with suggested links, short display titles and learning paths). The material is licensed under CC BY 4.0. Version updates are tracked in the ‘Curriculum version history’ section on the ‘About the Australian Curriculum’ page of the Australian Curriculum website.'],
