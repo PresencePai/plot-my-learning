@@ -1410,9 +1410,9 @@
       "course": "Chemistry",
       "unit": "Unit 1",
       "strand": "Atomic structure",
-      "title": "Isotopes are atoms of an element with the same number of protons but different numbers of neutrons; different isotopes of elements are represented using atomic symbols (for example, , )",
-      "description": "Practise this senior chemistry skill: Isotopes are atoms of an element with the same number of protons but different numbers of neutrons; different isotopes of elements are represented using atomic symbols (for example, , ).",
-      "example": "Check this Chemistry skill with a short case: Isotopes are atoms of an element with the same number of protons but different numbers of neutrons; different isotopes of elements are represented using atomic symbols (for example, , ). Use the values 2, 3 and 5 and confirm the result.",
+      "title": "Isotopes are atoms of an element with the same number of protons but different numbers of neutrons; different isotopes of elements are represented using atomic symbols (for example, carbon-12 and carbon-14)",
+      "description": "Practise this senior chemistry skill: Isotopes are atoms of an element with the same number of protons but different numbers of neutrons; different isotopes of elements are represented using atomic symbols (for example, carbon-12 and carbon-14).",
+      "example": "Check this Chemistry skill with a short case: Isotopes are atoms of an element with the same number of protons but different numbers of neutrons; different isotopes of elements are represented using atomic symbols (for example, carbon-12 and carbon-14). Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSCH019.1"
       ],
@@ -3755,9 +3755,9 @@
       "course": "Chemistry",
       "unit": "Unit 3",
       "strand": "Acids and bases",
-      "title": "Calculate pH from hydrogen-ion concentration",
-      "description": "Use the logarithmic pH relationship to turn a hydrogen-ion concentration into a pH value.",
-      "example": "[H+] = 1.0 x 10^-4 mol/L gives pH 4.",
+      "title": "Relate hydrogen-ion concentration [H+] to powers of ten",
+      "description": "Read a hydrogen-ion concentration written as a power of ten before turning it into a pH value.",
+      "example": "A hydrogen-ion concentration of 1.0 x 10^-3 mol/L is 0.001 mol/L.",
       "prerequisites": [
         "ACSCH066.1",
         "ACMMM152.1",

@@ -37,6 +37,10 @@ def visible_problems(text):
         problems.append('garbled notation')
     if re.search(r'Use this .* skill on a short worked example', text or '', re.I):
         problems.append('placeholder example')
+    if re.search(r'[A-Za-z]\*|\*[A-Za-z]', text or ''):
+        problems.append('stray markdown asterisk')
+    if 'approaches 0(' in (text or '') or ' ,' in (text or ''):
+        problems.append('limit spacing or space before punctuation')
     return problems
 
 

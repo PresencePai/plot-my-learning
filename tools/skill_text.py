@@ -29,8 +29,9 @@ REPLACEMENTS = {
     '√': 'sqrt',
     '□': 'square',
     '½': '1/2',
-    '²': '^2',
-    '³': '^3',
+    '⁰': '^0',
+    '⁻': '^-',
+    '≈': ' approximately ',
     'ø': 'o',
     'Ø': 'O',
     'è': 'e',
@@ -174,6 +175,11 @@ def clean_notation(text):
     text = re.sub(r'_\{([^{}]+)\}', r'_\1', text)
     text = text.replace('\\', '')
     text = text.replace('{', '').replace('}', '')
+    text = re.sub(
+        r'[⁰¹²³⁴⁵⁶⁷⁸⁹]+',
+        lambda m: '^' + ''.join(str('⁰¹²³⁴⁵⁶⁷⁸⁹'.index(ch)) for ch in m.group(0)),
+        text,
+    )
     for src, dst in REPLACEMENTS.items():
         text = text.replace(src, dst)
     text = text.replace('_a^b', ' from a to b ')
@@ -181,15 +187,49 @@ def clean_notation(text):
     text = re.sub(r'(\d/\d)([A-Za-z])', r'\1 \2', text)
     text = re.sub(r'\s+', ' ', text).strip(' .,;')
     text = text.replace(',,', ',').replace(';;', ';')
-    text = SOURCE_COMPLETIONS.get(text, text)
+    text = SOURCE_COMPLETIONS.get(text, SOURCE_COMPLETIONS.get(text + '.', text))
     for src, dst in SOURCE_REPAIRS:
         text = text.replace(src, dst)
+    text = tidy_skill_text(text)
     text = text.replace("f^(' )", "f'").replace("f^( ')", "f'")
     text = re.sub(r'limit _([A-Za-z]+(?: [A-Za-z]+)?) approaches', r'limit as \1 approaches', text)
     text = text.replace('limit _delta x approaches', 'limit as delta x approaches')
     text = text.replace('ninN', 'n in N')
     text = text.replace('log_25', 'log base 2 of 5')
     text = re.sub(r'\b([A-Za-z]+)_([A-Za-z0-9]+)\b', r'\1 sub \2', text)
+    return text
+
+
+def tidy_skill_text(text):
+    text = text or ''
+    text = re.sub(r'(?<=[A-Za-z])\*+|\*+(?=[A-Za-z])', '', text)
+    text = text.replace(
+        'limit as h approaches 0 of (f(x+h)-f(x))/(h)',
+        'limit as h approaches 0 of (f(x+h)-f(x))/h',
+    )
+    text = text.replace(
+        'limit as h approaches 0(f(x+h)-f(x))/(h)',
+        'limit as h approaches 0 of (f(x+h)-f(x))/h',
+    )
+    text = text.replace(
+        'limit as delta x approaches 0(delta y)/(delta x)',
+        'limit as delta x approaches 0 of (delta y)/(delta x)',
+    )
+    text = re.sub(r'approaches 0\(', 'approaches 0 of (', text)
+    text = re.sub(r'\s+([,.;:])', r'\1', text)
+    text = re.sub(r',\s*,+', ',', text)
+    text = text.replace(',,', ',')
+    text = text.replace('AX=B', 'AX = B')
+    text = re.sub(r'lambda _(\d)([A-Za-z])', r'lambda sub \1 \2', text)
+    text = text.replace(
+        'atomic symbols (for example, )',
+        'atomic symbols (for example, carbon-12 and carbon-14)',
+    )
+    text = text.replace(
+        'atomic symbols (for example, , )',
+        'atomic symbols (for example, carbon-12 and carbon-14)',
+    )
+    text = re.sub(r'\s+', ' ', text).strip()
     return text
 
 
@@ -277,17 +317,17 @@ def concrete_example(text, course):
         return 'C(5, 2) = 10, so there are 10 ways to choose 2 students from 5.'
     if 'sine and cosine rules' in low or 'sine rule' in low:
         return 'In a triangle with sides 7 and 9 and included angle 30 degrees, the area is (1/2)*7*9*sin(30 degrees).'
+    if 'matrix' in low or 'matrices' in low:
+        return 'A 2 by 2 matrix can store the links in a small network.'
     if 'vector' in low:
         return 'The vector (3, 4) has magnitude 5.'
     if 'complex' in low:
         return 'The complex number 3 + 4i has modulus 5.'
-    if 'matrix' in low or 'matrices' in low:
-        return 'A 2 by 2 matrix can store the links in a small network.'
     if 'sine' in low or 'cosine' in low or 'trig' in low or 'radian' in low:
         return 'sin(30 degrees) = 1/2, and 180 degrees equals pi radians.'
     if 'kw' in low and 'hydroxide' in low:
         return 'If [OH-] = 1.0 x 10^-4 mol/L, then [H+] = Kw / [OH-] = 1.0 x 10^-10 mol/L.'
-    if 'ph' in low or 'hydrogen ion' in low:
+    if re.search(r'\bph\b', low) or 'hydrogen ion' in low or 'hydrogen-ion' in low:
         return 'A solution with hydrogen ion concentration 0.001 mol/L has pH 3.'
     if 'mole' in low:
         return '18 g of water is 1 mole of water molecules.'

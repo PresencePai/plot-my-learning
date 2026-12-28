@@ -8361,7 +8361,7 @@
       "strand": "Measurement",
       "title": "Formulate a practical ratio problem",
       "description": "Write a practical problem using a ratio.",
-      "example": "Mix paint in the ratio 2 : 3.",
+      "example": "Mix paint in the ratio 2: 3.",
       "prerequisites": [
         "AC9M7N08.1"
       ],
@@ -8534,7 +8534,7 @@
       "strand": "Number",
       "title": "Write place values as powers of 10",
       "description": "Write expanded notation using powers of 10.",
-      "example": "4507 = 4 x 10^3 + 5 x 10^2 + 7 x 10.",
+      "example": "4507 = 4 x 10^3 + 5 x 10^2 + 7 x 10^0.",
       "prerequisites": [
         "AC9M7N03.1",
         "AC9M4N05.3"
@@ -8552,7 +8552,7 @@
       "strand": "Number",
       "title": "Interpret a number written with powers of 10",
       "description": "Read a number written in expanded form with powers of 10.",
-      "example": "3 x 10 + 2 x 10 = 30 020.",
+      "example": "3 x 10^4 + 2 x 10^1 = 30 020.",
       "prerequisites": [
         "AC9M7N03.2"
       ],
@@ -8813,7 +8813,7 @@
       "strand": "Number",
       "title": "Recognise and write a ratio",
       "description": "Recognise a ratio as a comparison of two or more quantities.",
-      "example": "The ratio of red to blue counters is 2 : 5.",
+      "example": "The ratio of red to blue counters is 2: 5.",
       "prerequisites": [
         "AC9M6N07.1",
         "AC9M5N03.1"
@@ -8831,7 +8831,7 @@
       "strand": "Number",
       "title": "Find equivalent ratios",
       "description": "Find equivalent ratios by multiplying or dividing both parts by the same number.",
-      "example": "2 : 5 = 4 : 10 = 6 : 15.",
+      "example": "2: 5 = 4: 10 = 6: 15.",
       "prerequisites": [
         "AC9M7N08.1",
         "AC9M4N03.1"
@@ -8849,7 +8849,7 @@
       "strand": "Number",
       "title": "Solve a problem involving ratios",
       "description": "Solve a problem by sharing or scaling a quantity in a given ratio.",
-      "example": "Share $40 in the ratio 3 : 5. The parts are $15 and $25.",
+      "example": "Share $40 in the ratio 3: 5. The parts are $15 and $25.",
       "prerequisites": [
         "AC9M7N08.2"
       ],
@@ -10036,7 +10036,7 @@
       "strand": "Number",
       "title": "Use irrational numbers in applied contexts",
       "description": "Use an irrational number in an applied calculation, often with a rounded value.",
-      "example": "A circle calculation may use pi 3.14.",
+      "example": "A circle calculation may use pi approximately 3.14.",
       "prerequisites": [
         "AC9M8N01.2",
         "AC9M8M03.2"
@@ -10054,7 +10054,7 @@
       "strand": "Number",
       "title": "Apply the product and quotient exponent laws",
       "description": "Multiply or divide powers with the same base by adding or subtracting exponents.",
-      "example": "2^3 x 2 = 2 ; 5 / 5^2 = 5.",
+      "example": "2^3 x 2^4 = 2^7; 5^6 / 5^2 = 5^4.",
       "prerequisites": [
         "AC9M7N02.2"
       ],
@@ -10071,7 +10071,7 @@
       "strand": "Number",
       "title": "Apply the power of a power law",
       "description": "Raise a power to another power by multiplying exponents.",
-      "example": "(3^2) = 3.",
+      "example": "(3^2)^4 = 3^8.",
       "prerequisites": [
         "AC9M8N02.1"
       ],
@@ -10088,7 +10088,7 @@
       "strand": "Number",
       "title": "Use the zero exponent",
       "description": "Use the rule that a non-zero number to the power 0 equals 1.",
-      "example": "7 = 1.",
+      "example": "7^0 = 1.",
       "prerequisites": [
         "AC9M8N02.2"
       ],
@@ -10869,7 +10869,7 @@
       "strand": "Algebra",
       "title": "Apply exponent laws with integer exponents",
       "description": "Apply exponent laws to numerical expressions that include negative exponents.",
-      "example": "2 ^3 = 1/8; 5^2 x 5 = 5 ^2.",
+      "example": "2^-^3 = 1/8; 5^2 x 5^-^4 = 5^-^2.",
       "prerequisites": [
         "AC9M8N02.3",
         "AC9M8N04.1"
@@ -10887,7 +10887,7 @@
       "strand": "Algebra",
       "title": "Simplify expressions with variable exponents",
       "description": "Simplify algebraic expressions that use exponent laws with variables.",
-      "example": "x^3 x x = x ; (y^2)^3 = y.",
+      "example": "x^3 x x^4 = x^7; (y^2)^3 = y^6.",
       "prerequisites": [
         "AC9M9A01.1",
         "AC9M8A01.4"
@@ -10905,7 +10905,7 @@
       "strand": "Algebra",
       "title": "Evaluate an expression with integer exponents",
       "description": "Evaluate a numerical expression that uses positive, negative or zero exponents.",
-      "example": "3 ^2 x 3 = 3^2 = 9.",
+      "example": "3^-^2 x 3^4 = 3^2 = 9.",
       "prerequisites": [
         "AC9M9A01.1"
       ],
@@ -11239,7 +11239,7 @@
       "strand": "Measurement",
       "title": "Write a very large or small number in scientific notation",
       "description": "Write a large or small measurement in scientific notation.",
-      "example": "3 400 000 = 3.4 x 10.",
+      "example": "3 400 000 = 3.4 x 10^6.",
       "prerequisites": [
         "AC9M7N03.2",
         "AC9M9A01.1"
@@ -11257,7 +11257,7 @@
       "strand": "Measurement",
       "title": "Calculate with measurements in scientific notation",
       "description": "Calculate with very large or very small measurements written in scientific notation.",
-      "example": "(2 x 10 ) x (3 x 10 ) = 6 x 10.",
+      "example": "(2 x 10^5) x (3 x 10^4) = 6 x 10^9.",
       "prerequisites": [
         "AC9M9M02.1"
       ],
@@ -11274,7 +11274,7 @@
       "strand": "Measurement",
       "title": "Interpret a scientific-notation result in context",
       "description": "Interpret a scientific-notation measurement or time scale in context.",
-      "example": "A bacterium 2 x 10 m long is 0.000002 m long.",
+      "example": "A bacterium 2 x 10^-^6 m long is 0.000002 m long.",
       "prerequisites": [
         "AC9M9M02.2"
       ],
@@ -11291,7 +11291,7 @@
       "strand": "Measurement",
       "title": "Solve a spatial problem with angle properties or similarity",
       "description": "Solve a spatial problem using angle properties, scale or similar figures.",
-      "example": "Similar triangles with scale factor 2 have corresponding sides in the ratio 1 : 2.",
+      "example": "Similar triangles with scale factor 2 have corresponding sides in the ratio 1: 2.",
       "prerequisites": [
         "AC9M8SP01.2",
         "AC9M7M04.3"
@@ -11397,7 +11397,7 @@
       "strand": "Measurement",
       "title": "Formulate a proportion, rate, ratio or scale problem",
       "description": "Formulate a practical or financial problem involving direct proportion, rate, ratio or scale.",
-      "example": "A map scale is 1 : 50 000.",
+      "example": "A map scale is 1: 50 000.",
       "prerequisites": [
         "AC9M8M07.2",
         "AC9M8M05.3"
@@ -11415,7 +11415,7 @@
       "strand": "Measurement",
       "title": "Solve the proportion or scale model",
       "description": "Solve the formulated problem.",
-      "example": "On a 1 : 50 000 map, 4 cm represents 2 km.",
+      "example": "On a 1: 50 000 map, 4 cm represents 2 km.",
       "prerequisites": [
         "AC9M9M05.1"
       ],
@@ -12083,7 +12083,7 @@
       "strand": "Algebra",
       "title": "Apply exponent laws to products, quotients and powers of variables",
       "description": "Simplify algebraic expressions using exponent laws for products, quotients and powers.",
-      "example": "(2x^3)^2 = 4x ; x / x^2 = x^3.",
+      "example": "(2x^3)^2 = 4x^6; x^5 / x^2 = x^3.",
       "prerequisites": [
         "AC9M9A01.2"
       ],
@@ -12118,7 +12118,7 @@
       "strand": "Algebra",
       "title": "Solve an equation that uses exponent laws",
       "description": "Solve an equation after simplifying with exponent laws and the distributive property.",
-      "example": "2(x^3 x x) = 16, so 2x = 16 and x = 8.",
+      "example": "2(x^3 x x) = 16, so 2x^4 = 16 and x^4 = 8.",
       "prerequisites": [
         "AC9M10A01.2",
         "AC9M8A02.2"
@@ -12516,7 +12516,7 @@
       "strand": "Measurement",
       "title": "Use inverse trigonometry to find an angle",
       "description": "Use inverse sine, cosine or tangent to find an unknown angle.",
-      "example": "If tan theta = 3/4, then theta 37 degrees.",
+      "example": "If tan theta = 3/4, then theta approximately 37 degrees.",
       "prerequisites": [
         "AC9M10M03.2"
       ],
@@ -12604,7 +12604,7 @@
       "strand": "Measurement",
       "title": "Formulate a proportion or scaling problem",
       "description": "Formulate a practical problem involving proportion or scaling of objects.",
-      "example": "A model car is built at scale 1 : 18.",
+      "example": "A model car is built at scale 1: 18.",
       "prerequisites": [
         "AC9M9M05.2",
         "AC9M9SP02.3"
@@ -12709,7 +12709,7 @@
       "unit": null,
       "strand": "Probability",
       "title": "Interpret conditional language",
-      "description": "Interpret phrases such as \"if ... then\", \"given\", \"of\" and \"knowing that\" in a probability situation.",
+      "description": "Interpret phrases such as \"if... then\", \"given\", \"of\" and \"knowing that\" in a probability situation.",
       "example": "\"The probability of rain given that it is cloudy\" is a conditional probability.",
       "prerequisites": [
         "AC9M9P01.3",
@@ -13829,7 +13829,7 @@
       "strand": "Number",
       "title": "Simplify a ratio",
       "description": "Write a ratio in simplest form.",
-      "example": "8 : 12 = 2 : 3.",
+      "example": "8: 12 = 2: 3.",
       "prerequisites": [
         "AC9M7N08.2",
         "AC9M5N02.1"
@@ -14044,7 +14044,7 @@
       "strand": "Algebra",
       "title": "Simplify a rational algebraic expression with exponents",
       "description": "Simplify a quotient of algebraic terms using exponent laws.",
-      "example": "(6x ) / (2x^2) = 3x^3.",
+      "example": "(6x^5) / (2x^2) = 3x^3.",
       "prerequisites": [
         "AC9M10A01.1"
       ],
@@ -14199,7 +14199,7 @@
       "strand": "Number",
       "title": "Simplify a numerical expression with several exponent laws",
       "description": "Simplify a numerical expression that needs more than one exponent law.",
-      "example": "(2^3 x 2^2)^2 = (2 )^2 = 2.",
+      "example": "(2^3 x 2^2)^2 = (2^5)^2 = 2^10.",
       "prerequisites": [
         "AC9M8N02.2",
         "AC9M8N02.3"
@@ -14956,7 +14956,7 @@
       "strand": "Number",
       "title": "Interpret information presented in graphs, such as conversion graphs, line graphs, step graphs, column graphs and picture graphs",
       "description": "Practise this senior skill: interpret information presented in graphs, such as conversion graphs, line graphs, step graphs, column graphs and picture graphs.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: interpret information presented in graphs, such as conversion graphs, line graphs, step graphs, column graphs and picture graphs. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "AC9M10A03.1",
         "AC9M10A05.1"
@@ -14991,7 +14991,7 @@
       "strand": "Number",
       "title": "Discuss and interpret graphs found in the media and in factual texts",
       "description": "Practise this senior skill: discuss and interpret graphs found in the media and in factual texts.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: discuss and interpret graphs found in the media and in factual texts. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM037.1"
       ],
@@ -15008,7 +15008,7 @@
       "strand": "Statistics",
       "title": "Determine which type of graph is best used to display a dataset",
       "description": "Practise this senior skill: determine which type of graph is best used to display a dataset.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: determine which type of graph is best used to display a dataset. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM039.1"
       ],
@@ -15042,7 +15042,7 @@
       "strand": "Statistics",
       "title": "Draw a line graph to represent any data that demonstrate a continuous change, such as hourly temperature",
       "description": "Practise this senior skill: draw a line graph to represent any data that demonstrate a continuous change, such as hourly temperature.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: draw a line graph to represent any data that demonstrate a continuous change, such as hourly temperature. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM041.1"
       ],
@@ -15374,7 +15374,7 @@
       "strand": "Measurement",
       "title": "Calculate the volumes of standard three-dimensional objects such as spheres, rectangular prisms, cylinders, cones, pyramids and composites in practical situations; for example, the volume of water contained in a swimming pool",
       "description": "Practise this senior skill: calculate the volumes of standard three-dimensional objects such as spheres, rectangular prisms, cylinders, cones, pyramids and composites in practical situations; for example, the volume of water contained in a swimming pool.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: calculate the volumes of standard three-dimensional objects such as spheres, rectangular prisms, cylinders, cones, pyramids and composites in practical situations; for example, the volume of water contained in a swimming pool. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM018.1"
       ],
@@ -15391,7 +15391,7 @@
       "strand": "Measurement",
       "title": "Calculate the surface areas of standard three-dimensional objects such as spheres, rectangular prisms, cylinders, cones, pyramids and composites in practical situations; for example, the surface area of a cylindrical food container",
       "description": "Practise this senior skill: calculate the surface areas of standard three-dimensional objects such as spheres, rectangular prisms, cylinders, cones, pyramids and composites in practical situations; for example, the surface area of a cylindrical food container.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: calculate the surface areas of standard three-dimensional objects such as spheres, rectangular prisms, cylinders, cones, pyramids and composites in practical situations; for example, the surface area of a cylindrical food container. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM019.1"
       ],
@@ -15528,7 +15528,7 @@
       "strand": "Number",
       "title": "Recognise features of the graph of y=mx+c, including its linear nature, its intercepts and its slope or gradient",
       "description": "Practise this senior skill: recognise features of the graph of y=mx+c, including its linear nature, its intercepts and its slope or gradient.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise features of the graph of y=mx+c, including its linear nature, its intercepts and its slope or gradient. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "AC9M8A02.2",
         "AC9M9A03.1",
@@ -15600,7 +15600,7 @@
       "strand": "Number",
       "title": "Recognise features of the graphs of y=x^2, y=a(x-b)^2+c, and y=a(x-b)(x-c) including their parabolic nature, turning points, axes of symmetry and intercepts",
       "description": "Practise this senior skill: recognise features of the graphs of y=x^2, y=a(x-b)^2+c, and y=a(x-b)(x-c) including their parabolic nature, turning points, axes of symmetry and intercepts.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise features of the graphs of y=x^2, y=a(x-b)^2+c, and y=a(x-b)(x-c) including their parabolic nature, turning points, axes of symmetry and intercepts. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM006.1"
       ],
@@ -15668,7 +15668,7 @@
       "strand": "Number",
       "title": "Recognise features of the graph of the general quadratic y=ax^2+bx+c",
       "description": "Practise this senior skill: recognise features of the graph of the general quadratic y=ax^2+bx+c.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise features of the graph of the general quadratic y=ax^2+bx+c. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM010.1"
       ],
@@ -15702,7 +15702,7 @@
       "strand": "Number",
       "title": "Recognise features of the graphs of y=(1)/(x) and y=(a)/(x-b), including their hyperbolic shapes, and their asymptotes",
       "description": "Practise this senior skill: recognise features of the graphs of y=(1)/(x) and y=(a)/(x-b), including their hyperbolic shapes, and their asymptotes.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise features of the graphs of y=(1)/(x) and y=(a)/(x-b), including their hyperbolic shapes, and their asymptotes. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM011.1"
       ],
@@ -15719,7 +15719,7 @@
       "strand": "Number",
       "title": "Recognise features of the graphs of y=x^n for n in N, n=-1 and n=1/2, including shape, and behaviour as x approaches infinity and x approaches - infinity",
       "description": "Practise this senior skill: recognise features of the graphs of y=x^n for n in N, n=-1 and n=1/2, including shape, and behaviour as x approaches infinity and x approaches - infinity.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise features of the graphs of y=x^n for n in N, n=-1 and n=1/2, including shape, and behaviour as x approaches infinity and x approaches - infinity. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM013.1"
       ],
@@ -15770,7 +15770,7 @@
       "strand": "Number",
       "title": "Recognise features of the graphs of y=x^3, y=a(x-b)^3+c and y=k(x-a)(x-b)(x-c), including shape, intercepts and behaviour as x approaches infinity and x approaches - infinity",
       "description": "Practise this senior skill: recognise features of the graphs of y=x^3, y=a(x-b)^3+c and y=k(x-a)(x-b)(x-c), including shape, intercepts and behaviour as x approaches infinity and x approaches - infinity.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise features of the graphs of y=x^3, y=a(x-b)^3+c and y=k(x-a)(x-b)(x-c), including shape, intercepts and behaviour as x approaches infinity and x approaches - infinity. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM016.1"
       ],
@@ -15821,7 +15821,7 @@
       "strand": "Number",
       "title": "Recognise features of the graphs of x^2+y^2=r^2 and (x-a)^2+(y-b)^2=r^2, including their circular shapes, their centres and their radii",
       "description": "Practise this senior skill: recognise features of the graphs of x^2+y^2=r^2 and (x-a)^2+(y-b)^2=r^2, including their circular shapes, their centres and their radii.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise features of the graphs of x^2+y^2=r^2 and (x-a)^2+(y-b)^2=r^2, including their circular shapes, their centres and their radii. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM018.1"
       ],
@@ -15838,7 +15838,7 @@
       "strand": "Number",
       "title": "Recognise features of the graph of y^2=x including its parabolic shape and its axis of symmetry",
       "description": "Practise this senior skill: recognise features of the graph of y^2=x including its parabolic shape and its axis of symmetry.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise features of the graph of y^2=x including its parabolic shape and its axis of symmetry. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM020.1"
       ],
@@ -15889,7 +15889,7 @@
       "strand": "Number",
       "title": "Understand the concept of the graph of a function",
       "description": "Practise this senior skill: understand the concept of the graph of a function.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: understand the concept of the graph of a function. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM023.1"
       ],
@@ -15906,7 +15906,7 @@
       "strand": "Number",
       "title": "Examine translations and the graphs of y=f(x)+a and y=f(x+b)",
       "description": "Practise this senior skill: examine translations and the graphs of y=f(x)+a and y=f(x+b).",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: examine translations and the graphs of y=f(x)+a and y=f(x+b). Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM024.1"
       ],
@@ -15923,7 +15923,7 @@
       "strand": "Number",
       "title": "Examine dilations and the graphs of y=cf(x) and y=f(kx)",
       "description": "Practise this senior skill: examine dilations and the graphs of y=cf(x) and y=f(kx).",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: examine dilations and the graphs of y=cf(x) and y=f(kx). Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM025.1"
       ],
@@ -15973,9 +15973,9 @@
       "course": "Mathematical Methods",
       "unit": "Unit 1",
       "strand": "Measurement",
-      "title": "Understand the unit circle definition of cos theta , sin theta and tan theta and periodicity using degrees",
-      "description": "Practise this senior skill: understand the unit circle definition of cos theta , sin theta and tan theta and periodicity using degrees.",
-      "example": "Check this Mathematical Methods skill with a short case: understand the unit circle definition of cos theta , sin theta and tan theta and periodicity using degrees. Use the values 2, 3 and 5 and confirm the result.",
+      "title": "Understand the unit circle definition of cos theta, sin theta and tan theta and periodicity using degrees",
+      "description": "Practise this senior skill: understand the unit circle definition of cos theta, sin theta and tan theta and periodicity using degrees.",
+      "example": "Check this Mathematical Methods skill with a short case: understand the unit circle definition of cos theta, sin theta and tan theta and periodicity using degrees. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM012.1"
       ],
@@ -16009,7 +16009,7 @@
       "strand": "Measurement",
       "title": "Establish and use the sine and cosine rules and the formula Area=1/2 bc sin A for the area of a triangle",
       "description": "Practise this senior skill: establish and use the sine and cosine rules and the formula Area=1/2 bc sin A for the area of a triangle.",
-      "example": "In a triangle with sides 7 and 9 and included angle 30 degrees, the area is (1/2)*7*9*sin(30 degrees).",
+      "example": "In a triangle with sides 7 and 9 and included angle 30 degrees, the area is (1/2)*7*9sin(30 degrees).",
       "prerequisites": [
         "ACMMM028.1"
       ],
@@ -16059,8 +16059,8 @@
       "course": "Mathematical Methods",
       "unit": "Unit 1",
       "strand": "Measurement",
-      "title": "Understand the unit circle definition of cos theta , sin theta and tan theta and periodicity using radians",
-      "description": "Practise this senior skill: understand the unit circle definition of cos theta , sin theta and tan theta and periodicity using radians.",
+      "title": "Understand the unit circle definition of cos theta, sin theta and tan theta and periodicity using radians",
+      "description": "Practise this senior skill: understand the unit circle definition of cos theta, sin theta and tan theta and periodicity using radians.",
       "example": "sin(30 degrees) = 1/2, and 180 degrees equals pi radians.",
       "prerequisites": [
         "ACMMM032.1"
@@ -16076,9 +16076,9 @@
       "course": "Mathematical Methods",
       "unit": "Unit 1",
       "strand": "Number",
-      "title": "Recognise the exact values of cos theta , sin theta and tan theta at integer multiples of (pi)/(6) and (pi)/(4)",
-      "description": "Practise this senior skill: recognise the exact values of cos theta , sin theta and tan theta at integer multiples of (pi)/(6) and (pi)/(4).",
-      "example": "Check this Mathematical Methods skill with a short case: recognise the exact values of cos theta , sin theta and tan theta at integer multiples of (pi)/(6) and (pi)/(4). Use the values 2, 3 and 5 and confirm the result.",
+      "title": "Recognise the exact values of cos theta, sin theta and tan theta at integer multiples of (pi)/(6) and (pi)/(4)",
+      "description": "Practise this senior skill: recognise the exact values of cos theta, sin theta and tan theta at integer multiples of (pi)/(6) and (pi)/(4).",
+      "example": "Check this Mathematical Methods skill with a short case: recognise the exact values of cos theta, sin theta and tan theta at integer multiples of (pi)/(6) and (pi)/(4). Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM030.1"
       ],
@@ -16095,7 +16095,7 @@
       "strand": "Number",
       "title": "Recognise the graphs of y= sin x, y= cos x, and y= tan x on extended domains",
       "description": "Practise this senior skill: recognise the graphs of y= sin x, y= cos x, and y= tan x on extended domains.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise the graphs of y= sin x, y= cos x, and y= tan x on extended domains. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM027.1"
       ],
@@ -16112,7 +16112,7 @@
       "strand": "Number",
       "title": "Examine amplitude changes and the graphs of y=a sin x and y=a cos x",
       "description": "Practise this senior skill: examine amplitude changes and the graphs of y=a sin x and y=a cos x.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: examine amplitude changes and the graphs of y=a sin x and y=a cos x. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM036.1"
       ],
@@ -16127,9 +16127,9 @@
       "course": "Mathematical Methods",
       "unit": "Unit 1",
       "strand": "Number",
-      "title": "Examine period changes and the graphs of y= sin bx, , y= cos bx, and y= tan bx",
-      "description": "Practise this senior skill: examine period changes and the graphs of y= sin bx, , y= cos bx, and y= tan bx.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "title": "Examine period changes and the graphs of y= sin bx, y= cos bx, and y= tan bx",
+      "description": "Practise this senior skill: examine period changes and the graphs of y= sin bx, y= cos bx, and y= tan bx.",
+      "example": "Check this Mathematical Methods skill with a short case: examine period changes and the graphs of y= sin bx, y= cos bx, and y= tan bx. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM037.1"
       ],
@@ -16146,7 +16146,7 @@
       "strand": "Number",
       "title": "Examine phase changes and the graphs of y= sin (x+c), y= cos (x+c) and y= tan (x+c) and the relationships sin (x+(pi)/(2))= cos x and cos (x-(pi)/(2))= sin x",
       "description": "Practise this senior skill: examine phase changes and the graphs of y= sin (x+c), y= cos (x+c) and y= tan (x+c) and the relationships sin (x+(pi)/(2))= cos x and cos (x-(pi)/(2))= sin x.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: examine phase changes and the graphs of y= sin (x+c), y= cos (x+c) and y= tan (x+c) and the relationships sin (x+(pi)/(2))= cos x and cos (x-(pi)/(2))= sin x. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM038.1"
       ],
@@ -16161,8 +16161,8 @@
       "course": "Mathematical Methods",
       "unit": "Unit 1",
       "strand": "Number",
-      "title": "V8.3 code in the supplied list; later published ACARA pages move from to . Surrounding official topic: trigonometric functions, phase, and identities",
-      "description": "Practise this senior skill: v8.3 code in the supplied list; later published ACARA pages move from to . Surrounding official topic: trigonometric functions, phase, and identities.",
+      "title": "Use trigonometric functions, phase shifts and identities",
+      "description": "Practise this senior skill: use trigonometric functions, phase shifts and identities.",
       "example": "sin(30 degrees) = 1/2, and 180 degrees equals pi radians.",
       "prerequisites": [
         "ACMMM034.1"
@@ -17262,7 +17262,7 @@
       "strand": "Statistics",
       "title": "Display categorical data in tables and column graphs",
       "description": "Practise this senior skill: display categorical data in tables and column graphs.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: display categorical data in tables and column graphs. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM042.1"
       ],
@@ -17997,7 +17997,7 @@
       "strand": "Number",
       "title": "Interpret distance-versus-time graphs",
       "description": "Practise this senior skill: interpret distance-versus-time graphs.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: interpret distance-versus-time graphs. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM045.1"
       ],
@@ -18205,7 +18205,7 @@
       "strand": "Measurement",
       "title": "Solve problems involving non-right-angled triangles using the sine rule (ambiguous case excluded) and the cosine rule",
       "description": "Practise this senior skill: solve problems involving non-right-angled triangles using the sine rule (ambiguous case excluded) and the cosine rule.",
-      "example": "In a triangle with sides 7 and 9 and included angle 30 degrees, the area is (1/2)*7*9*sin(30 degrees).",
+      "example": "In a triangle with sides 7 and 9 and included angle 30 degrees, the area is (1/2)*7*9sin(30 degrees).",
       "prerequisites": [
         "ACMGM034.1"
       ],
@@ -18273,7 +18273,7 @@
       "strand": "Number",
       "title": "Construct straight-line graphs both with and without the aid of technology",
       "description": "Practise this senior skill: construct straight-line graphs both with and without the aid of technology.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: construct straight-line graphs both with and without the aid of technology. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM031.1"
       ],
@@ -18290,7 +18290,7 @@
       "strand": "Number",
       "title": "Determine the slope and intercepts of a straight-line graph from both its equation and its plot",
       "description": "Practise this senior skill: determine the slope and intercepts of a straight-line graph from both its equation and its plot.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: determine the slope and intercepts of a straight-line graph from both its equation and its plot. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM040.1"
       ],
@@ -18307,7 +18307,7 @@
       "strand": "Number",
       "title": "Interpret, in context, the slope and intercept of a straight-line graph used to model and analyse a practical situation",
       "description": "Practise this senior skill: interpret, in context, the slope and intercept of a straight-line graph used to model and analyse a practical situation.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: interpret, in context, the slope and intercept of a straight-line graph used to model and analyse a practical situation. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM041.1"
       ],
@@ -18324,7 +18324,7 @@
       "strand": "Number",
       "title": "Construct and analyse a straight-line graph to model a given linear relationship; for example, modelling the cost of filling a fuel tank of a car against the number of litres of petrol required",
       "description": "Practise this senior skill: construct and analyse a straight-line graph to model a given linear relationship; for example, modelling the cost of filling a fuel tank of a car against the number of litres of petrol required.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: construct and analyse a straight-line graph to model a given linear relationship; for example, modelling the cost of filling a fuel tank of a car against the number of litres of petrol required. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM042.1"
       ],
@@ -18358,7 +18358,7 @@
       "strand": "Number",
       "title": "Solve practical problems that involve finding the point of intersection of two straight-line graphs; for example, determining the break-even point where cost and revenue are represented by linear equations",
       "description": "Practise this senior skill: solve practical problems that involve finding the point of intersection of two straight-line graphs; for example, determining the break-even point where cost and revenue are represented by linear equations.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: solve practical problems that involve finding the point of intersection of two straight-line graphs; for example, determining the break-even point where cost and revenue are represented by linear equations. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM043.1"
       ],
@@ -18375,7 +18375,7 @@
       "strand": "Number",
       "title": "Sketch piece-wise linear graphs and step graphs, using technology when appropriate",
       "description": "Practise this senior skill: sketch piece-wise linear graphs and step graphs, using technology when appropriate.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: sketch piece-wise linear graphs and step graphs, using technology when appropriate. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM045.1"
       ],
@@ -18392,7 +18392,7 @@
       "strand": "Number",
       "title": "Interpret piece-wise linear and step graphs used to model practical situations; for example, the tax paid as income increases, the change in the level of water in a tank over time when water is drawn off at different intervals and for different periods of time, the charging scheme for sending parcels of different weights through the post",
       "description": "Practise this senior skill: interpret piece-wise linear and step graphs used to model practical situations; for example, the tax paid as income increases, the change in the level of water in a tank over time when water is drawn off at different intervals and for different periods of time, the charging scheme for sending parcels of different weights through the post.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: interpret piece-wise linear and step graphs used to model practical situations; for example, the tax paid as income increases, the change in the level of water in a tank over time when water is drawn off at different intervals and for different periods of time, the charging scheme for sending parcels of different weights through the post. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM046.1"
       ],
@@ -18479,7 +18479,7 @@
       "strand": "Number",
       "title": "Recognise the qualitative features of the graph of y=a^x(a>0) including asymptotes, and of its translations y=a^x+b and y=a^(x+c)",
       "description": "Practise this senior skill: recognise the qualitative features of the graph of y=a^x(a>0) including asymptotes, and of its translations y=a^x+b and y=a^(x+c).",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise the qualitative features of the graph of y=a^x(a>0) including asymptotes, and of its translations y=a^x+b and y=a^(x+c). Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM039.1"
       ],
@@ -18736,7 +18736,7 @@
       "strand": "Number",
       "title": "Interpret the ratios (f(x+h)-f(x))/(h) and (delta y)/(delta x) as the slope or gradient of a chord or secant of the graph of y=f(x)",
       "description": "Practise this senior skill: interpret the ratios (f(x+h)-f(x))/(h) and (delta y)/(delta x) as the slope or gradient of a chord or secant of the graph of y=f(x).",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: interpret the ratios (f(x+h)-f(x))/(h) and (delta y)/(delta x) as the slope or gradient of a chord or secant of the graph of y=f(x). Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM065.1"
       ],
@@ -18768,8 +18768,8 @@
       "course": "Mathematical Methods",
       "unit": "Unit 2",
       "strand": "Algebra",
-      "title": "Define the derivative f'(x) as limit as h approaches 0(f(x+h)-f(x))/(h)",
-      "description": "Practise this senior skill: define the derivative f'(x) as limit as h approaches 0(f(x+h)-f(x))/(h).",
+      "title": "Define the derivative f'(x) as limit as h approaches 0 of (f(x+h)-f(x))/h",
+      "description": "Practise this senior skill: define the derivative f'(x) as limit as h approaches 0 of (f(x+h)-f(x))/h.",
       "example": "If y = x^3, the derivative is 3x^2, so the gradient at x = 2 is 12.",
       "prerequisites": [
         "ACMMM077.1"
@@ -18785,8 +18785,8 @@
       "course": "Mathematical Methods",
       "unit": "Unit 2",
       "strand": "Algebra",
-      "title": "Use the Leibniz notation for the derivative: (dy)/(dx)= limit as delta x approaches 0(delta y)/(delta x) and the correspondence (dy)/(dx)=f'(x) where y=f(x)",
-      "description": "Practise this senior skill: use the Leibniz notation for the derivative: (dy)/(dx)= limit as delta x approaches 0(delta y)/(delta x) and the correspondence (dy)/(dx)=f'(x) where y=f(x).",
+      "title": "Use the Leibniz notation for the derivative: (dy)/(dx)= limit as delta x approaches 0 of (delta y)/(delta x) and the correspondence (dy)/(dx)=f'(x) where y=f(x)",
+      "description": "Practise this senior skill: use the Leibniz notation for the derivative: (dy)/(dx)= limit as delta x approaches 0 of (delta y)/(delta x) and the correspondence (dy)/(dx)=f'(x) where y=f(x).",
       "example": "If y = x^3, the derivative is 3x^2, so the gradient at x = 2 is 12.",
       "prerequisites": [
         "ACMMM082.1"
@@ -18974,7 +18974,7 @@
       "strand": "Algebra",
       "title": "Construct and interpret position-time graphs, with velocity as the slope of the tangent",
       "description": "Practise this senior skill: construct and interpret position-time graphs, with velocity as the slope of the tangent.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: construct and interpret position-time graphs, with velocity as the slope of the tangent. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "AC9M10A03.1",
         "AC9M10A05.1",
@@ -19042,9 +19042,9 @@
       "course": "Specialist Mathematics",
       "unit": "Unit 2",
       "strand": "Number",
-      "title": "Find all solutions of f(a(x-b))=c where f is one of sin , cos or tan",
-      "description": "Practise this senior skill: find all solutions of f(a(x-b))=c where f is one of sin , cos or tan.",
-      "example": "Check this Specialist Mathematics skill with a short case: find all solutions of f(a(x-b))=c where f is one of sin , cos or tan. Use the values 2, 3 and 5 and confirm the result.",
+      "title": "Find all solutions of f(a(x-b))=c where f is one of sin, cos or tan",
+      "description": "Practise this senior skill: find all solutions of f(a(x-b))=c where f is one of sin, cos or tan.",
+      "example": "Check this Specialist Mathematics skill with a short case: find all solutions of f(a(x-b))=c where f is one of sin, cos or tan. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMSM041.1"
       ],
@@ -19059,9 +19059,9 @@
       "course": "Specialist Mathematics",
       "unit": "Unit 2",
       "strand": "Number",
-      "title": "Graph functions with rules of the form y=f(a(x-b)) where f is one of sin , cos or tan",
-      "description": "Practise this senior skill: graph functions with rules of the form y=f(a(x-b)) where f is one of sin , cos or tan.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "title": "Graph functions with rules of the form y=f(a(x-b)) where f is one of sin, cos or tan",
+      "description": "Practise this senior skill: graph functions with rules of the form y=f(a(x-b)) where f is one of sin, cos or tan.",
+      "example": "Check this Specialist Mathematics skill with a short case: graph functions with rules of the form y=f(a(x-b)) where f is one of sin, cos or tan. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "AC9M10A03.1",
         "AC9M10A05.1",
@@ -19151,7 +19151,7 @@
       "strand": "Number",
       "title": "Convert sums acosx+b sinx to R cos (x +/- alpha ) or R sin (x +/- alpha ) and apply these to sketch graphs, solve equations of the form acosx+bsinx=c and solve problems",
       "description": "Practise this senior skill: convert sums acosx+b sinx to R cos (x +/- alpha ) or R sin (x +/- alpha ) and apply these to sketch graphs, solve equations of the form acosx+bsinx=c and solve problems.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Specialist Mathematics skill with a short case: convert sums acosx+b sinx to R cos (x +/- alpha ) or R sin (x +/- alpha ) and apply these to sketch graphs, solve equations of the form acosx+bsinx=c and solve problems. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMSM043.1"
       ],
@@ -19235,9 +19235,9 @@
       "course": "Specialist Mathematics",
       "unit": "Unit 2",
       "strand": "Algebra",
-      "title": "Calculate the determinant and inverse of 2x2 matrices and solve matrix equations of the form AX=B , where A is a 2x2 matrix and X and B are column vectors",
-      "description": "Practise this senior skill: calculate the determinant and inverse of 2x2 matrices and solve matrix equations of the form AX=B , where A is a 2x2 matrix and X and B are column vectors.",
-      "example": "The vector (3, 4) has magnitude 5.",
+      "title": "Calculate the determinant and inverse of 2x2 matrices and solve matrix equations of the form AX = B, where A is a 2x2 matrix and X and B are column vectors",
+      "description": "Practise this senior skill: calculate the determinant and inverse of 2x2 matrices and solve matrix equations of the form AX = B, where A is a 2x2 matrix and X and B are column vectors.",
+      "example": "A 2 by 2 matrix can store the links in a small network.",
       "prerequisites": [
         "ACMSM022.1"
       ],
@@ -19269,8 +19269,8 @@
       "course": "Specialist Mathematics",
       "unit": "Unit 2",
       "strand": "Algebra",
-      "title": "Dilations of the form (x,y) -> ( lambda _1x, lambda _2y) , rotations about the origin and reflection in a line which passes through the origin, and the representations of these transformations by 2x2 matrices",
-      "description": "Practise this senior skill: dilations of the form (x,y) -> ( lambda _1x, lambda _2y) , rotations about the origin and reflection in a line which passes through the origin, and the representations of these transformations by 2x2 matrices.",
+      "title": "Dilations of the form (x,y) -> ( lambda sub 1 x, lambda sub 2 y), rotations about the origin and reflection in a line which passes through the origin, and the representations of these transformations by 2x2 matrices",
+      "description": "Practise this senior skill: dilations of the form (x,y) -> ( lambda sub 1 x, lambda sub 2 y), rotations about the origin and reflection in a line which passes through the origin, and the representations of these transformations by 2x2 matrices.",
       "example": "A 2 by 2 matrix can store the links in a small network.",
       "prerequisites": [
         "ACMSM052.1"
@@ -19733,7 +19733,7 @@
       "strand": "Measurement",
       "title": "Find the surface area of familiar solids, including cubes, rectangular and triangular prisms, spheres and cylinders",
       "description": "Practise this senior skill: find the surface area of familiar solids, including cubes, rectangular and triangular prisms, spheres and cylinders.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: find the surface area of familiar solids, including cubes, rectangular and triangular prisms, spheres and cylinders. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM094.1"
       ],
@@ -19886,7 +19886,7 @@
       "strand": "Measurement",
       "title": "Use formulas to find the volume of pyramids and spheres",
       "description": "Practise this senior skill: use formulas to find the volume of pyramids and spheres.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: use formulas to find the volume of pyramids and spheres. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM103.1"
       ],
@@ -20210,7 +20210,7 @@
       "strand": "Number",
       "title": "Graph linear functions for all values of with pencil and paper and with graphing software",
       "description": "Practise this senior skill: graph linear functions for all values of with pencil and paper and with graphing software.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: graph linear functions for all values of with pencil and paper and with graphing software. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM122.1"
       ],
@@ -20227,7 +20227,7 @@
       "strand": "Number",
       "title": "Interpret and use graphs in practical situations, including travel graphs and conversion graphs",
       "description": "Practise this senior skill: interpret and use graphs in practical situations, including travel graphs and conversion graphs.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: interpret and use graphs in practical situations, including travel graphs and conversion graphs. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM123.1"
       ],
@@ -20244,7 +20244,7 @@
       "strand": "Statistics",
       "title": "Draw graphs from given data to represent practical situations",
       "description": "Practise this senior skill: draw graphs from given data to represent practical situations.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: draw graphs from given data to represent practical situations. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM124.1"
       ],
@@ -20261,7 +20261,7 @@
       "strand": "Number",
       "title": "Interpret the point of intersection and other important features of given graphs of two linear functions drawn from practical contexts; for example, the 'break-even' point",
       "description": "Practise this senior skill: interpret the point of intersection and other important features of given graphs of two linear functions drawn from practical contexts; for example, the 'break-even' point.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: interpret the point of intersection and other important features of given graphs of two linear functions drawn from practical contexts; for example, the 'break-even' point. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM125.1"
       ],
@@ -20975,7 +20975,7 @@
       "strand": "Number",
       "title": "Display the terms of an arithmetic sequence in both tabular and graphical form and demonstrate that arithmetic sequences can be used to model linear growth and decay in discrete situations",
       "description": "Practise this senior skill: display the terms of an arithmetic sequence in both tabular and graphical form and demonstrate that arithmetic sequences can be used to model linear growth and decay in discrete situations.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: display the terms of an arithmetic sequence in both tabular and graphical form and demonstrate that arithmetic sequences can be used to model linear growth and decay in discrete situations. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM067.1"
       ],
@@ -21043,7 +21043,7 @@
       "strand": "Number",
       "title": "Display the terms of a geometric sequence in both tabular and graphical form and demonstrate that geometric sequences can be used to model exponential growth and decay in discrete situations",
       "description": "Practise this senior skill: display the terms of a geometric sequence in both tabular and graphical form and demonstrate that geometric sequences can be used to model exponential growth and decay in discrete situations.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: display the terms of a geometric sequence in both tabular and graphical form and demonstrate that geometric sequences can be used to model exponential growth and decay in discrete situations. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM071.1"
       ],
@@ -21094,7 +21094,7 @@
       "strand": "Number",
       "title": "Use a general first-order linear recurrence relation to generate the terms of a sequence and to display it in both tabular and graphical form",
       "description": "Practise this senior skill: use a general first-order linear recurrence relation to generate the terms of a sequence and to display it in both tabular and graphical form.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: use a general first-order linear recurrence relation to generate the terms of a sequence and to display it in both tabular and graphical form. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM074.1"
       ],
@@ -21145,7 +21145,7 @@
       "strand": "Statistics",
       "title": "Explain the meanings of the terms: graph, edge, vertex, loop, degree of a vertex, subgraph, simple graph, complete graph, bipartite graph, directed graph (digraph), arc, weighted graph, and network",
       "description": "Practise this senior skill: explain the meanings of the terms: graph, edge, vertex, loop, degree of a vertex, subgraph, simple graph, complete graph, bipartite graph, directed graph (digraph), arc, weighted graph, and network.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: explain the meanings of the terms: graph, edge, vertex, loop, degree of a vertex, subgraph, simple graph, complete graph, bipartite graph, directed graph (digraph), arc, weighted graph, and network. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "AC9M10A03.1",
         "AC9M10A05.1",
@@ -21198,7 +21198,7 @@
       "strand": "Statistics",
       "title": "Explain the meaning of the terms: planar graph, and face",
       "description": "Practise this senior skill: explain the meaning of the terms: planar graph, and face.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: explain the meaning of the terms: planar graph, and face. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM047.1"
       ],
@@ -21215,7 +21215,7 @@
       "strand": "Number",
       "title": "Apply Euler's formula V - E + F = 2, to solve problems relating to planar graphs",
       "description": "Practise this senior skill: apply Euler's formula V - E + F = 2, to solve problems relating to planar graphs.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: apply Euler's formula V - E + F = 2, to solve problems relating to planar graphs. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM081.1"
       ],
@@ -21232,7 +21232,7 @@
       "strand": "Statistics",
       "title": "Explain the meaning of the terms: walk, trail, path, closed walk, closed trail, cycle, connected graph, and bridge",
       "description": "Practise this senior skill: explain the meaning of the terms: walk, trail, path, closed walk, closed trail, cycle, connected graph, and bridge.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: explain the meaning of the terms: walk, trail, path, closed walk, closed trail, cycle, connected graph, and bridge. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM082.1"
       ],
@@ -21249,7 +21249,7 @@
       "strand": "Number",
       "title": "Investigate and solve practical problems to determine the shortest path between two vertices in a weighted graph (by trial and-error methods only)",
       "description": "Practise this senior skill: investigate and solve practical problems to determine the shortest path between two vertices in a weighted graph (by trial and-error methods only).",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: investigate and solve practical problems to determine the shortest path between two vertices in a weighted graph (by trial and-error methods only). Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM083.1"
       ],
@@ -21266,7 +21266,7 @@
       "strand": "Statistics",
       "title": "Explain the meaning of the terms: Eulerian graph, Eulerian trail, semi-Eulerian graph, semi-Eulerian trail and the conditions for their existence, and use these concepts to investigate and solve practical problems; for example, the Konigsberg Bridge problem, planning a garbage bin collection route",
       "description": "Practise this senior skill: explain the meaning of the terms: Eulerian graph, Eulerian trail, semi-Eulerian graph, semi-Eulerian trail and the conditions for their existence, and use these concepts to investigate and solve practical problems; for example, the Konigsberg Bridge problem, planning a garbage bin collection route.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: explain the meaning of the terms: Eulerian graph, Eulerian trail, semi-Eulerian graph, semi-Eulerian trail and the conditions for their existence, and use these concepts to investigate and solve practical problems; for example, the Konigsberg Bridge problem, planning a garbage bin collection route. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM084.1"
       ],
@@ -21283,7 +21283,7 @@
       "strand": "Statistics",
       "title": "Explain the meaning of the terms: Hamiltonian graph and semi-Hamiltonian graph, and use these concepts to investigate and solve practical problems; for example, planning a sight-seeing tourist route around a city, the travelling-salesman problem (by trial-and-error methods only)",
       "description": "Practise this senior skill: explain the meaning of the terms: Hamiltonian graph and semi-Hamiltonian graph, and use these concepts to investigate and solve practical problems; for example, planning a sight-seeing tourist route around a city, the travelling-salesman problem (by trial-and-error methods only).",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: explain the meaning of the terms: Hamiltonian graph and semi-Hamiltonian graph, and use these concepts to investigate and solve practical problems; for example, planning a sight-seeing tourist route around a city, the travelling-salesman problem (by trial-and-error methods only). Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM085.1"
       ],
@@ -21999,7 +21999,7 @@
       "strand": "Probability",
       "title": "Recognise uniform discrete random variables and use them to model random phenomena with equally likely outcomes",
       "description": "Practise this senior skill: recognise uniform discrete random variables and use them to model random phenomena with equally likely outcomes.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise uniform discrete random variables and use them to model random phenomena with equally likely outcomes. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM137.1"
       ],
@@ -22184,8 +22184,8 @@
       "course": "Mathematical Methods",
       "unit": "Unit 3",
       "strand": "Probability",
-      "title": "Determine and use the probabilities P(X=r)=C(n, r)p^r(1-p)^(n-r) associated with the binomial distribution with parameters n and p ; note the mean np and variance np(1-p) of a binomial distribution",
-      "description": "Practise this senior skill: determine and use the probabilities P(X=r)=C(n, r)p^r(1-p)^(n-r) associated with the binomial distribution with parameters n and p ; note the mean np and variance np(1-p) of a binomial distribution.",
+      "title": "Determine and use the probabilities P(X=r)=C(n, r)p^r(1-p)^(n-r) associated with the binomial distribution with parameters n and p; note the mean np and variance np(1-p) of a binomial distribution",
+      "description": "Practise this senior skill: determine and use the probabilities P(X=r)=C(n, r)p^r(1-p)^(n-r) associated with the binomial distribution with parameters n and p; note the mean np and variance np(1-p) of a binomial distribution.",
       "example": "A fair coin lands heads with probability 1/2.",
       "prerequisites": [
         "ACMMM148.1"
@@ -22543,7 +22543,7 @@
       "strand": "Number",
       "title": "Examine the reflection property of the graph of a function and the graph of its inverse",
       "description": "Practise this senior skill: examine the reflection property of the graph of a function and the graph of its inverse.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Specialist Mathematics skill with a short case: examine the reflection property of the graph of a function and the graph of its inverse. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMSM095.1"
       ],
@@ -22558,9 +22558,9 @@
       "course": "Specialist Mathematics",
       "unit": "Unit 3",
       "strand": "Number",
-      "title": "V8.3 code in the supplied list; later published ACARA pages move from to . Surrounding official topic: functions and sketching graphs",
-      "description": "Practise this senior skill: v8.3 code in the supplied list; later published ACARA pages move from to . Surrounding official topic: functions and sketching graphs.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "title": "Sketch graphs of functions and describe their key features",
+      "description": "Practise this senior skill: sketch graphs of functions and describe their key features.",
+      "example": "Check this Specialist Mathematics skill with a short case: sketch graphs of functions and describe their key features. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMSM096.1"
       ],
@@ -22577,7 +22577,7 @@
       "strand": "Number",
       "title": "Use and apply the notation |x| for the absolute value for the real number x and the graph of y=|x|",
       "description": "Practise this senior skill: use and apply the notation |x| for the absolute value for the real number x and the graph of y=|x|.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Specialist Mathematics skill with a short case: use and apply the notation |x| for the absolute value for the real number x and the graph of y=|x|. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMSM097.1"
       ],
@@ -22594,7 +22594,7 @@
       "strand": "Number",
       "title": "Examine the relationship between the graph of y=f(x) and the graphs of y=(1)/(f(x)), y=| f(x)| and y=f(|x|)",
       "description": "Practise this senior skill: examine the relationship between the graph of y=f(x) and the graphs of y=(1)/(f(x)), y=| f(x)| and y=f(|x|).",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Specialist Mathematics skill with a short case: examine the relationship between the graph of y=f(x) and the graphs of y=(1)/(f(x)), y=| f(x)| and y=f(|x|). Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMSM098.1"
       ],
@@ -22611,7 +22611,7 @@
       "strand": "Number",
       "title": "Sketch the graphs of simple rational functions where the numerator and denominator are polynomials of low degree",
       "description": "Practise this senior skill: sketch the graphs of simple rational functions where the numerator and denominator are polynomials of low degree.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Specialist Mathematics skill with a short case: sketch the graphs of simple rational functions where the numerator and denominator are polynomials of low degree. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMSM099.1"
       ],
@@ -22626,8 +22626,8 @@
       "course": "Specialist Mathematics",
       "unit": "Unit 3",
       "strand": "Algebra",
-      "title": "Review the concepts of vectors from Unit 1 and extend to three dimensions including introducing the unit vectors* i, j* and k",
-      "description": "Practise this senior skill: review the concepts of vectors from Unit 1 and extend to three dimensions including introducing the unit vectors* i, j* and k.",
+      "title": "Review the concepts of vectors from Unit 1 and extend to three dimensions including introducing the unit vectors i, j and k",
+      "description": "Practise this senior skill: review the concepts of vectors from Unit 1 and extend to three dimensions including introducing the unit vectors i, j and k.",
       "example": "The vector (3, 4) has magnitude 5.",
       "prerequisites": [
         "ACMSM084.1"
@@ -22662,7 +22662,7 @@
       "strand": "Number",
       "title": "Introduce Cartesian coordinates for three-dimensional space, including plotting points and the equations of spheres",
       "description": "Practise this senior skill: introduce Cartesian coordinates for three-dimensional space, including plotting points and the equations of spheres.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Specialist Mathematics skill with a short case: introduce Cartesian coordinates for three-dimensional space, including plotting points and the equations of spheres. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMSM067.1"
       ],
@@ -23210,7 +23210,7 @@
       "strand": "Number",
       "title": "Solve problems associated with time zones; for example, internet and phone usage",
       "description": "Practise this senior skill: solve problems associated with time zones; for example, internet and phone usage.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Essential Mathematics skill with a short case: solve problems associated with time zones; for example, internet and phone usage. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMEM165.1"
       ],
@@ -23635,7 +23635,7 @@
       "strand": "Number",
       "title": "Identify a minimum spanning tree in a weighted connected graph either by inspection or by using Prim's algorithm",
       "description": "Practise this senior skill: identify a minimum spanning tree in a weighted connected graph either by inspection or by using Prim's algorithm.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this General Mathematics skill with a short case: identify a minimum spanning tree in a weighted connected graph either by inspection or by using Prim's algorithm. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMGM086.1"
       ],
@@ -23890,7 +23890,7 @@
       "strand": "Number",
       "title": "Recognise the qualitative features of the graph of y = log sub a x and of its translations",
       "description": "Practise this senior skill: recognise the qualitative features of the graph of y = log sub a x and of its translations.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: recognise the qualitative features of the graph of y = log sub a x and of its translations. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM129.1"
       ],
@@ -23907,7 +23907,7 @@
       "strand": "Number",
       "title": "Solve simple equations involving logarithmic functions algebraically and graphically",
       "description": "Practise this senior skill: solve simple equations involving logarithmic functions algebraically and graphically.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: solve simple equations involving logarithmic functions algebraically and graphically. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM155.1"
       ],
@@ -24181,7 +24181,7 @@
       "strand": "Probability",
       "title": "Use graphical displays of simulated data to investigate the variability of random samples from various types of distributions, including uniform, normal and Bernoulli",
       "description": "Practise this senior skill: use graphical displays of simulated data to investigate the variability of random samples from various types of distributions, including uniform, normal and Bernoulli.",
-      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
+      "example": "Check this Mathematical Methods skill with a short case: use graphical displays of simulated data to investigate the variability of random samples from various types of distributions, including uniform, normal and Bernoulli. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACMMM156.1"
       ],
@@ -24940,7 +24940,7 @@
       "strand": "Algebra",
       "title": "Write a proof by mathematical induction",
       "description": "Prove a statement for every positive integer by checking a first case and then an inductive step.",
-      "example": "Prove that 1 + 2 + ... + n = n(n + 1)/2 by induction.",
+      "example": "Prove that 1 + 2 +... + n = n(n + 1)/2 by induction.",
       "prerequisites": [
         "ACMSM064.1",
         "ACMSM065.1"

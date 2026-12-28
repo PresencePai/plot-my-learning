@@ -379,9 +379,9 @@ def load_senior():
     )
     supplementary(
         'PML.CHEM.SUPP.ph-calc', 12, 'Chemistry', 'Acids and bases',
-        'Calculate pH from hydrogen-ion concentration',
-        'Use the logarithmic pH relationship to turn a hydrogen-ion concentration into a pH value.',
-        '[H+] = 1.0 x 10^-4 mol/L gives pH 4.',
+        'Relate hydrogen-ion concentration [H+] to powers of ten',
+        'Read a hydrogen-ion concentration written as a power of ten before turning it into a pH value.',
+        'A hydrogen-ion concentration of 1.0 x 10^-3 mol/L is 0.001 mol/L.',
         ['ACSCH066.1', 'ACMMM152.1', 'AC9M9M02.1'],
         course='Chemistry', unit='Unit 3',
     )

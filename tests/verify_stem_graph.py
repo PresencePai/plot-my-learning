@@ -114,6 +114,10 @@ def skill_text_problems(skill):
         problems.append('placeholder example')
     if CODE_RE.search(blob):
         problems.append('syllabus code in skill text')
+    if re.search(r'[A-Za-z]\*|\*[A-Za-z]', blob):
+        problems.append('stray markdown asterisk')
+    if 'approaches 0(' in blob or ' ,' in blob:
+        problems.append('limit spacing or space before punctuation')
     return problems
 
 
