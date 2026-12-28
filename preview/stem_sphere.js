@@ -3,22 +3,35 @@ const glow=['#62f2d1','#ffb15a','#c9a6ff','#74bfff','#ffab70','#f7d275','#ff8fbc
 let zoom=1,rot=0,tilt=0,panX=0,panY=0,drag=null,screenPts=[],frame=0,shown={},activeDot=null,glassHover=false;
 let orbit=0,focusPlanet='main',planetHits=[],orbitPaused=false;
 const zoomMax=()=>mode==='path'?10:24;
-const pts={},anchors=[],labels=[],lines=[];
+const pts={},anchors=[],labels=[],lines=[],satPts={};
 const SATS=[
  {key:0,name:'Mathematics',color:'#62f2d1',phase:-0.95,tilt:-0.28},
  {key:1,name:'Physics',color:'#ffb15a',phase:2.05,tilt:0.30},
  {key:2,name:'Chemistry',color:'#c9a6ff',phase:3.25,tilt:-0.06}
 ];
 const MAIN_KEYS=[3,4,5,6,7,8,9];
+function spherePoint(n,total,spin){
+ const pole=1-2*(n+.5)/Math.max(1,total),rr=Math.sqrt(Math.max(0,1-pole*pole)),phi=n*2.39996323+spin;
+ return [rr*cos(phi),rr*sin(phi),pole]
+}
 groups.forEach((rows,k)=>{
- let t=k*tau/Math.max(1,groups.length)-1.96,v=k%2?.82:-.24;
- anchors.push([cos(t)*.94,sin(t)*.94,v*.55]);
  let b=button(names[k],()=>{if(k<=2)focusOn(SATS[k].name.toLowerCase());browse(k)}),dot=el('i','','dot');
  dot.style.background=glow[k];b.style.setProperty('--lit',glow[k]);b.prepend(dot);$('labels').append(b);labels.push(b);
- rows.forEach((id,n)=>{
-  let z=1-2*(n+.5)/Math.max(1,rows.length),rr=Math.sqrt(Math.max(0,1-z*z)),phi=t+((n*.618034)%1-.5)*.77+.4*z;
-  pts[id]=[rr*cos(phi),rr*sin(phi),z]
- })
+ if(k<=2){
+  rows.forEach((id,n)=>satPts[id]=spherePoint(n,rows.length,k*0.7));
+  anchors.push([0,0,0]);
+ }else{
+  anchors.push([0,0,0]);
+ }
+});
+const mainIdsOrdered=[];
+MAIN_KEYS.forEach(k=>(groups[k]||[]).forEach(id=>mainIdsOrdered.push(id)));
+mainIdsOrdered.forEach((id,n)=>{pts[id]=spherePoint(n,mainIdsOrdered.length,.35)});
+MAIN_KEYS.forEach(k=>{
+ const rows=groups[k]||[];
+ if(!rows.length){anchors[k]=[0,1,0];return}
+ const mid=pts[rows[Math.floor(rows.length/2)]];
+ anchors[k]=[mid[0]*.96,mid[1]*.96,mid[2]*.96]
 });
 for(let i of ids)for(let j of [...(E[i]||[]).map(r=>r[0]),...(A[i]?.[0]||[])]){let a=pts[i],b=pts[j];if(a&&b&&Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2])<.52)lines.push([i,j])}
 function focusOn(name){
@@ -79,14 +92,14 @@ function draw(){
    ctx.globalAlpha=front?.7:.28;ctx.strokeStyle=sat.color;ctx.lineWidth=1.2;ctx.beginPath();ctx.arc(sx,sy,sr*1.04,0,tau);ctx.stroke();
    planetHits.push({name:sat.name.toLowerCase(),x:sx,y:sy,r:sr*1.15});
    const rows=groups[sat.key]||[];
-   rows.forEach((id,n)=>{
-    const z=1-2*(n+.5)/Math.max(1,rows.length), rr=Math.sqrt(Math.max(0,1-z*z)), phi=n*2.39996323+sat.key;
-    const lx=rr*cos(phi+rot), ly=z, lz=rr*sin(phi+rot);
-    if(!front&&lz<0)return;
-    const px=sx+lx*sr*.86, py=sy+ly*sr*.86;
+   rows.forEach(id=>{
+    const local=satPts[id];if(!local)return;
+    const [a,bv,zv]=local,l=c*zv-s*a,depth=l*u+bv*v,lx=c*a+s*zv,ly=u*bv-v*l;
+    if(!front&&depth<0)return;
+    const px=sx+lx*sr*.94, py=sy+ly*sr*.94;
     shown[id]=[px,py];
-    point(px,py,(lz+1)*.55+.42,sat.color,front?(lz<0?.28:.58+.32*Math.max(0,lz)):.2);
-    if(front&&lz>=-0.15)screenPts.push([px,py,id])
+    point(px,py,Math.max(1.15,(depth+1)*.55+.7),sat.color,front?(depth<0?.34:.72+.24*Math.max(0,depth)):.22);
+    if(front&&depth>=-0.05)screenPts.push([px,py,id])
    })
   }
   labels.forEach(b=>b.hidden=true);
