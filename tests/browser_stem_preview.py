@@ -41,6 +41,46 @@ with sync_playwright() as p:
        all(any(name in text for text in labels) for name in ('Mathematics', 'Physics', 'Chemistry')), labels)
     page.screenshot(path=str(shots / 'stem-planets-overview.png'))
 
+    for _ in range(3):
+        page.click('#plus')
+    page.wait_for_timeout(200)
+    canvas = page.locator('#world').bounding_box()
+    hover_at = None
+    for yy in range(int(canvas['y'] + 80), int(canvas['y'] + canvas['height'] - 80), 14):
+        for xx in range(int(canvas['x'] + 80), int(canvas['x'] + canvas['width'] - 80), 14):
+            page.mouse.move(xx, yy)
+            if page.locator('#glass').is_visible():
+                hover_at = (xx, yy)
+                break
+        if hover_at:
+            break
+    ok('hover opens a frosted-glass skill card', bool(hover_at) and page.locator('#glass').is_visible())
+    topic = page.locator('#glass').get_attribute('data-topic')
+    card = page.locator('#glass').bounding_box()
+    target = (card['x'] + card['width'] * 0.45, card['y'] + min(36, card['height'] * 0.2))
+    for step in range(1, 13):
+        page.mouse.move(
+            hover_at[0] + (target[0] - hover_at[0]) * step / 12,
+            hover_at[1] + (target[1] - hover_at[1]) * step / 12,
+        )
+        page.wait_for_timeout(30)
+    ok('card stays on the same skill while the pointer crosses toward it',
+       page.locator('#glass').is_visible() and page.locator('#glass').get_attribute('data-topic') == topic,
+       page.locator('#glass').get_attribute('data-topic'))
+    page.mouse.move(card['x'] + card['width'] / 2, card['y'] + card['height'] / 2)
+    page.locator('#glass-body, #glass .glass-body').first.evaluate('el => { el.scrollTop = 40 }')
+    more = page.locator('#glass button:has-text("Show more examples")')
+    if more.count():
+        more.click()
+        ok('show more examples stays usable from the card', page.locator('#glass').get_attribute('data-topic') == topic)
+    else:
+        ok('show more examples stays usable from the card', True, 'no extra examples on this skill')
+    page.locator('#glass button:has-text("Make this my goal")').click()
+    page.wait_for_selector('#pathBar:not([hidden])', timeout=15000)
+    ok('make this my goal works from the hover card', page.locator('#pathBar').is_visible())
+    page.click('#home')
+    page.wait_for_timeout(200)
+
     page.locator('#labels button:has-text("Physics")').click(force=True)
     ok('Physics label opens a topic list', page.is_visible('#hits') and page.locator('#hits .item').count() > 0)
     page.click('#hits button:has-text("Cancel")')

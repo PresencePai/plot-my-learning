@@ -553,10 +553,34 @@ function draw(){
  ctx.globalAlpha=1;
  if(mode!=='path')refresh()
 }
-function refresh(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;if(mode!=='path'&&!drag&&!orbitPaused)orbit+=0.0014;draw()})}
-let hoverDot=null,hoverCloseTimer=0,lastPointer='mouse';
+function refresh(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;if(mode!=='path'&&!drag&&!orbitPaused&&!glassOpen())orbit+=0.0014;draw()})}
+let hoverDot=null,hoverCloseTimer=0,lastPointer='mouse',glassPinned=false,glassOpenedAt=0,pointerCanvas=null;
+const GLASS_GRACE_MS=420;
 function cancelHoverClose(){clearTimeout(hoverCloseTimer);hoverCloseTimer=0}
-function scheduleHoverClose(ms){cancelHoverClose();hoverCloseTimer=setTimeout(()=>{hoverCloseTimer=0;if(!glassHover&&hoverDot!==activeDot)closeGlass()},ms)}
+function scheduleHoverClose(ms){cancelHoverClose();hoverCloseTimer=setTimeout(()=>{hoverCloseTimer=0;if(glassPinned||glassHover||hoverDot===activeDot)return;if(pointerCanvas&&inSafeCorridor(pointerCanvas[0],pointerCanvas[1]))return;closeGlass()},ms)}
+function canvasPoint(e){const r=cv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+function glassRectOnCanvas(){
+ const cr=cv.getBoundingClientRect(),gr=glass.getBoundingClientRect();
+ return {left:gr.left-cr.left,top:gr.top-cr.top,right:gr.right-cr.left,bottom:gr.bottom-cr.top}
+}
+function pointInTriangle(px,py,ax,ay,bx,by,cx,cy){
+ const s1=(bx-ax)*(py-ay)-(by-ay)*(px-ax),s2=(cx-bx)*(py-by)-(cy-by)*(px-bx),s3=(ax-cx)*(py-cy)-(ay-cy)*(px-cx);
+ return !((s1<0||s2<0||s3<0)&&(s1>0||s2>0||s3>0))
+}
+function inSafeCorridor(px,py){
+ if(!glassOpen()||!activeDot||!shown[activeDot])return false;
+ const [dx,dy]=shown[activeDot],box=glassRectOnCanvas();
+ const corners=[[box.left,box.top],[box.right,box.top],[box.left,box.bottom],[box.right,box.bottom]];
+ corners.sort((a,b)=>Math.hypot(a[0]-dx,a[1]-dy)-Math.hypot(b[0]-dx,b[1]-dy));
+ const pad=14;
+ if(px>=box.left-pad&&px<=box.right+pad&&py>=box.top-pad&&py<=box.bottom+pad)return true;
+ return pointInTriangle(px,py,dx,dy,corners[0][0],corners[0][1],corners[1][0],corners[1][1])
+  ||pointInTriangle(px,py,dx,dy,corners[0][0],corners[0][1],corners[2][0],corners[2][1]);
+}
+function glassGraceActive(){return glassOpen()&&performance.now()-glassOpenedAt<GLASS_GRACE_MS}
+function holdGlassForPointer(px,py){
+ return glassPinned||glassHover||inSafeCorridor(px,py)||glassGraceActive()
+}
 function nearest(e){let best=16,id;for(let [a,b,i] of screenPts){let d=Math.hypot(e.offsetX-a,e.offsetY-b);if(d<best){best=d;id=i}}return id}
 function nearestPlanet(e){let best=null,dist=1e9;for(const p of planetHits){let d=Math.hypot(e.offsetX-p.x,e.offsetY-p.y);if(d<p.r&&d<dist){dist=d;best=p}}return best}
 function clampPan(){const w=cv.clientWidth,h=cv.clientHeight,lx=w*(.12+.5*Math.max(0,zoom-.6)),ly=h*(.12+.5*Math.max(0,zoom-.6));panX=Math.max(-lx,Math.min(lx,panX));panY=Math.max(-ly,Math.min(ly,panY))}
@@ -570,19 +594,24 @@ function zoomAt(next,px,py){
 }
 function zoomBy(s){zoomAt(zoom*s)}
 function resetView(){zoom=1;rot=tilt=panX=panY=0;focusPlanet='main';closeGlass();refresh()}
-cv.onpointerenter=()=>{orbitPaused=true};cv.onpointerleave=e=>{orbitPaused=false;cv.style.cursor='';hoverDot=null;if(e.pointerType!=='touch'&&glassOpen())scheduleHoverClose(300)};
+cv.onpointerenter=()=>{orbitPaused=true};cv.onpointerleave=e=>{orbitPaused=false;cv.style.cursor='';hoverDot=null;if(e.pointerType!=='touch'&&glassOpen()&&!glassPinned)scheduleHoverClose(GLASS_GRACE_MS)};
 cv.onpointerdown=e=>{lastPointer=e.pointerType;orbitPaused=true;cancelHoverClose();if(e.button!==0&&e.pointerType==='mouse')return;cv.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,rot,tilt,panX,panY]};
-cv.onpointermove=e=>{if(drag){let dx=e.clientX-drag[0],dy=e.clientY-drag[1];if(Math.hypot(dx,dy)>=5&&glassOpen())closeGlass(true);hoverDot=null;
+cv.onpointermove=e=>{if(drag){let dx=e.clientX-drag[0],dy=e.clientY-drag[1];if(Math.hypot(dx,dy)>=5&&glassOpen()&&!glassPinned)closeGlass(true);hoverDot=null;
  if(mode==='path'&&zoom>1.2){panX=drag[4]+dx;panY=drag[5]+dy;clampPan()}
  else{const k=.007/Math.max(1,zoom*.7);rot=drag[2]+dx*k;tilt=drag[3]-dy*k;if(mode==='path'){rot=Math.max(-.58,Math.min(.58,rot));tilt=Math.max(-.52,Math.min(.52,tilt))}}
  refresh();placeGlass();return}
+ const [px,py]=canvasPoint(e);pointerCanvas=[px,py];
  let i=nearest(e);cv.style.cursor=i||nearestPlanet(e)?'pointer':'';
  if(e.pointerType==='touch')return;
+ if(glassPinned){cancelHoverClose();return}
+ if(glassOpen()&&holdGlassForPointer(px,py)&&i!==activeDot){
+  hoverDot=activeDot;cancelHoverClose();return
+ }
  if(i){hoverDot=i;cancelHoverClose();if(!glassOpen()||activeDot!==i)openGlass(i)}
- else{hoverDot=null;if(glassOpen())scheduleHoverClose(300)}
+ else{hoverDot=null;if(glassOpen())scheduleHoverClose(inSafeCorridor(px,py)||glassGraceActive()?GLASS_GRACE_MS:180)}
 };
 cv.onpointercancel=()=>{drag=null;orbitPaused=false};
-cv.onpointerup=e=>{if(drag&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<5){let i=nearest(e);if(i){cancelHoverClose();openGlass(i)}else{let p=nearestPlanet(e);if(p)focusOn(p.name);else closeGlass(true)}}drag=null};
+cv.onpointerup=e=>{if(drag&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<5){let i=nearest(e);if(i){cancelHoverClose();glassPinned=true;openGlass(i)}else if(glassPinned&&glassOpen()&&inSafeCorridor(...canvasPoint(e))){cancelHoverClose()}else{let p=nearestPlanet(e);glassPinned=false;if(p)focusOn(p.name);else closeGlass(true)}}drag=null};
 cv.addEventListener('wheel',e=>{e.preventDefault();
  let d=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?cv.clientHeight:1);d=Math.max(-240,Math.min(240,d));
  zoomAt(zoom*Math.exp(-d*(e.ctrlKey?.01:.0022)),e.offsetX,e.offsetY)},{passive:false});
@@ -596,8 +625,8 @@ const glassFoot=el('div','','glass-foot');glass.append(glassHead,glassBody,glass
 let glassTimer=0;
 function glassOpen(){return !glass.hidden&&!glass.classList.contains('closing')}
 glass.addEventListener('pointerenter',e=>{if(e.pointerType==='touch')return;glassHover=true;cancelHoverClose()});
-glass.addEventListener('pointerleave',e=>{glassHover=false;if(e.pointerType!=='touch'&&glassOpen())scheduleHoverClose(240)});
-glassClose.addEventListener('click',()=>{glassHover=false;cancelHoverClose()});
+glass.addEventListener('pointerleave',e=>{glassHover=false;if(e.pointerType!=='touch'&&glassOpen()&&!glassPinned)scheduleHoverClose(GLASS_GRACE_MS)});
+glassClose.addEventListener('click',()=>{glassHover=false;glassPinned=false;cancelHoverClose()});
 for(const t of ['wheel','pointerdown','pointermove','pointerup','touchstart','touchmove','dblclick'])glass.addEventListener(t,e=>e.stopPropagation(),{passive:true});
 const plainOf=s=>decodeEntities(String(s||'').replace(/<[^<>]*>/g,' ')).replace(/\s+/g,' ').trim();
 function elaborations(i){return (T[i]||[]).filter(r=>plainOf(r[2]).length>0)}
@@ -656,6 +685,7 @@ function placeGlass(){
 function openGlass(i){
  if(!D[i]||!glassAllowed())return;cancelHoverClose();clearTimeout(glassTimer);
  const wasOpen=glassOpen(),same=glass.dataset.topic===i;
+ if(!same||!wasOpen)glassOpenedAt=performance.now();
  activeDot=i;
  if(!same||!wasOpen)fillGlass(i);
  glass.hidden=false;glass.classList.remove('closing');
@@ -664,12 +694,12 @@ function openGlass(i){
  refresh()
 }
 function closeGlass(now){
- if(glass.hidden)return;activeDot=null;clearTimeout(glassTimer);cancelHoverClose();
+ if(glass.hidden)return;activeDot=null;glassPinned=false;glassHover=false;clearTimeout(glassTimer);cancelHoverClose();
  const done=()=>{glass.hidden=true;glass.classList.remove('closing','in');refresh()};
  if(now){done();return}
  glass.classList.remove('in');glass.classList.add('closing');glassTimer=setTimeout(done,200);refresh()
 }
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&glassOpen()&&!$('panel').open)closeGlass()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&glassOpen()&&!$('panel').open){glassPinned=false;closeGlass()}});
 refresh();
 
 const level=$('level'),q=$('q'),hits=$('hits'),out=$('result'),flow=$('flow');
