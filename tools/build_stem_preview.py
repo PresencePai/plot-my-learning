@@ -224,13 +224,8 @@ def patch_export_package(js):
  return groups
 }
 function makePlan(){
- const rows=[['title','AI Learning Path Package'],['h','Prompt for Your AI Assistant'],
- ['p','Turn this prerequisite path into a parent-ready home learning plan. Use plain English. Do not skip earlier gaps.'],
- ['li','1. Write a 4-milestone big-picture overview for the parent.'],
- ['li','2. Write a 5-minute paper-and-pencil Readiness Check with 5 questions, a Parent Answer Key, and gap routing back to the matching earlier step.'],
- ['li','3. Write Week 1 as three 20-minute home sessions in plain English.'],
- ['li','4. Follow a Socratic rule: guide with hints and never give the final answer immediately. End with a 2-minute dinner-table verbal check.'],
- ['h','Milestone path']];"""
+ const rows=[['title','Plot My Learning — Learning Path'],['h','How to use this file'],
+ ['p','You can upload or paste this learning path into your AI assistant (such as ChatGPT, Claude, or Grok) and ask it to generate lesson plans, teaching materials, or practice activities from these steps.']];"""
     if old not in js:
         raise SystemExit('Could not patch export plan')
     js = js.replace(old, new)
@@ -243,7 +238,7 @@ function makePlan(){
  if(routeIDs.length)rows.push(['ref','Topics: © ACARA 2010 to present, Australian Curriculum V9, CC BY 4.0, modified. Suggested path by Plot My Learning. Not endorsed by ACARA.']);"""
     new_loop = """ milestoneRows().forEach(stage=>{
   const yearLabel=stage.year===0?'Foundation':stage.year==null?'Later study':'Year '+stage.year;
-  rows.push(['h2',yearLabel+' · '+stage.course+' ('+stage.items.length+' steps)']);
+  rows.push(['h2',yearLabel+' · '+stage.course+' ('+stage.items.length+(stage.items.length===1?' step':' steps')+')']);
   stage.items.forEach(([k,i])=>{
    const [topic,course,level,reference]=D[i];
    rows.push(['sub',(k+1)+'. '+course+' · '+level+(reference?' · '+reference:'')+(i===goal?' · Goal':'')],['p',mathText(topic)]);
@@ -263,7 +258,7 @@ function makePlan(){
     )
     js += """
 function planMarkdown(rows){return rows.map(([tag,s])=>tag==='title'?'# '+s:tag==='h'||tag==='h2'?'## '+s:tag==='li'?'- '+s:s).join('\\n\\n')+'\\n'}
-function planHTML(rows){return '<!doctype html><meta charset="utf-8"><title>AI Learning Path Package</title><body>'+rows.map(([tag,s])=>tag==='title'?'<h1>'+s+'</h1>':tag==='h'||tag==='h2'?'<h2>'+s+'</h2>':tag==='li'?'<p>'+s+'</p>':'<p>'+s+'</p>').join('')+'</body>'}
+function planHTML(rows){return '<!doctype html><meta charset="utf-8"><title>Plot My Learning — Learning Path</title><body>'+rows.map(([tag,s])=>tag==='title'?'<h1>'+s+'</h1>':tag==='h'||tag==='h2'?'<h2>'+s+'</h2>':tag==='li'?'<p>'+s+'</p>':'<p>'+s+'</p>').join('')+'</body>'}
 """
     return js
 

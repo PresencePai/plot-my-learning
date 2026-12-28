@@ -4,6 +4,7 @@ Usage: python3 tests/browser_stem_preview.py [html] [screenshot-folder]
 """
 import os
 import sys
+import tempfile
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -95,6 +96,19 @@ with sync_playwright() as p:
     page.wait_for_selector('#pathBar:not([hidden])', timeout=20000)
     math_steps = page.locator('#result .step').count()
     ok('Year 10 to Year 12 anti-differentiation path stays focused', 15 <= math_steps <= 55, '%d steps' % math_steps)
+    page.click('#pathBar button:has-text("Save path")')
+    with page.expect_download() as download:
+        page.click('#inside a:has-text("Markdown")')
+    export_path = Path(tempfile.mkdtemp()) / 'learning-path.md'
+    download.value.save_as(export_path)
+    export_text = export_path.read_text(encoding='utf-8')
+    page.keyboard.press('Escape')
+    ok('export uses the learning path title and a short how-to note',
+       'Plot My Learning — Learning Path' in export_text and 'How to use this file' in export_text
+       and 'Prompt for Your AI Assistant' not in export_text and '4-milestone' not in export_text
+       and '20-minute' not in export_text and 'Socratic' not in export_text,
+       export_text.split('\n')[0])
+    ok('export milestone headings use step or steps correctly', '(1 steps)' not in export_text)
     page.screenshot(path='/opt/cursor/artifacts/path-view-clean.png')
     ok('path shows milestone stages', page.locator('#result .stage').count() >= 1)
     page.locator('#result .stage-body').first.wait_for()
