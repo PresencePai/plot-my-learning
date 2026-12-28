@@ -95,6 +95,7 @@ with sync_playwright() as p:
     page.wait_for_selector('#pathBar:not([hidden])', timeout=20000)
     math_steps = page.locator('#result .step').count()
     ok('Year 10 to Year 12 anti-differentiation path stays focused', 15 <= math_steps <= 55, '%d steps' % math_steps)
+    page.screenshot(path='/opt/cursor/artifacts/path-view-clean.png')
     ok('path shows milestone stages', page.locator('#result .stage').count() >= 1)
     page.locator('#result .stage-body').first.wait_for()
     ok('first milestone starts expanded', page.locator('#result .stage-body').first.is_visible())
