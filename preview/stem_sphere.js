@@ -253,7 +253,6 @@ function exampleBlock(t,label){let v=el('div','','glass-example');if(label)v.app
 function fillGlass(i){
  glass.dataset.topic=i;glassMeta.replaceChildren();
  const m=el('small',D[i][1]+'  ·  '+D[i][2],'glass-subject');m.style.color=glow[cat(i)]||'#9ad0ff';glassMeta.append(m);
- if(D[i][3]&&!D[i][1].includes(D[i][3]))glassMeta.append(el('small',D[i][3],'glass-code'));
  const body=[];const name=title(i),h=el('h3',name);h.id='glassTitle';body.push(h);
  if(plainOf(D[i][0])&&plainOf(D[i][0])!==plainOf(name)){const d=el('div','','glass-desc');d.append(richText(D[i][0]));body.push(d)}
  const list=elaborations(i);

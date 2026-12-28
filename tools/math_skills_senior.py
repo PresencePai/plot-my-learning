@@ -83,41 +83,18 @@ def anchors_for(text):
 
 
 def plain(text):
-    text = re.sub(r'\\[a-zA-Z]+', ' ', text)
-    text = text.replace('{', '').replace('}', '').replace('\\', '')
-    text = re.sub(r'\s+', ' ', text).strip(' .')
-    return text
+    from skill_text import clean_notation
+    return clean_notation(text)
 
 
 def title_from(text, n=1, total=1):
-    sentence = plain(text)
-    sentence = sentence[0].upper() + sentence[1:] if sentence else 'Senior mathematics skill'
-    if len(sentence) > 96:
-        sentence = sentence[:93].rsplit(' ', 1)[0]
-    return sentence
+    from skill_text import skill_title
+    return skill_title(text)
 
 
 def example_for(text, course):
-    low = text.lower()
-    if 'interest' in low or 'loan' in low or 'annuit' in low:
-        return 'A $5 000 loan compounds monthly. Find the balance after one year.'
-    if 'derivative' in low or 'differentiat' in low:
-        return 'If y = x^3, the derivative is 3x^2, so the gradient at x = 2 is 12.'
-    if 'integrat' in low:
-        return 'The area under y = 2x from x = 0 to x = 3 is 9.'
-    if 'probab' in low or 'confidence' in low:
-        return 'In 100 random samples, most confidence intervals contain the true proportion.'
-    if 'vector' in low:
-        return 'The vector (3, 4) has magnitude 5.'
-    if 'complex' in low:
-        return 'The complex number 3 + 4i has modulus 5.'
-    if 'network' in low or 'path' in low:
-        return 'A project network shows which tasks must finish before the next task can start.'
-    if 'matrix' in low or 'matrices' in low:
-        return 'A 2 by 2 matrix can store the links in a small network.'
-    if 'sine' in low or 'cosine' in low or 'trig' in low:
-        return 'sin(30°) = 1/2.'
-    return 'Use this %s skill on a short worked example and check that the answer is reasonable.' % course
+    from skill_text import concrete_example
+    return concrete_example(text, course)
 
 
 def topic_for(text):
@@ -146,9 +123,13 @@ def topic_for(text):
     return 'general'
 
 
+def split_parts(text):
+    from skill_text import split_compound
+    return split_compound(text)
+
+
 def split_count(text):
-    # Each senior description is already one teachable skill.
-    return 1
+    return len(split_parts(text))
 
 
 def load_senior():
@@ -175,7 +156,8 @@ def load_senior():
         unit = item['unit']
         strand = strand_for(text)
         topic = topic_for(text)
-        n = split_count(text)
+        parts = split_parts(text)
+        n = len(parts)
         topic_key = (course, topic)
         prereq_base = []
         if topic_key in last_topic:
@@ -192,15 +174,14 @@ def load_senior():
         skill_ids = []
         for i in range(1, n + 1):
             sid = '%s.%d' % (code, i)
+            part = parts[i - 1]
             if i == 1:
                 prereqs = list(dict.fromkeys(prereq_base))
-                title = title_from(text)
-                desc = 'Learn this senior skill in plain language: %s.' % text
             else:
                 prereqs = [skill_ids[-1]]
-                title = 'Solve a short problem that needs this skill'
-                desc = 'Use the same senior idea on a short calculation or worked problem.'
-            add(sid, code, year, strand, title, desc, example_for(text, course), prereqs,
+            title = title_from(part)
+            desc = 'Practise this senior skill: %s.' % part
+            add(sid, code, year, strand, title, desc, example_for(part, course), prereqs,
                 course=course, unit=unit)
             skill_ids.append(sid)
         last_topic[topic_key] = skill_ids[-1]
@@ -253,7 +234,7 @@ def add_supplementary(last):
         ('PML.MATH.SUPP.inverse-trig', 12, 'Measurement', 'Specialist Mathematics', 'Unit 4',
          'Evaluate inverse sine, cosine and tangent',
          'Find the angle whose sine, cosine or tangent is a given value, using the principal range.',
-         'arcsin(1/2) = 30° or π/6.',
+         'arcsin(1/2) = 30 degrees or pi/6.',
          need('ACMSM119', 'ACMMM035')),
         ('PML.MATH.SUPP.induction', 11, 'Algebra', 'Specialist Mathematics', 'Unit 2',
          'Write a proof by mathematical induction',

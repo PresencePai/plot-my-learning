@@ -36,12 +36,13 @@ MATH = {
 
 
 def clean_desc(text):
+    from skill_text import ascii_safe
     text = re.sub(r'^(Properties and structure of atoms|Intermolecular forces and gases|'
                   r'Aqueous solutions and acidity|Rates of chemical reactions|'
                   r'Chemical equilibrium systems|Oxidation and reduction|'
                   r'Properties and structure of organic materials|'
                   r'Chemical synthesis and design)\s+', '', text)
-    return text.strip()
+    return ascii_safe(text)
 
 
 def kind_of(desc):
@@ -204,76 +205,49 @@ def topic_title(desc, subject):
 
 
 def original_title(subject, desc, kind, n, total):
-    low = desc.lower()
-    if kind == 'inquiry':
-        labels = {
-            'identify, research': 'Frame a testable science question',
-            'design investigations': 'Design a safe investigation',
-            'conduct investigations': 'Collect reliable investigation data',
-            'represent data': 'Organise and interpret investigation data',
-            'interpret a range': 'Evaluate evidence and scientific claims',
-            'select, construct': 'Choose a representation to explain a result',
-            'select, use': 'Use a mathematical model on investigation data',
-            'select and use': 'Use a mathematical model on investigation data',
-            'communicate to': 'Communicate findings for a chosen audience',
-        }
-        for key, title in labels.items():
-            if low.startswith(key):
-                return title if total == 1 else title + (' in practice' if n == 2 else '')
-        return 'Use an inquiry skill in this unit'
-    if kind == 'she':
-        if n == 1:
-            return 'Explain how science knowledge is developed or used'
-        return 'Judge a social or ethical implication of science'
-    base = topic_title(desc, subject)
-    if total == 1 or n == 1:
-        return base
-    if n == 2:
-        return 'Apply this idea: ' + base[0].lower() + base[1:]
-    return 'Predict a result from this idea'
+    from skill_text import skill_title
+    return skill_title(desc)
 
 
 def original_description(subject, desc, kind, n, total):
-    title = original_title(subject, desc, kind, 1, 1)
+    from skill_text import ascii_safe
+    idea = ascii_safe(desc)
     if kind == 'inquiry':
-        return 'Practise this senior %s inquiry habit in a school investigation, using clear questions, fair tests and careful records.' % subject.lower()
+        return 'Practise this senior %s inquiry skill: %s.' % (subject.lower(), idea)
     if kind == 'she':
-        return 'Discuss how this science idea is built, shared or used, and name one way people or society are affected.'
-    if n == 1:
-        return '%s. Say what the idea means, when it applies, and what evidence would support it.' % title
-    if n == 2:
-        return 'Use the same %s idea on a concrete laboratory or everyday case, and say what changes and what stays the same.' % subject.lower()
-    return 'Use the related measurement or equation to predict an unknown quantity and check that the units make sense.'
+        return 'Explain how this science idea is developed or used: %s.' % idea
+    return 'Practise this senior %s skill: %s.' % (subject.lower(), idea)
 
 
 def original_example(subject, desc, kind, n):
+    from skill_text import concrete_example
     low = desc.lower()
-    if 'ph' in low and 'log' in low:
-        return 'A solution with [H+] = 1.0 × 10^-3 mol/L has pH 3.'
+    if kind == 'inquiry':
+        return 'Write one testable question about %s, name the variable you will measure, and state one way to keep the test fair.' % subject.lower()
+    if kind == 'she':
+        return 'Name one way this %s idea is used in a real decision, and one limit or risk of that use.' % subject.lower()
+    if 'ph' in low:
+        return 'A solution with hydrogen ion concentration 0.001 mol/L has pH 3.'
     if 'projectile' in low:
         return 'A ball launched horizontally keeps constant horizontal velocity while gravity accelerates it downward.'
-    if 'electromagnetic induction' in low or 'changing magnetic flux' in low:
+    if 'electromagnetic induction' in low or 'changing magnetic flux' in low or 'magnetic flux' in low:
         return 'Moving a magnet through a coil induces a potential difference in the coil.'
     if 'coulomb' in low:
         return 'Two point charges twice as far apart attract or repel with one quarter of the force.'
-    if 'newton' in low and 'motion' in low:
-        return 'A 3 kg cart with a 6 N net force accelerates at 2 m/s².'
+    if 'newton' in low:
+        return 'A 3 kg cart with a 6 N net force accelerates at 2 m/s^2, because F = m * a.'
     if 'mole' in low:
         return '18 g of water is 1 mole of water molecules.'
     if 'half-life' in low:
         return 'If a sample has a half-life of 2 hours, half of the unstable nuclei remain after 2 hours.'
-    if kind == 'inquiry':
-        return 'Write one question, one measured variable, and one way to keep the test fair.'
-    if kind == 'she':
-        return 'Name one benefit and one risk of using this science idea in a real decision.'
-    if n == 2:
-        return 'Give one everyday or laboratory case that shows the idea, then say what evidence supports it.'
-    return 'State the idea in one sentence, then give one number or observation that would test it.'
+    return concrete_example(desc, subject)
 
 
-def skill_count(desc, kind):
-    # Senior descriptions are already single skills. Keep one clean skill each.
-    return 1
+def skill_parts(desc, kind):
+    from skill_text import split_compound
+    if kind != 'understanding':
+        return [desc]
+    return split_compound(desc)
 
 
 def load_senior():
@@ -291,7 +265,8 @@ def load_senior():
         kind = kind_of(desc)
         strand = strand_of(subject, desc, kind)
         course = subject
-        n_skills = skill_count(desc, kind)
+        parts = skill_parts(desc, kind)
+        n_skills = len(parts)
         topic_key = (subject, strand if kind == 'understanding' else kind)
         rows = []
         if topic_key in last_topic:
@@ -303,7 +278,7 @@ def load_senior():
         else:
             base_prereqs = list(PHYS_F10[:2] if subject == 'Physics' else CHEM_F10[:2])
         maths = math_links(subject, year, desc)[:2]
-        for n in range(1, n_skills + 1):
+        for n, part in enumerate(parts, 1):
             prereqs = list(base_prereqs if n == 1 else [('%s.%d' % (code, n - 1))])
             if n == 1:
                 prereqs.extend(maths)
@@ -312,9 +287,9 @@ def load_senior():
                 if pre not in seen and pre != '%s.%d' % (code, n):
                     seen.append(pre)
             rows.append((
-                original_title(subject, desc, kind, n, n_skills),
-                original_description(subject, desc, kind, n, n_skills),
-                original_example(subject, desc, kind, n),
+                original_title(subject, part, kind, n, n_skills),
+                original_description(subject, part, kind, n, n_skills),
+                original_example(subject, part, kind, n),
                 seen,
             ))
         senior(code, year, subject, strand, rows, course, unit)
@@ -349,7 +324,7 @@ def load_senior():
         'PML.PHYS.SUPP.components', 12, 'Physics', 'Motion and forces',
         'Resolve a vector into perpendicular components',
         'Split a force or velocity into horizontal and vertical parts using trigonometry.',
-        'A 10 N force at 30° to the horizontal has a horizontal part of about 8.7 N.',
+        'A 10 N force at 30 degrees to the horizontal has a horizontal part of about 8.7 N.',
         ['PML.PHYS.SUPP.vectors-1d', 'AC9M10M03.2', 'ACMSM101.1'],
         course='Physics', unit='Unit 3',
     )
@@ -382,7 +357,7 @@ def load_senior():
         'PML.CHEM.SUPP.mole-ratio', 11, 'Chemistry', 'Stoichiometry',
         'Use a mole ratio from a balanced equation',
         'Read the coefficients of a balanced equation as a ratio of amounts in moles.',
-        '2H2 + O2 → 2H2O means 2 mol of hydrogen reacts with 1 mol of oxygen.',
+        '2H2 + O2 -> 2H2O means 2 mol of hydrogen reacts with 1 mol of oxygen.',
         ['ACSCH039.1', 'AC9S9U07.3', 'AC9M7N08.2'],
         course='Chemistry', unit='Unit 1',
     )
@@ -406,7 +381,7 @@ def load_senior():
         'PML.CHEM.SUPP.ph-calc', 12, 'Chemistry', 'Acids and bases',
         'Calculate pH from hydrogen-ion concentration',
         'Use the logarithmic pH relationship to turn a hydrogen-ion concentration into a pH value.',
-        '[H+] = 1.0 × 10^-4 mol/L gives pH 4.',
+        '[H+] = 1.0 x 10^-4 mol/L gives pH 4.',
         ['ACSCH066.1', 'ACMMM152.1', 'AC9M9M02.1'],
         course='Chemistry', unit='Unit 3',
     )

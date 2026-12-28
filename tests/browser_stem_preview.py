@@ -3,10 +3,19 @@
 Usage: python3 tests/browser_stem_preview.py [html] [screenshot-folder]
 """
 import os
+import re
+import subprocess
 import sys
 import tempfile
 from pathlib import Path
 from playwright.sync_api import sync_playwright
+
+CODE_RE = re.compile(r'\bAC9[A-Z0-9]+|\bACM[A-Z0-9]+|\bACS[A-Z0-9]+|\bNESA\b')
+GARBLED_RE = re.compile(r'_a\^|(?<![A-Za-z0-9])_i|;;|,,|\\frac|\\int|\\sum')
+DANGLING = {
+    'the', 'a', 'an', 'of', 'with', 'for', 'to', 'in', 'and', 'or', 'as', 'by',
+    'from', 'such', 'including', 'using', 'between', 'into', 'first', 'second',
+}
 
 ROOT = Path(__file__).resolve().parent.parent
 html = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / 'preview' / 'PlotMyLearning-stem-planets-preview.html'
@@ -18,6 +27,33 @@ results, errors, external = [], [], []
 def ok(name, cond, detail=''):
     results.append((name, bool(cond), detail))
     print(('PASS ' if cond else 'FAIL ') + name + (' - ' + str(detail) if detail else ''))
+
+
+def visible_problems(text):
+    problems = []
+    if CODE_RE.search(text or ''):
+        problems.append('syllabus code')
+    if GARBLED_RE.search(text or ''):
+        problems.append('garbled notation')
+    if re.search(r'Use this .* skill on a short worked example', text or '', re.I):
+        problems.append('placeholder example')
+    return problems
+
+
+def pdf_text(path):
+    return subprocess.check_output(['pdftotext', '-layout', str(path), '-'], text=True, errors='replace')
+
+
+def truncated_lines(text):
+    bad = []
+    for line in text.splitlines():
+        line = line.strip()
+        if not line or line[0].isdigit() or line.startswith('Year ') or line.startswith('Foundation'):
+            continue
+        last = re.findall(r"[A-Za-z0-9']+", line)
+        if line.endswith((',', ';', '(')) or (last and len(last[-1]) > 1 and last[-1].lower() in DANGLING and len(line) < 90):
+            bad.append(line)
+    return bad
 
 
 chrome = os.environ.get('CHROME', '/usr/bin/google-chrome')
@@ -56,6 +92,8 @@ with sync_playwright() as p:
         if hover_at:
             break
     ok('hover opens a frosted-glass skill card', bool(hover_at) and page.locator('#glass').is_visible())
+    glass_text = page.locator('#glass').inner_text()
+    ok('hover card hides syllabus codes and garbled notation', not visible_problems(glass_text), glass_text[:180])
     topic = page.locator('#glass').get_attribute('data-topic')
     card = page.locator('#glass').bounding_box()
     target = (card['x'] + card['width'] * 0.45, card['y'] + min(36, card['height'] * 0.2))
@@ -84,6 +122,7 @@ with sync_playwright() as p:
 
     page.locator('#labels button:has-text("Physics")').click(force=True)
     ok('Physics label opens a topic list', page.is_visible('#hits') and page.locator('#hits .item').count() > 0)
+    ok('search results hide syllabus codes', not visible_problems(page.locator('#hits').inner_text()), page.locator('#hits').inner_text()[:180])
     page.click('#hits button:has-text("Cancel")')
 
     page.locator('#labels button:has-text("Science")').click(force=True)
@@ -109,7 +148,19 @@ with sync_playwright() as p:
        and '20-minute' not in export_text and 'Socratic' not in export_text,
        export_text.split('\n')[0])
     ok('export milestone headings use step or steps correctly', '(1 steps)' not in export_text)
+    ok('markdown export hides syllabus codes', not visible_problems(export_text), export_text[:180])
+    page.click('#pathBar button:has-text("Save path")')
+    with page.expect_download() as download:
+        page.click('#inside a:has-text("PDF")')
+    math_pdf = Path('/opt/cursor/artifacts/qa-math-y12.pdf')
+    download.value.save_as(math_pdf)
+    page.keyboard.press('Escape')
+    math_pdf_text = pdf_text(math_pdf)
+    ok('math Year 12 PDF is complete and hides syllabus codes',
+       'How to use this file' in math_pdf_text and not visible_problems(math_pdf_text),
+       math_pdf_text[:180])
     page.screenshot(path='/opt/cursor/artifacts/path-view-clean.png')
+    ok('path step list hides syllabus codes', not visible_problems(page.locator('#result').inner_text()))
     ok('path shows milestone stages', page.locator('#result .stage').count() >= 1)
     page.locator('#result .stage-body').first.wait_for()
     ok('first milestone starts expanded', page.locator('#result .stage-body').first.is_visible())
@@ -130,6 +181,17 @@ with sync_playwright() as p:
             digits = ''.join(ch for ch in label.split('Year')[-1] if ch.isdigit())
             years.append(int(digits) if digits else 99)
     ok('Physics path stays in year order', years == sorted(years), years[:8])
+    ok('Physics path hides syllabus codes', not visible_problems(phys_text))
+    page.click('#pathBar button:has-text("Save path")')
+    with page.expect_download() as download:
+        page.click('#inside a:has-text("PDF")')
+    phys_pdf = Path('/opt/cursor/artifacts/qa-physics-y12.pdf')
+    download.value.save_as(phys_pdf)
+    page.keyboard.press('Escape')
+    phys_pdf_text = pdf_text(phys_pdf)
+    ok('physics Year 12 PDF is complete and hides syllabus codes',
+       'How to use this file' in phys_pdf_text and not visible_problems(phys_pdf_text),
+       phys_pdf_text[:180])
     page.click('#result button:has-text("Expand all")')
     page.locator('#result .step').last.scroll_into_view_if_needed()
     page.wait_for_timeout(400)
@@ -142,6 +204,17 @@ with sync_playwright() as p:
     chem_steps = page.locator('#result .step').count()
     ok('Year 10 to Year 12 Chemistry path stays focused', 15 <= chem_steps <= 55 and 'Year 12' in chem_text and 'Chemistry' in chem_text, '%d steps' % chem_steps)
     ok('Chemistry path includes Mathematics prerequisites', 'Mathematics' in chem_text, chem_text[:180])
+    ok('Chemistry path hides syllabus codes', not visible_problems(chem_text))
+    page.click('#pathBar button:has-text("Save path")')
+    with page.expect_download() as download:
+        page.click('#inside a:has-text("PDF")')
+    chem_pdf = Path('/opt/cursor/artifacts/qa-chemistry-y12.pdf')
+    download.value.save_as(chem_pdf)
+    page.keyboard.press('Escape')
+    chem_pdf_text = pdf_text(chem_pdf)
+    ok('chemistry Year 12 PDF is complete and hides syllabus codes',
+       'How to use this file' in chem_pdf_text and not visible_problems(chem_pdf_text),
+       chem_pdf_text[:180])
     page.click('#result button:has-text("Expand all")')
     page.locator('#result .step').last.scroll_into_view_if_needed()
     page.wait_for_timeout(400)

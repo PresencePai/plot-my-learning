@@ -541,7 +541,7 @@
       "strand": "Physical sciences",
       "title": "Identify balanced forces",
       "description": "Recognise balanced forces as forces that cancel, so motion does not change.",
-      "example": "A book resting on a table has gravity down and the table’s support up.",
+      "example": "A book resting on a table has gravity down and the table's support up.",
       "prerequisites": [
         "AC9S7U04.1"
       ],
@@ -761,7 +761,7 @@
       "strand": "Physical sciences",
       "title": "Identify energy inputs and outputs",
       "description": "Name the useful output and the wasted output of a simple system.",
-      "example": "A kettle’s useful output is heated water. Some energy is lost as heat to the air.",
+      "example": "A kettle's useful output is heated water. Some energy is lost as heat to the air.",
       "prerequisites": [
         "AC9S9U05.1"
       ],
@@ -815,7 +815,7 @@
       "course": null,
       "unit": null,
       "strand": "Physical sciences",
-      "title": "State Newton’s first law",
+      "title": "State Newton's first law",
       "description": "State that an object stays at rest or moves at constant velocity unless a net force acts.",
       "example": "A puck on ice keeps sliding if friction is very small.",
       "prerequisites": [
@@ -833,9 +833,9 @@
       "course": null,
       "unit": null,
       "strand": "Physical sciences",
-      "title": "State Newton’s second law",
+      "title": "State Newton's second law",
       "description": "State that net force equals mass times acceleration.",
-      "example": "A 2 kg trolley with a 6 N net force accelerates at 3 m/s².",
+      "example": "A 2 kg trolley with a 6 N net force accelerates at 3 m/s^2.",
       "prerequisites": [
         "AC9S10U05.1",
         "AC9M8A02.2"
@@ -852,7 +852,7 @@
       "course": null,
       "unit": null,
       "strand": "Physical sciences",
-      "title": "State Newton’s third law",
+      "title": "State Newton's third law",
       "description": "State that forces come in equal and opposite pairs between two objects.",
       "example": "When you push a wall, the wall pushes back on you.",
       "prerequisites": [
@@ -872,7 +872,7 @@
       "strand": "Physical sciences",
       "title": "Calculate force, mass or acceleration",
       "description": "Use F = ma to find an unknown force, mass or acceleration.",
-      "example": "A 4 kg object accelerating at 2 m/s² needs a 8 N net force.",
+      "example": "A 4 kg object accelerating at 2 m/s^2 needs a 8 N net force.",
       "prerequisites": [
         "AC9S10U05.2",
         "AC9M8A02.2"
@@ -889,9 +889,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science inquiry",
-      "title": "Frame a testable science question",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Identify, research, construct and refine questions for investigation; propose hypotheses; and predict possible outcomes",
+      "description": "Practise this senior physics inquiry skill: Identify, research, construct and refine questions for investigation; propose hypotheses; and predict possible outcomes.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "AC9S10U05.4",
         "AC9S9U05.3"
@@ -908,9 +908,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science inquiry",
-      "title": "Design a safe investigation",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Design investigations, including the procedure/s to be followed, the materials required, and the type and amount of primary and/or secondary data to be collected; conduct risk assessments; and consider research ethics",
+      "description": "Practise this senior physics inquiry skill: Design investigations, including the procedure/s to be followed, the materials required, and the type and amount of primary and/or secondary data to be collected; conduct risk assessments; and consider research ethics.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH001.1"
       ],
@@ -926,9 +926,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science inquiry",
-      "title": "Collect reliable investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Conduct investigations, including using temperature, current and potential difference measuring devices, safely, competently and methodically for the collection of valid and reliable data",
+      "description": "Practise this senior physics inquiry skill: Conduct investigations, including using temperature, current and potential difference measuring devices, safely, competently and methodically for the collection of valid and reliable data.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH002.1"
       ],
@@ -944,9 +944,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science inquiry",
-      "title": "Organise and interpret investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Represent data in meaningful and useful ways, including using appropriate Systeme Internationale (SI) units and symbols; organise and analyse data to identify trends, patterns and relationships; identify sources of random and systematic error and estimate their effect on measurement results; identify anomalous data and calculate the measurement discrepancy between experimental results and a currently accepted value, expressed as a percentage; and select, synthesise and use evidence to make and justify conclusions",
+      "description": "Practise this senior physics inquiry skill: Represent data in meaningful and useful ways, including using appropriate Systeme Internationale (SI) units and symbols; organise and analyse data to identify trends, patterns and relationships; identify sources of random and systematic error and estimate their effect on measurement results; identify anomalous data and calculate the measurement discrepancy between experimental results and a currently accepted value, expressed as a percentage; and select, synthesise and use evidence to make and justify conclusions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH003.1",
         "AC9M7N08.2",
@@ -964,9 +964,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science inquiry",
-      "title": "Evaluate evidence and scientific claims",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Interpret a range of scientific and media texts, and evaluate processes, claims and conclusions by considering the quality of available evidence; and use reasoning to construct scientific arguments",
+      "description": "Practise this senior physics inquiry skill: Interpret a range of scientific and media texts, and evaluate processes, claims and conclusions by considering the quality of available evidence; and use reasoning to construct scientific arguments.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH004.1"
       ],
@@ -982,9 +982,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science inquiry",
-      "title": "Choose a representation to explain a result",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Select, construct and use appropriate representations, including text and graphic representations of empirical and theoretical relationships, flow diagrams, nuclear equations and circuit diagrams, to communicate conceptual understanding, solve problems and make predictions",
+      "description": "Practise this senior physics inquiry skill: Select, construct and use appropriate representations, including text and graphic representations of empirical and theoretical relationships, flow diagrams, nuclear equations and circuit diagrams, to communicate conceptual understanding, solve problems and make predictions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH005.1",
         "AC9M8A02.2",
@@ -1002,9 +1002,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science inquiry",
-      "title": "Use a mathematical model on investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Select, use and interpret appropriate mathematical representations, including linear and non-linear graphs and algebraic relationships representing physical systems, to solve problems and make predictions",
+      "description": "Practise this senior physics inquiry skill: Select, use and interpret appropriate mathematical representations, including linear and non-linear graphs and algebraic relationships representing physical systems, to solve problems and make predictions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH006.1",
         "AC9M8A02.2",
@@ -1022,9 +1022,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science inquiry",
-      "title": "Communicate findings for a chosen audience",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Communicate to specific audiences and for specific purposes using appropriate language, nomenclature, genres and modes, including scientific reports",
+      "description": "Practise this senior physics inquiry skill: Communicate to specific audiences and for specific purposes using appropriate language, nomenclature, genres and modes, including scientific reports.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH007.1"
       ],
@@ -1040,9 +1040,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Science is a global enterprise that relies on clear communication, international conventions, peer review and reproducibility",
+      "description": "Explain how this science idea is developed or used: Science is a global enterprise that relies on clear communication, international conventions, peer review and reproducibility.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "AC9S10U05.4",
         "AC9S9U05.3"
@@ -1059,9 +1059,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Development of complex models and/or theories often requires a wide range of evidence from multiple individuals and across disciplines",
+      "description": "Explain how this science idea is developed or used: Development of complex models and/or theories often requires a wide range of evidence from multiple individuals and across disciplines.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH009.1"
       ],
@@ -1077,9 +1077,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Advances in science understanding in one field can influence other areas of science, technology and engineering",
+      "description": "Explain how this science idea is developed or used: Advances in science understanding in one field can influence other areas of science, technology and engineering.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH010.1"
       ],
@@ -1095,9 +1095,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "The use of scientific knowledge is influenced by social, economic, cultural and ethical considerations",
+      "description": "Explain how this science idea is developed or used: The use of scientific knowledge is influenced by social, economic, cultural and ethical considerations.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH011.1",
         "AC9M7N08.2",
@@ -1115,9 +1115,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "The use of scientific knowledge may have beneficial and/or harmful and/or unintended consequences",
+      "description": "Explain how this science idea is developed or used: The use of scientific knowledge may have beneficial and/or harmful and/or unintended consequences.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH012.1"
       ],
@@ -1133,9 +1133,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Scientific knowledge can enable scientists to offer valid explanations and make reliable predictions",
+      "description": "Explain how this science idea is developed or used: Scientific knowledge can enable scientists to offer valid explanations and make reliable predictions.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH013.1"
       ],
@@ -1151,9 +1151,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Scientific knowledge can be used to develop and evaluate projected economic, social and environmental impacts and to design action for sustainability",
+      "description": "Explain how this science idea is developed or used: Scientific knowledge can be used to develop and evaluate projected economic, social and environmental impacts and to design action for sustainability.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH014.1"
       ],
@@ -1169,9 +1169,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Describe how heat moves through a system",
-      "description": "Describe how heat moves through a system. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Heat transfer occurs between and within systems by conduction, convection and/or radiation",
+      "description": "Practise this senior physics skill: Heat transfer occurs between and within systems by conduction, convection and/or radiation.",
+      "example": "Check this Physics skill with a short case: Heat transfer occurs between and within systems by conduction, convection and/or radiation. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "AC9S10U05.4",
         "AC9S9U05.3"
@@ -1188,9 +1188,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Use the particle model to describe thermal motion",
-      "description": "Use the particle model to describe thermal motion. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The kinetic particle model describes matter as consisting of particles in constant motion, except at absolute zero",
+      "description": "Practise this senior physics skill: The kinetic particle model describes matter as consisting of particles in constant motion, except at absolute zero.",
+      "example": "Check this Physics skill with a short case: The kinetic particle model describes matter as consisting of particles in constant motion, except at absolute zero. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH016.1"
       ],
@@ -1206,9 +1206,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Explain a senior physics idea in plain language",
-      "description": "Explain a senior physics idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "All systems have thermal energy due to the motion of particles in the system",
+      "description": "Practise this senior physics skill: All systems have thermal energy due to the motion of particles in the system.",
+      "example": "Check this Physics skill with a short case: All systems have thermal energy due to the motion of particles in the system. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH017.1"
       ],
@@ -1224,9 +1224,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Relate temperature to particle kinetic energy",
-      "description": "Relate temperature to particle kinetic energy. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Temperature is a measure of the average kinetic energy of particles in a system",
+      "description": "Practise this senior physics skill: Temperature is a measure of the average kinetic energy of particles in a system.",
+      "example": "Check this Physics skill with a short case: Temperature is a measure of the average kinetic energy of particles in a system. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH018.1"
       ],
@@ -1242,9 +1242,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Relate temperature to particle kinetic energy",
-      "description": "Relate temperature to particle kinetic energy. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Provided a substance does not change state, its temperature change is proportional to the amount of energy added to or removed from the substance; the constant of proportionality describes the heat capacity of the substance",
+      "description": "Practise this senior physics skill: Provided a substance does not change state, its temperature change is proportional to the amount of energy added to or removed from the substance; the constant of proportionality describes the heat capacity of the substance.",
+      "example": "Check this Physics skill with a short case: Provided a substance does not change state, its temperature change is proportional to the amount of energy added to or removed from the substance; the constant of proportionality describes the heat capacity of the substance. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH019.1",
         "AC9M7N08.2",
@@ -1262,8 +1262,8 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Explain energy changes when a substance changes state",
-      "description": "Explain energy changes when a substance changes state. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Change of state involves internal energy changes to form or break bonds between atoms or molecules; latent heat is the energy required to be added to or removed from a system to change the state of the system",
+      "description": "Practise this senior physics skill: Change of state involves internal energy changes to form or break bonds between atoms or molecules; latent heat is the energy required to be added to or removed from a system to change the state of the system.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
         "ACSPH020.1",
@@ -1282,9 +1282,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Explain how two systems reach the same temperature",
-      "description": "Explain how two systems reach the same temperature. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Two systems in contact transfer energy between particles so that eventually the systems reach the same temperature; that is, they are in thermal equilibrium",
+      "description": "Practise this senior physics skill: Two systems in contact transfer energy between particles so that eventually the systems reach the same temperature; that is, they are in thermal equilibrium.",
+      "example": "If a reactant is added, the equilibrium shifts to use up some of that added reactant.",
       "prerequisites": [
         "ACSPH021.1"
       ],
@@ -1300,9 +1300,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Explain a senior physics idea in plain language",
-      "description": "Explain a senior physics idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "A system with thermal energy has the capacity to do mechanical work (that is, to apply a force over a distance); when work is done, the internal energy of the system changes",
+      "description": "Practise this senior physics skill: A system with thermal energy has the capacity to do mechanical work (that is, to apply a force over a distance); when work is done, the internal energy of the system changes.",
+      "example": "Check this Physics skill with a short case: A system with thermal energy has the capacity to do mechanical work (that is, to apply a force over a distance); when work is done, the internal energy of the system changes. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH022.1"
       ],
@@ -1318,9 +1318,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Explain a senior physics idea in plain language",
-      "description": "Explain a senior physics idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Because energy is conserved, the change in internal energy of a system is equal to the energy added or removed by heating plus the work done on or by the system",
+      "description": "Practise this senior physics skill: Because energy is conserved, the change in internal energy of a system is equal to the energy added or removed by heating plus the work done on or by the system.",
+      "example": "Check this Physics skill with a short case: Because energy is conserved, the change in internal energy of a system is equal to the energy added or removed by heating plus the work done on or by the system. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH023.1"
       ],
@@ -1336,9 +1336,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Describe redox change and electrochemical cells",
-      "description": "Describe redox change and electrochemical cells. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Energy transfers and transformations in mechanical systems (for example, internal and external combustion engines, electric motors) always result in some heat loss to the environment, so that the usable energy is reduced and the system cannot be 100 percent efficient",
+      "description": "Practise this senior physics skill: Energy transfers and transformations in mechanical systems (for example, internal and external combustion engines, electric motors) always result in some heat loss to the environment, so that the usable energy is reduced and the system cannot be 100 percent efficient.",
+      "example": "Check this Physics skill with a short case: Energy transfers and transformations in mechanical systems (for example, internal and external combustion engines, electric motors) always result in some heat loss to the environment, so that the usable energy is reduced and the system cannot be 100 percent efficient. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH024.1",
         "AC9M7N08.2",
@@ -1356,9 +1356,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Nuclear physics",
-      "title": "Explain a senior physics idea in plain language",
-      "description": "Explain a senior physics idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The nuclear model of the atom describes the atom as consisting of an extremely small nucleus, which contains most of the atom's mass and is made up of positively charged protons and uncharged neutrons surrounded by negatively charged electrons",
+      "description": "Practise this senior physics skill: The nuclear model of the atom describes the atom as consisting of an extremely small nucleus, which contains most of the atom's mass and is made up of positively charged protons and uncharged neutrons surrounded by negatively charged electrons.",
+      "example": "Check this Physics skill with a short case: The nuclear model of the atom describes the atom as consisting of an extremely small nucleus, which contains most of the atom's mass and is made up of positively charged protons and uncharged neutrons surrounded by negatively charged electrons. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "AC9S10U05.4",
         "AC9S9U05.3"
@@ -1375,9 +1375,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Nuclear physics",
-      "title": "Use the electric field model",
-      "description": "Use the electric field model. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Nuclear stability is the result of the strong nuclear force, which operates between nucleons over a very short distance and opposes the electrostatic repulsion between protons in the nucleus",
+      "description": "Practise this senior physics skill: Nuclear stability is the result of the strong nuclear force, which operates between nucleons over a very short distance and opposes the electrostatic repulsion between protons in the nucleus.",
+      "example": "Check this Physics skill with a short case: Nuclear stability is the result of the strong nuclear force, which operates between nucleons over a very short distance and opposes the electrostatic repulsion between protons in the nucleus. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH026.1"
       ],
@@ -1393,9 +1393,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Nuclear physics",
-      "title": "Describe nuclear change and the radiation it can emit",
-      "description": "Describe nuclear change and the radiation it can emit. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Some nuclides are unstable and spontaneously decay, emitting alpha, beta and/or gamma radiation over time until they become stable nuclides",
+      "description": "Practise this senior physics skill: Some nuclides are unstable and spontaneously decay, emitting alpha, beta and/or gamma radiation over time until they become stable nuclides.",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH027.1"
       ],
@@ -1411,8 +1411,8 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Nuclear physics",
-      "title": "Use half-life to describe radioactive decay",
-      "description": "Use half-life to describe radioactive decay. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Each species of radionuclide has a specific half-life",
+      "description": "Practise this senior physics skill: Each species of radionuclide has a specific half-life.",
       "example": "If a sample has a half-life of 2 hours, half of the unstable nuclei remain after 2 hours.",
       "prerequisites": [
         "ACSPH028.1",
@@ -1431,9 +1431,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Nuclear physics",
-      "title": "Explain a senior physics idea in plain language",
-      "description": "Explain a senior physics idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Alpha, beta and gamma radiation have sufficient energy to ionise atoms",
+      "description": "Practise this senior physics skill: Alpha, beta and gamma radiation have sufficient energy to ionise atoms.",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH029.1"
       ],
@@ -1449,9 +1449,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Nuclear physics",
-      "title": "Explain a senior physics idea in plain language",
-      "description": "Explain a senior physics idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Einstein's mass/energy relationship, which applies to all energy changes, enables the energy released in nuclear reactions to be determined from the mass change in the reaction",
+      "description": "Practise this senior physics skill: Einstein's mass/energy relationship, which applies to all energy changes, enables the energy released in nuclear reactions to be determined from the mass change in the reaction.",
+      "example": "Check this Physics skill with a short case: Einstein's mass/energy relationship, which applies to all energy changes, enables the energy released in nuclear reactions to be determined from the mass change in the reaction. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH030.1",
         "AC9M8A02.2",
@@ -1469,9 +1469,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Nuclear physics",
-      "title": "Describe nuclear change and the radiation it can emit",
-      "description": "Describe nuclear change and the radiation it can emit. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Alpha and beta decay are examples of spontaneous transmutation reactions, while artificial transmutation is a managed process that changes one nuclide into another",
+      "description": "Practise this senior physics skill: Alpha and beta decay are examples of spontaneous transmutation reactions, while artificial transmutation is a managed process that changes one nuclide into another.",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH031.1"
       ],
@@ -1487,9 +1487,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Nuclear physics",
-      "title": "Describe nuclear fission and a chain reaction",
-      "description": "Describe nuclear fission and a chain reaction. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Neutron-induced nuclear fission is a reaction in which a heavy nuclide captures a neutron and then splits into two smaller radioactive nuclides, with the release of neutrons and energy",
+      "description": "Practise this senior physics skill: Neutron-induced nuclear fission is a reaction in which a heavy nuclide captures a neutron and then splits into two smaller radioactive nuclides, with the release of neutrons and energy.",
+      "example": "Check this Physics skill with a short case: Neutron-induced nuclear fission is a reaction in which a heavy nuclide captures a neutron and then splits into two smaller radioactive nuclides, with the release of neutrons and energy. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH032.1"
       ],
@@ -1505,9 +1505,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Describe nuclear fission and a chain reaction",
-      "description": "Describe nuclear fission and a chain reaction. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "A fission chain reaction is a self-sustaining process that may be controlled to produce thermal energy, or uncontrolled to release energy explosively",
+      "description": "Practise this senior physics skill: A fission chain reaction is a self-sustaining process that may be controlled to produce thermal energy, or uncontrolled to release energy explosively.",
+      "example": "Check this Physics skill with a short case: A fission chain reaction is a self-sustaining process that may be controlled to produce thermal energy, or uncontrolled to release energy explosively. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH025.1"
       ],
@@ -1523,9 +1523,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Nuclear physics",
-      "title": "Describe nuclear fusion and the energy it releases",
-      "description": "Describe nuclear fusion and the energy it releases. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Nuclear fusion is a reaction in which light nuclides combine to form a heavier nuclide, with the release of energy",
+      "description": "Practise this senior physics skill: Nuclear fusion is a reaction in which light nuclides combine to form a heavier nuclide, with the release of energy.",
+      "example": "Check this Physics skill with a short case: Nuclear fusion is a reaction in which light nuclides combine to form a heavier nuclide, with the release of energy. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH033.1"
       ],
@@ -1541,9 +1541,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Nuclear physics",
-      "title": "Describe nuclear fission and a chain reaction",
-      "description": "Describe nuclear fission and a chain reaction. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "More energy is released per nucleon in nuclear fusion than in nuclear fission because a greater percentage of the mass is transformed into energy",
+      "description": "Practise this senior physics skill: More energy is released per nucleon in nuclear fusion than in nuclear fission because a greater percentage of the mass is transformed into energy.",
+      "example": "Check this Physics skill with a short case: More energy is released per nucleon in nuclear fusion than in nuclear fission because a greater percentage of the mass is transformed into energy. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH035.1",
         "AC9M7N08.2",
@@ -1561,9 +1561,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Thermal physics",
-      "title": "Analyse current, potential difference and resistance",
-      "description": "Analyse current, potential difference and resistance. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Electrical circuits enable electrical energy to be transferred efficiently over large distances and transformed into a range of other useful forms of energy including thermal and kinetic energy, and light",
+      "description": "Practise this senior physics skill: Electrical circuits enable electrical energy to be transferred efficiently over large distances and transformed into a range of other useful forms of energy including thermal and kinetic energy, and light.",
+      "example": "Check this Physics skill with a short case: Electrical circuits enable electrical energy to be transferred efficiently over large distances and transformed into a range of other useful forms of energy including thermal and kinetic energy, and light. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH034.1"
       ],
@@ -1579,9 +1579,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Electricity",
-      "title": "Analyse current, potential difference and resistance",
-      "description": "Analyse current, potential difference and resistance. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Electric current is carried by discrete charge carriers; charge is conserved at all points in an electrical circuit",
+      "description": "Practise this senior physics skill: Electric current is carried by discrete charge carriers; charge is conserved at all points in an electrical circuit.",
+      "example": "Check this Physics skill with a short case: Electric current is carried by discrete charge carriers; charge is conserved at all points in an electrical circuit. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "AC9S10U05.4",
         "AC9S9U05.3"
@@ -1598,9 +1598,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Electricity",
-      "title": "Analyse current, potential difference and resistance",
-      "description": "Analyse current, potential difference and resistance. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Energy is conserved in the energy transfers and transformations that occur in an electrical circuit",
+      "description": "Practise this senior physics skill: Energy is conserved in the energy transfers and transformations that occur in an electrical circuit.",
+      "example": "Check this Physics skill with a short case: Energy is conserved in the energy transfers and transformations that occur in an electrical circuit. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH038.1"
       ],
@@ -1616,9 +1616,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Electricity",
-      "title": "Analyse current, potential difference and resistance",
-      "description": "Analyse current, potential difference and resistance. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The energy available to charges moving in an electrical circuit is measured using electric potential difference, which is defined as the change in potential energy per unit charge between two defined points in the circuit",
+      "description": "Practise this senior physics skill: The energy available to charges moving in an electrical circuit is measured using electric potential difference, which is defined as the change in potential energy per unit charge between two defined points in the circuit.",
+      "example": "Check this Physics skill with a short case: The energy available to charges moving in an electrical circuit is measured using electric potential difference, which is defined as the change in potential energy per unit charge between two defined points in the circuit. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH039.1"
       ],
@@ -1634,9 +1634,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Electricity",
-      "title": "Analyse current, potential difference and resistance",
-      "description": "Analyse current, potential difference and resistance. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Energy is required to separate positive and negative charge carriers; charge separation produces an electrical potential difference that can be used to drive current in circuits",
+      "description": "Practise this senior physics skill: Energy is required to separate positive and negative charge carriers; charge separation produces an electrical potential difference that can be used to drive current in circuits.",
+      "example": "Check this Physics skill with a short case: Energy is required to separate positive and negative charge carriers; charge separation produces an electrical potential difference that can be used to drive current in circuits. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH040.1",
         "AC9M7N08.2",
@@ -1654,9 +1654,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Electricity",
-      "title": "Analyse current, potential difference and resistance",
-      "description": "Analyse current, potential difference and resistance. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Power is the rate at which energy is transformed by a circuit component; power enables quantitative analysis of energy transformations in the circuit",
+      "description": "Practise this senior physics skill: Power is the rate at which energy is transformed by a circuit component; power enables quantitative analysis of energy transformations in the circuit.",
+      "example": "Check this Physics skill with a short case: Power is the rate at which energy is transformed by a circuit component; power enables quantitative analysis of energy transformations in the circuit. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH041.1",
         "AC9M10M03.2",
@@ -1674,9 +1674,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Electricity",
-      "title": "Analyse current, potential difference and resistance",
-      "description": "Analyse current, potential difference and resistance. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Resistance for ohmic and non-ohmic components is defined as the ratio of potential difference across the component to the current in the component",
+      "description": "Practise this senior physics skill: Resistance for ohmic and non-ohmic components is defined as the ratio of potential difference across the component to the current in the component.",
+      "example": "Check this Physics skill with a short case: Resistance for ohmic and non-ohmic components is defined as the ratio of potential difference across the component to the current in the component. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH042.1",
         "AC9M7N08.2",
@@ -1694,9 +1694,9 @@
       "course": "Physics",
       "unit": "Unit 1",
       "strand": "Electricity",
-      "title": "Analyse current, potential difference and resistance",
-      "description": "Analyse current, potential difference and resistance. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Circuit analysis and design involve calculation of the potential difference across, the current in, and the power supplied to, components in series, parallel and series/parallel circuits",
+      "description": "Practise this senior physics skill: Circuit analysis and design involve calculation of the potential difference across, the current in, and the power supplied to, components in series, parallel and series/parallel circuits.",
+      "example": "Check this Physics skill with a short case: Circuit analysis and design involve calculation of the potential difference across, the current in, and the power supplied to, components in series, parallel and series/parallel circuits. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH043.1",
         "AC9M8A02.2",
@@ -1714,9 +1714,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science inquiry",
-      "title": "Frame a testable science question",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Identify, research and construct questions for investigation; propose hypotheses; and predict possible outcomes",
+      "description": "Practise this senior physics inquiry skill: Identify, research and construct questions for investigation; propose hypotheses; and predict possible outcomes.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH008.1"
       ],
@@ -1732,9 +1732,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science inquiry",
-      "title": "Design a safe investigation",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Design investigations, including the procedure to be followed, the materials required, and the type and amount of primary and/or secondary data to be collected; conduct risk assessments; and consider research ethics",
+      "description": "Practise this senior physics inquiry skill: Design investigations, including the procedure to be followed, the materials required, and the type and amount of primary and/or secondary data to be collected; conduct risk assessments; and consider research ethics.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH045.1"
       ],
@@ -1750,9 +1750,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science inquiry",
-      "title": "Collect reliable investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Conduct investigations, including the manipulation of devices to measure motion and the direction of light rays, safely, competently and methodically for the collection of valid and reliable data",
+      "description": "Practise this senior physics inquiry skill: Conduct investigations, including the manipulation of devices to measure motion and the direction of light rays, safely, competently and methodically for the collection of valid and reliable data.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH046.1"
       ],
@@ -1768,9 +1768,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science inquiry",
-      "title": "Organise and interpret investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Represent data in meaningful and useful ways, including using appropriate SI units and symbols; organise and analyse data to identify trends, patterns and relationships; identify sources of random and systematic error and estimate their effect on measurement results; identify anomalous data and calculate the measurement discrepancy between the experimental results and a currently accepted value, expressed as a percentage; and select, synthesise and use evidence to make and justify conclusions",
+      "description": "Practise this senior physics inquiry skill: Represent data in meaningful and useful ways, including using appropriate SI units and symbols; organise and analyse data to identify trends, patterns and relationships; identify sources of random and systematic error and estimate their effect on measurement results; identify anomalous data and calculate the measurement discrepancy between the experimental results and a currently accepted value, expressed as a percentage; and select, synthesise and use evidence to make and justify conclusions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH047.1",
         "AC9M7N08.2",
@@ -1788,9 +1788,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science inquiry",
-      "title": "Evaluate evidence and scientific claims",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Interpret a range of scientific and media texts, and evaluate processes, claims and conclusions by considering the quality of available evidence; and use reasoning to construct scientific arguments",
+      "description": "Practise this senior physics inquiry skill: Interpret a range of scientific and media texts, and evaluate processes, claims and conclusions by considering the quality of available evidence; and use reasoning to construct scientific arguments.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH048.1"
       ],
@@ -1806,9 +1806,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science inquiry",
-      "title": "Choose a representation to explain a result",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Select, construct and use appropriate representations, including text and graphic representations of empirical and theoretical relationships, vector diagrams, free body/force diagrams, wave diagrams and ray diagrams, to communicate conceptual understanding, solve problems and make predictions",
+      "description": "Practise this senior physics inquiry skill: Select, construct and use appropriate representations, including text and graphic representations of empirical and theoretical relationships, vector diagrams, free body/force diagrams, wave diagrams and ray diagrams, to communicate conceptual understanding, solve problems and make predictions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH049.1",
         "AC9M8A02.2",
@@ -1826,9 +1826,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science inquiry",
-      "title": "Use a mathematical model on investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Select, use and interpret appropriate mathematical representations, including linear and non-linear graphs and algebraic relationships representing physical systems, to solve problems and make predictions",
+      "description": "Practise this senior physics inquiry skill: Select, use and interpret appropriate mathematical representations, including linear and non-linear graphs and algebraic relationships representing physical systems, to solve problems and make predictions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH050.1",
         "AC9M8A02.2",
@@ -1846,9 +1846,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science inquiry",
-      "title": "Communicate findings for a chosen audience",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Communicate to specific audiences and for specific purposes using appropriate language, nomenclature, genres and modes, including scientific reports",
+      "description": "Practise this senior physics inquiry skill: Communicate to specific audiences and for specific purposes using appropriate language, nomenclature, genres and modes, including scientific reports.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH051.1"
       ],
@@ -1864,9 +1864,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Science is a global enterprise that relies on clear communication, international conventions, peer review and reproducibility",
+      "description": "Explain how this science idea is developed or used: Science is a global enterprise that relies on clear communication, international conventions, peer review and reproducibility.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH015.1"
       ],
@@ -1882,9 +1882,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Development of complex models and/or theories often requires a wide range of evidence from multiple individuals and across disciplines",
+      "description": "Explain how this science idea is developed or used: Development of complex models and/or theories often requires a wide range of evidence from multiple individuals and across disciplines.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH053.1"
       ],
@@ -1900,9 +1900,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Advances in science understanding in one field can influence other areas of science, technology and engineering",
+      "description": "Explain how this science idea is developed or used: Advances in science understanding in one field can influence other areas of science, technology and engineering.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH054.1"
       ],
@@ -1918,9 +1918,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "The use of scientific knowledge is influenced by social, economic, cultural and ethical considerations",
+      "description": "Explain how this science idea is developed or used: The use of scientific knowledge is influenced by social, economic, cultural and ethical considerations.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH055.1",
         "AC9M7N08.2",
@@ -1938,9 +1938,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "The use of scientific knowledge may have beneficial and/or harmful and/or unintended consequences",
+      "description": "Explain how this science idea is developed or used: The use of scientific knowledge may have beneficial and/or harmful and/or unintended consequences.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH056.1"
       ],
@@ -1956,9 +1956,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Scientific knowledge can enable scientists to offer valid explanations and make reliable predictions",
+      "description": "Explain how this science idea is developed or used: Scientific knowledge can enable scientists to offer valid explanations and make reliable predictions.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH057.1"
       ],
@@ -1974,9 +1974,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Scientific knowledge can be used to develop and evaluate projected economic, social and environmental impacts and to design action for sustainability",
+      "description": "Explain how this science idea is developed or used: Scientific knowledge can be used to develop and evaluate projected economic, social and environmental impacts and to design action for sustainability.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH058.1"
       ],
@@ -1992,9 +1992,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Motion and forces",
-      "title": "Describe straight-line motion with velocity and acceleration",
-      "description": "Describe straight-line motion with velocity and acceleration. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Uniformly accelerated motion is described in terms of relationships between measurable scalar and vector quantities, including displacement, speed, velocity and acceleration",
+      "description": "Practise this senior physics skill: Uniformly accelerated motion is described in terms of relationships between measurable scalar and vector quantities, including displacement, speed, velocity and acceleration.",
+      "example": "The vector (3, 4) has magnitude 5.",
       "prerequisites": [
         "AC9S10U05.4",
         "AC9S9U05.3",
@@ -2014,9 +2014,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Motion and forces",
-      "title": "Describe straight-line motion with velocity and acceleration",
-      "description": "Describe straight-line motion with velocity and acceleration. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Representations, including graphs and vectors, and/or equations of motion, can be used qualitatively and quantitatively to describe and predict linear motion",
+      "description": "Practise this senior physics skill: Representations, including graphs and vectors, and/or equations of motion, can be used qualitatively and quantitatively to describe and predict linear motion.",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH060.1",
         "AC9M8A02.2",
@@ -2034,9 +2034,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Motion and forces",
-      "title": "Use the gravitational field model",
-      "description": "Use the gravitational field model. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Vertical motion is analysed by assuming the acceleration due to gravity is constant near Earth's surface",
+      "description": "Practise this senior physics skill: Vertical motion is analysed by assuming the acceleration due to gravity is constant near Earth's surface.",
+      "example": "Check this Physics skill with a short case: Vertical motion is analysed by assuming the acceleration due to gravity is constant near Earth's surface. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH061.1",
         "AC9M7N08.2",
@@ -2054,9 +2054,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Motion and forces",
-      "title": "Use Newton’s laws to relate force and motion",
-      "description": "Use Newton’s laws to relate force and motion. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "A 3 kg cart with a 6 N net force accelerates at 2 m/s².",
+      "title": "Newton's Three Laws of Motion describe the relationship between the force or forces acting on an object, modelled as a point mass, and the motion of the object due to the application of the force or forces",
+      "description": "Practise this senior physics skill: Newton's Three Laws of Motion describe the relationship between the force or forces acting on an object, modelled as a point mass, and the motion of the object due to the application of the force or forces.",
+      "example": "A 3 kg cart with a 6 N net force accelerates at 2 m/s^2, because F = m * a.",
       "prerequisites": [
         "ACSPH062.1",
         "AC9M8A02.2",
@@ -2075,9 +2075,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Motion and forces",
-      "title": "Use momentum and collision ideas",
-      "description": "Use momentum and collision ideas. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Momentum is a property of moving objects; it is conserved in a closed system and may be transferred from one object to another when a force acts over a time interval",
+      "description": "Practise this senior physics skill: Momentum is a property of moving objects; it is conserved in a closed system and may be transferred from one object to another when a force acts over a time interval.",
+      "example": "Check this Physics skill with a short case: Momentum is a property of moving objects; it is conserved in a closed system and may be transferred from one object to another when a force acts over a time interval. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH063.1"
       ],
@@ -2093,9 +2093,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Electricity",
-      "title": "Explain a senior physics idea in plain language",
-      "description": "Explain a senior physics idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Energy is conserved in isolated systems and is transferred from one object to another when a force is applied over a distance; this causes work to be done and changes to kinetic and/or potential energy of objects",
+      "description": "Practise this senior physics skill: Energy is conserved in isolated systems and is transferred from one object to another when a force is applied over a distance; this causes work to be done and changes to kinetic and/or potential energy of objects.",
+      "example": "Check this Physics skill with a short case: Energy is conserved in isolated systems and is transferred from one object to another when a force is applied over a distance; this causes work to be done and changes to kinetic and/or potential energy of objects. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH044.1"
       ],
@@ -2111,9 +2111,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Motion and forces",
-      "title": "Use momentum and collision ideas",
-      "description": "Use momentum and collision ideas. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Collisions may be elastic and inelastic; kinetic energy is conserved in elastic collisions",
+      "description": "Practise this senior physics skill: Collisions may be elastic and inelastic; kinetic energy is conserved in elastic collisions.",
+      "example": "Check this Physics skill with a short case: Collisions may be elastic and inelastic; kinetic energy is conserved in elastic collisions. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH064.1"
       ],
@@ -2129,9 +2129,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Waves are periodic oscillations that transfer energy from one point to another",
+      "description": "Practise this senior physics skill: Waves are periodic oscillations that transfer energy from one point to another.",
+      "example": "Check this Physics skill with a short case: Waves are periodic oscillations that transfer energy from one point to another. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "AC9S10U05.4",
         "AC9S9U05.3"
@@ -2148,9 +2148,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Longitudinal and transverse waves are distinguished by the relationship between the direction of oscillation relative to the direction of the wave velocity",
+      "description": "Practise this senior physics skill: Longitudinal and transverse waves are distinguished by the relationship between the direction of oscillation relative to the direction of the wave velocity.",
+      "example": "Check this Physics skill with a short case: Longitudinal and transverse waves are distinguished by the relationship between the direction of oscillation relative to the direction of the wave velocity. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH067.1",
         "AC9M8A02.2",
@@ -2168,9 +2168,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Waves may be represented by time and displacement wave diagrams and described in terms of relationships between measurable quantities, including period, amplitude, wavelength, frequency and velocity",
+      "description": "Practise this senior physics skill: Waves may be represented by time and displacement wave diagrams and described in terms of relationships between measurable quantities, including period, amplitude, wavelength, frequency and velocity.",
+      "example": "Check this Physics skill with a short case: Waves may be represented by time and displacement wave diagrams and described in terms of relationships between measurable quantities, including period, amplitude, wavelength, frequency and velocity. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH068.1",
         "AC9M8A02.2",
@@ -2188,9 +2188,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Mechanical waves transfer energy through a medium; mechanical waves may oscillate the medium or oscillate the pressure within the medium",
+      "description": "Practise this senior physics skill: Mechanical waves transfer energy through a medium; mechanical waves may oscillate the medium or oscillate the pressure within the medium.",
+      "example": "Check this Physics skill with a short case: Mechanical waves transfer energy through a medium; mechanical waves may oscillate the medium or oscillate the pressure within the medium. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH069.1"
       ],
@@ -2206,9 +2206,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The mechanical wave model can be used to explain phenomena related to reflection and refraction (for example, echoes, seismic phenomena)",
+      "description": "Practise this senior physics skill: The mechanical wave model can be used to explain phenomena related to reflection and refraction (for example, echoes, seismic phenomena).",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH070.1"
       ],
@@ -2224,9 +2224,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The superposition of waves in a medium may lead to the formation of standing waves and interference phenomena, including standing waves in pipes and on stretched strings",
+      "description": "Practise this senior physics skill: The superposition of waves in a medium may lead to the formation of standing waves and interference phenomena, including standing waves in pipes and on stretched strings.",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH071.1"
       ],
@@ -2242,9 +2242,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Physics understanding",
-      "title": "Explain a senior physics idea in plain language",
-      "description": "Explain a senior physics idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "A mechanical system resonates when it is driven at one of its natural frequencies of oscillation; energy is transferred efficiently into systems under these conditions",
+      "description": "Practise this senior physics skill: A mechanical system resonates when it is driven at one of its natural frequencies of oscillation; energy is transferred efficiently into systems under these conditions.",
+      "example": "Check this Physics skill with a short case: A mechanical system resonates when it is driven at one of its natural frequencies of oscillation; energy is transferred efficiently into systems under these conditions. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "AC9S10U05.4",
         "AC9S9U05.3"
@@ -2261,9 +2261,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Light exhibits many wave properties; however, it cannot be modelled as a mechanical wave because it can travel through a vacuum",
+      "description": "Practise this senior physics skill: Light exhibits many wave properties; however, it cannot be modelled as a mechanical wave because it can travel through a vacuum.",
+      "example": "Check this Physics skill with a short case: Light exhibits many wave properties; however, it cannot be modelled as a mechanical wave because it can travel through a vacuum. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH072.1"
       ],
@@ -2279,9 +2279,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "A ray model of light may be used to describe reflection, refraction and image formation from lenses and mirrors",
+      "description": "Practise this senior physics skill: A ray model of light may be used to describe reflection, refraction and image formation from lenses and mirrors.",
+      "example": "Check this Physics skill with a short case: A ray model of light may be used to describe reflection, refraction and image formation from lenses and mirrors. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH074.1"
       ],
@@ -2297,9 +2297,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "A wave model explains a wide range of light-related phenomena including reflection, refraction, total internal reflection, dispersion, diffraction and interference; a transverse wave model is required to explain polarisation",
+      "description": "Practise this senior physics skill: A wave model explains a wide range of light-related phenomena including reflection, refraction, total internal reflection, dispersion, diffraction and interference; a transverse wave model is required to explain polarisation.",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH075.1"
       ],
@@ -2315,9 +2315,9 @@
       "course": "Physics",
       "unit": "Unit 2",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The speed of light is finite and many orders of magnitude greater than the speed of mechanical waves (for example, sound and water waves); its intensity decreases in an inverse square relationship with distance from a point source",
+      "description": "Practise this senior physics skill: The speed of light is finite and many orders of magnitude greater than the speed of mechanical waves (for example, sound and water waves); its intensity decreases in an inverse square relationship with distance from a point source.",
+      "example": "Check this Physics skill with a short case: The speed of light is finite and many orders of magnitude greater than the speed of mechanical waves (for example, sound and water waves); its intensity decreases in an inverse square relationship with distance from a point source. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH076.1",
         "AC9M8A02.2",
@@ -2335,9 +2335,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science inquiry",
-      "title": "Frame a testable science question",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Identify, research and construct questions for investigation; propose hypotheses; and predict possible outcomes",
+      "description": "Practise this senior physics inquiry skill: Identify, research and construct questions for investigation; propose hypotheses; and predict possible outcomes.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH052.1"
       ],
@@ -2353,9 +2353,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science inquiry",
-      "title": "Design a safe investigation",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Design investigations, including the procedure to be followed, the materials required, and the type and amount of primary and/or secondary data to be collected; conduct risk assessments; and consider research ethics",
+      "description": "Practise this senior physics inquiry skill: Design investigations, including the procedure to be followed, the materials required, and the type and amount of primary and/or secondary data to be collected; conduct risk assessments; and consider research ethics.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH078.1"
       ],
@@ -2371,9 +2371,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science inquiry",
-      "title": "Collect reliable investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Conduct investigations, including the manipulation of force measurers and electromagnetic devices, safely, competently and methodically for the collection of valid and reliable data",
+      "description": "Practise this senior physics inquiry skill: Conduct investigations, including the manipulation of force measurers and electromagnetic devices, safely, competently and methodically for the collection of valid and reliable data.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH079.1"
       ],
@@ -2389,9 +2389,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science inquiry",
-      "title": "Organise and interpret investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Represent data in meaningful and useful ways, including using appropriate SI units, symbols and significant figures; organise and analyse data to identify trends, patterns and relationships; identify sources of uncertainty and techniques to minimise these uncertainties; utilise uncertainty and percentage uncertainty to determine the uncertainty in the result of calculations, and evaluate the impact of measurement uncertainty on experimental results; and select, synthesise and use evidence to make and justify conclusions",
+      "description": "Practise this senior physics inquiry skill: Represent data in meaningful and useful ways, including using appropriate SI units, symbols and significant figures; organise and analyse data to identify trends, patterns and relationships; identify sources of uncertainty and techniques to minimise these uncertainties; utilise uncertainty and percentage uncertainty to determine the uncertainty in the result of calculations, and evaluate the impact of measurement uncertainty on experimental results; and select, synthesise and use evidence to make and justify conclusions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH080.1",
         "AC9M7N08.2",
@@ -2409,9 +2409,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science inquiry",
-      "title": "Evaluate evidence and scientific claims",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Interpret a range of scientific and media texts, and evaluate processes, claims and conclusions by considering the accuracy and precision of available evidence; and use reasoning to construct scientific arguments Interpret a range of scientific and media texts, and evaluate processes, claims and conclusions by considering the accuracy and precision of available evidence; and use reasoning to construct scientific arguments",
+      "description": "Practise this senior physics inquiry skill: Interpret a range of scientific and media texts, and evaluate processes, claims and conclusions by considering the accuracy and precision of available evidence; and use reasoning to construct scientific arguments Interpret a range of scientific and media texts, and evaluate processes, claims and conclusions by considering the accuracy and precision of available evidence; and use reasoning to construct scientific arguments.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH081.1"
       ],
@@ -2427,9 +2427,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science inquiry",
-      "title": "Choose a representation to explain a result",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Select, construct and use appropriate representations, including text and graphic representations of empirical and theoretical relationships, vector diagrams, free body/force diagrams, field diagrams and circuit diagrams, to communicate conceptual understanding, solve problems and make predictions",
+      "description": "Practise this senior physics inquiry skill: Select, construct and use appropriate representations, including text and graphic representations of empirical and theoretical relationships, vector diagrams, free body/force diagrams, field diagrams and circuit diagrams, to communicate conceptual understanding, solve problems and make predictions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH082.1",
         "AC9M8A02.2",
@@ -2447,9 +2447,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science inquiry",
-      "title": "Use a mathematical model on investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Select, use and interpret appropriate mathematical representations, including linear and non-linear graphs and algebraic relationships representing physical systems, to solve problems and make predictions",
+      "description": "Practise this senior physics inquiry skill: Select, use and interpret appropriate mathematical representations, including linear and non-linear graphs and algebraic relationships representing physical systems, to solve problems and make predictions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH083.1",
         "AC9M8A02.2",
@@ -2467,9 +2467,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science inquiry",
-      "title": "Communicate findings for a chosen audience",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Communicate to specific audiences and for specific purposes using appropriate language, nomenclature, genres and modes, including scientific reports",
+      "description": "Practise this senior physics inquiry skill: Communicate to specific audiences and for specific purposes using appropriate language, nomenclature, genres and modes, including scientific reports.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH084.1"
       ],
@@ -2485,9 +2485,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "A solution with [H+] = 1.0 × 10^-3 mol/L has pH 3.",
+      "title": "ICT and other technologies have dramatically increased the size, accuracy and geographic and temporal scope of datasets with which scientists work",
+      "description": "Explain how this science idea is developed or used: ICT and other technologies have dramatically increased the size, accuracy and geographic and temporal scope of datasets with which scientists work.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH059.1",
         "AC9M9A03.1",
@@ -2505,9 +2505,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Models and theories are contested and refined or replaced when new evidence challenges them, or when a new model or theory has greater explanatory power",
+      "description": "Explain how this science idea is developed or used: Models and theories are contested and refined or replaced when new evidence challenges them, or when a new model or theory has greater explanatory power.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH086.1"
       ],
@@ -2523,9 +2523,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "The acceptance of science understanding can be influenced by the social, economic and cultural context in which it is considered",
+      "description": "Explain how this science idea is developed or used: The acceptance of science understanding can be influenced by the social, economic and cultural context in which it is considered.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH087.1"
       ],
@@ -2541,9 +2541,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "People can use scientific knowledge to inform the monitoring, assessment and evaluation of risk",
+      "description": "Explain how this science idea is developed or used: People can use scientific knowledge to inform the monitoring, assessment and evaluation of risk.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH088.1"
       ],
@@ -2559,9 +2559,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Science can be limited in its ability to provide definitive answers to public debate; there may be insufficient reliable data available, or interpretation of the data may be open to question",
+      "description": "Explain how this science idea is developed or used: Science can be limited in its ability to provide definitive answers to public debate; there may be insufficient reliable data available, or interpretation of the data may be open to question.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH089.1"
       ],
@@ -2577,9 +2577,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "International collaboration is often required when investing in large-scale science projects or addressing issues for the Asia-Pacific region",
+      "description": "Explain how this science idea is developed or used: International collaboration is often required when investing in large-scale science projects or addressing issues for the Asia-Pacific region.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH090.1",
         "AC9M7N08.2",
@@ -2597,9 +2597,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Scientific knowledge can be used to develop and evaluate projected economic, social and environmental impacts and to design action for sustainability",
+      "description": "Explain how this science idea is developed or used: Scientific knowledge can be used to develop and evaluate projected economic, social and environmental impacts and to design action for sustainability.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH091.1"
       ],
@@ -2615,9 +2615,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Use the gravitational field model",
-      "description": "Use the gravitational field model. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The movement of free-falling bodies in Earth's gravitational field is predictable",
+      "description": "Practise this senior physics skill: The movement of free-falling bodies in Earth's gravitational field is predictable.",
+      "example": "Check this Physics skill with a short case: The movement of free-falling bodies in Earth's gravitational field is predictable. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH066.1",
         "ACMSM101.1"
@@ -2634,9 +2634,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Use Newton’s laws to relate force and motion",
-      "description": "Use Newton’s laws to relate force and motion. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "All objects with mass attract one another with a gravitational force; the magnitude of this force can be calculated using Newton's Law of Universal Gravitation",
+      "description": "Practise this senior physics skill: All objects with mass attract one another with a gravitational force; the magnitude of this force can be calculated using Newton's Law of Universal Gravitation.",
+      "example": "A 3 kg cart with a 6 N net force accelerates at 2 m/s^2, because F = m * a.",
       "prerequisites": [
         "ACSPH093.1",
         "AC9M8A02.2",
@@ -2654,9 +2654,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Use the gravitational field model",
-      "description": "Use the gravitational field model. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Objects with mass produce a gravitational field in the space that surrounds them; field theory attributes the gravitational force on an object to the presence of a gravitational field",
+      "description": "Practise this senior physics skill: Objects with mass produce a gravitational field in the space that surrounds them; field theory attributes the gravitational force on an object to the presence of a gravitational field.",
+      "example": "Check this Physics skill with a short case: Objects with mass produce a gravitational field in the space that surrounds them; field theory attributes the gravitational force on an object to the presence of a gravitational field. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH094.1",
         "ACMSM101.1"
@@ -2673,9 +2673,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Electricity",
-      "title": "Use the gravitational field model",
-      "description": "Use the gravitational field model. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "When a mass moves or is moved from one point to another in a gravitational field and its potential energy changes, work is done on or by the field",
+      "description": "Practise this senior physics skill: When a mass moves or is moved from one point to another in a gravitational field and its potential energy changes, work is done on or by the field.",
+      "example": "Check this Physics skill with a short case: When a mass moves or is moved from one point to another in a gravitational field and its potential energy changes, work is done on or by the field. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH065.1",
         "ACMSM101.1"
@@ -2692,9 +2692,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Use the gravitational field model",
-      "description": "Use the gravitational field model. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Gravitational field strength is defined as the net force per unit mass at a particular point in the field",
+      "description": "Practise this senior physics skill: Gravitational field strength is defined as the net force per unit mass at a particular point in the field.",
+      "example": "Check this Physics skill with a short case: Gravitational field strength is defined as the net force per unit mass at a particular point in the field. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH095.1",
         "ACMSM101.1"
@@ -2711,9 +2711,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Use the gravitational field model",
-      "description": "Use the gravitational field model. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The vector nature of the gravitational force can be used to analyse motion on inclined planes by considering the components of the gravitational force (that is, weight) parallel and perpendicular to the plane",
+      "description": "Practise this senior physics skill: The vector nature of the gravitational force can be used to analyse motion on inclined planes by considering the components of the gravitational force (that is, weight) parallel and perpendicular to the plane.",
+      "example": "The vector (3, 4) has magnitude 5.",
       "prerequisites": [
         "ACSPH097.1",
         "AC9M10M03.2",
@@ -2732,8 +2732,8 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Analyse projectile motion in two directions",
-      "description": "Analyse projectile motion in two directions. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Projectile motion can be analysed quantitatively by treating the horizontal and vertical components of the motion independently",
+      "description": "Practise this senior physics skill: Projectile motion can be analysed quantitatively by treating the horizontal and vertical components of the motion independently.",
       "example": "A ball launched horizontally keeps constant horizontal velocity while gravity accelerates it downward.",
       "prerequisites": [
         "ACSPH098.1",
@@ -2754,9 +2754,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Analyse uniform circular motion",
-      "description": "Analyse uniform circular motion. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "When an object experiences a net force of constant magnitude perpendicular to its velocity, it will undergo uniform circular motion, including circular motion on a horizontal plane and around a banked track",
+      "description": "Practise this senior physics skill: When an object experiences a net force of constant magnitude perpendicular to its velocity, it will undergo uniform circular motion, including circular motion on a horizontal plane and around a banked track.",
+      "example": "Check this Physics skill with a short case: When an object experiences a net force of constant magnitude perpendicular to its velocity, it will undergo uniform circular motion, including circular motion on a horizontal plane and around a banked track. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH099.1",
         "ACMSM101.1",
@@ -2774,9 +2774,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Analyse uniform circular motion",
-      "description": "Analyse uniform circular motion. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "A 3 kg cart with a 6 N net force accelerates at 2 m/s².",
+      "title": "Newton's Law of Universal Gravitation is used to explain Kepler's laws of planetary motion and to describe the motion of planets and other satellites, modelled as uniform circular motion",
+      "description": "Practise this senior physics skill: Newton's Law of Universal Gravitation is used to explain Kepler's laws of planetary motion and to describe the motion of planets and other satellites, modelled as uniform circular motion.",
+      "example": "A 3 kg cart with a 6 N net force accelerates at 2 m/s^2, because F = m * a.",
       "prerequisites": [
         "ACSPH100.1",
         "ACMSM101.1",
@@ -2794,8 +2794,8 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Use the electric field model",
-      "description": "Use the electric field model. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Electrostatically charged objects exert a force upon one another; the magnitude of this force can be calculated using Coulomb's Law",
+      "description": "Practise this senior physics skill: Electrostatically charged objects exert a force upon one another; the magnitude of this force can be calculated using Coulomb's Law.",
       "example": "Two point charges twice as far apart attract or repel with one quarter of the force.",
       "prerequisites": [
         "ACSPH101.1",
@@ -2814,9 +2814,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Use the electric field model",
-      "description": "Use the electric field model. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Point charges and charged objects produce an electric field in the space that surrounds them; field theory attributes the electrostatic force on a point charge or charged body to the presence of an electric field",
+      "description": "Practise this senior physics skill: Point charges and charged objects produce an electric field in the space that surrounds them; field theory attributes the electrostatic force on a point charge or charged body to the presence of an electric field.",
+      "example": "Check this Physics skill with a short case: Point charges and charged objects produce an electric field in the space that surrounds them; field theory attributes the electrostatic force on a point charge or charged body to the presence of an electric field. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH102.1",
         "ACMSM101.1"
@@ -2833,9 +2833,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Use the electric field model",
-      "description": "Use the electric field model. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "A positively charged body placed in an electric field will experience a force in the direction of the field; the strength of the electric field is defined as the force per unit charge",
+      "description": "Practise this senior physics skill: A positively charged body placed in an electric field will experience a force in the direction of the field; the strength of the electric field is defined as the force per unit charge.",
+      "example": "Check this Physics skill with a short case: A positively charged body placed in an electric field will experience a force in the direction of the field; the strength of the electric field is defined as the force per unit charge. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH103.1",
         "ACMSM101.1"
@@ -2852,9 +2852,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Electricity",
-      "title": "Use the electric field model",
-      "description": "Use the electric field model. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "When a charged body moves or is moved from one point to another in an electric field and its potential energy changes, work is done on or by the field",
+      "description": "Practise this senior physics skill: When a charged body moves or is moved from one point to another in an electric field and its potential energy changes, work is done on or by the field.",
+      "example": "Check this Physics skill with a short case: When a charged body moves or is moved from one point to another in an electric field and its potential energy changes, work is done on or by the field. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH096.1",
         "ACMSM101.1"
@@ -2871,9 +2871,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Electricity",
-      "title": "Use magnetic fields and electromagnetic induction",
-      "description": "Use magnetic fields and electromagnetic induction. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Current-carrying wires are surrounded by magnetic fields; these fields are utilised in solenoids and electromagnets",
+      "description": "Practise this senior physics skill: Current-carrying wires are surrounded by magnetic fields; these fields are utilised in solenoids and electromagnets.",
+      "example": "Check this Physics skill with a short case: Current-carrying wires are surrounded by magnetic fields; these fields are utilised in solenoids and electromagnets. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH105.1",
         "ACMSM101.1"
@@ -2890,9 +2890,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Electricity",
-      "title": "Use magnetic fields and electromagnetic induction",
-      "description": "Use magnetic fields and electromagnetic induction. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The strength of the magnetic field produced by a current is called the magnetic flux density",
+      "description": "Practise this senior physics skill: The strength of the magnetic field produced by a current is called the magnetic flux density.",
+      "example": "Moving a magnet through a coil induces a potential difference in the coil.",
       "prerequisites": [
         "ACSPH106.1",
         "ACMSM101.1"
@@ -2909,9 +2909,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Electricity",
-      "title": "Use magnetic fields and electromagnetic induction",
-      "description": "Use magnetic fields and electromagnetic induction. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Magnets, magnetic materials, moving charges and current-carrying wires experience a force in a magnetic field; this force is utilised in DC electric motors",
+      "description": "Practise this senior physics skill: Magnets, magnetic materials, moving charges and current-carrying wires experience a force in a magnetic field; this force is utilised in DC electric motors.",
+      "example": "Check this Physics skill with a short case: Magnets, magnetic materials, moving charges and current-carrying wires experience a force in a magnetic field; this force is utilised in DC electric motors. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH107.1",
         "ACMSM101.1"
@@ -2928,9 +2928,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Electromagnetism",
-      "title": "Use magnetic fields and electromagnetic induction",
-      "description": "Use magnetic fields and electromagnetic induction. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Magnetic flux is defined in terms of magnetic flux density and area",
+      "description": "Practise this senior physics skill: Magnetic flux is defined in terms of magnetic flux density and area.",
+      "example": "Moving a magnet through a coil induces a potential difference in the coil.",
       "prerequisites": [
         "AC9S10U05.4"
       ],
@@ -2946,8 +2946,8 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Electricity",
-      "title": "Use magnetic fields and electromagnetic induction",
-      "description": "Use magnetic fields and electromagnetic induction. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "A changing magnetic flux induces a potential difference; this process of electromagnetic induction is used in step-up and step-down transformers, DC and AC generators, and AC induction motors",
+      "description": "Practise this senior physics skill: A changing magnetic flux induces a potential difference; this process of electromagnetic induction is used in step-up and step-down transformers, DC and AC generators, and AC induction motors.",
       "example": "Moving a magnet through a coil induces a potential difference in the coil.",
       "prerequisites": [
         "ACSPH108.1",
@@ -2965,8 +2965,8 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Electricity",
-      "title": "Use magnetic fields and electromagnetic induction",
-      "description": "Use magnetic fields and electromagnetic induction. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Conservation of energy, expressed as Lenz's Law of electromagnetic induction, is used to determine the direction of induced current",
+      "description": "Practise this senior physics skill: Conservation of energy, expressed as Lenz's Law of electromagnetic induction, is used to determine the direction of induced current.",
       "example": "Moving a magnet through a coil induces a potential difference in the coil.",
       "prerequisites": [
         "ACSPH110.1"
@@ -2983,9 +2983,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Waves",
-      "title": "Describe electromagnetic waves",
-      "description": "Describe electromagnetic waves. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Electromagnetic waves are transverse waves made up of mutually perpendicular, oscillating electric and magnetic fields",
+      "description": "Practise this senior physics skill: Electromagnetic waves are transverse waves made up of mutually perpendicular, oscillating electric and magnetic fields.",
+      "example": "Check this Physics skill with a short case: Electromagnetic waves are transverse waves made up of mutually perpendicular, oscillating electric and magnetic fields. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH077.1",
         "ACMSM101.1"
@@ -3002,9 +3002,9 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Waves",
-      "title": "Describe electromagnetic waves",
-      "description": "Describe electromagnetic waves. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Oscillating charges produce electromagnetic waves of the same frequency as the oscillation; electromagnetic waves cause charges to oscillate at the frequency of the wave",
+      "description": "Practise this senior physics skill: Oscillating charges produce electromagnetic waves of the same frequency as the oscillation; electromagnetic waves cause charges to oscillate at the frequency of the wave.",
+      "example": "Check this Physics skill with a short case: Oscillating charges produce electromagnetic waves of the same frequency as the oscillation; electromagnetic waves cause charges to oscillate at the frequency of the wave. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH112.1"
       ],
@@ -3020,9 +3020,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science inquiry",
-      "title": "Frame a testable science question",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Identify, research and construct questions for investigation; propose hypotheses; and predict possible outcomes",
+      "description": "Practise this senior physics inquiry skill: Identify, research and construct questions for investigation; propose hypotheses; and predict possible outcomes.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH085.1"
       ],
@@ -3038,9 +3038,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science inquiry",
-      "title": "Design a safe investigation",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Design investigations, including the procedure to be followed, the materials required, and the type and amount of primary and/or secondary data to be collected; conduct risk assessments; and consider research ethics",
+      "description": "Practise this senior physics inquiry skill: Design investigations, including the procedure to be followed, the materials required, and the type and amount of primary and/or secondary data to be collected; conduct risk assessments; and consider research ethics.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH114.1"
       ],
@@ -3056,9 +3056,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science inquiry",
-      "title": "Collect reliable investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Conduct investigations, including use of simulations and manipulation of spectral devices, safely, competently and methodically for the collection of valid and reliable data",
+      "description": "Practise this senior physics inquiry skill: Conduct investigations, including use of simulations and manipulation of spectral devices, safely, competently and methodically for the collection of valid and reliable data.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH115.1"
       ],
@@ -3074,9 +3074,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science inquiry",
-      "title": "Organise and interpret investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Represent data in meaningful and useful ways, including using appropriate SI units, symbols and significant figures; organise and analyse data to identify trends, patterns and relationships; identify sources of uncertainty and techniques to minimise these uncertainties; utilise uncertainty and percentage uncertainty to determine the cumulative uncertainty resulting from calculations, and evaluate the impact of measurement uncertainty on experimental results; and select, synthesise and use evidence to make and justify conclusions",
+      "description": "Practise this senior physics inquiry skill: Represent data in meaningful and useful ways, including using appropriate SI units, symbols and significant figures; organise and analyse data to identify trends, patterns and relationships; identify sources of uncertainty and techniques to minimise these uncertainties; utilise uncertainty and percentage uncertainty to determine the cumulative uncertainty resulting from calculations, and evaluate the impact of measurement uncertainty on experimental results; and select, synthesise and use evidence to make and justify conclusions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH116.1",
         "AC9M7N08.2",
@@ -3094,9 +3094,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science inquiry",
-      "title": "Evaluate evidence and scientific claims",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Interpret a range of scientific and media texts, and evaluate processes, claims and conclusions by considering the quality of available evidence; and use reasoning to construct scientific arguments",
+      "description": "Practise this senior physics inquiry skill: Interpret a range of scientific and media texts, and evaluate processes, claims and conclusions by considering the quality of available evidence; and use reasoning to construct scientific arguments.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH117.1"
       ],
@@ -3112,9 +3112,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science inquiry",
-      "title": "Choose a representation to explain a result",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Select, construct and use appropriate representations, including text and graphic representations of empirical and theoretical relationships, simulations, simple reaction diagrams and atomic energy level diagrams, to communicate conceptual understanding, solve problems and make predictions",
+      "description": "Practise this senior physics inquiry skill: Select, construct and use appropriate representations, including text and graphic representations of empirical and theoretical relationships, simulations, simple reaction diagrams and atomic energy level diagrams, to communicate conceptual understanding, solve problems and make predictions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH118.1",
         "AC9M8A02.2",
@@ -3132,9 +3132,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science inquiry",
-      "title": "Use a mathematical model on investigation data",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Select, use and interpret appropriate mathematical representations, including linear and non-linear graphs and algebraic relationships representing physical systems, to solve problems and make predictions",
+      "description": "Practise this senior physics inquiry skill: Select, use and interpret appropriate mathematical representations, including linear and non-linear graphs and algebraic relationships representing physical systems, to solve problems and make predictions.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH119.1",
         "AC9M8A02.2",
@@ -3152,9 +3152,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science inquiry",
-      "title": "Communicate findings for a chosen audience",
-      "description": "Practise this senior physics inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
+      "title": "Communicate to specific audiences and for specific purposes using appropriate language, nomenclature, genres and modes, including scientific reports",
+      "description": "Practise this senior physics inquiry skill: Communicate to specific audiences and for specific purposes using appropriate language, nomenclature, genres and modes, including scientific reports.",
+      "example": "Write one testable question about physics, name the variable you will measure, and state one way to keep the test fair.",
       "prerequisites": [
         "ACSPH120.1"
       ],
@@ -3170,9 +3170,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "A solution with [H+] = 1.0 × 10^-3 mol/L has pH 3.",
+      "title": "ICT and other technologies have dramatically increased the size, accuracy and geographic and temporal scope of datasets with which scientists work",
+      "description": "Explain how this science idea is developed or used: ICT and other technologies have dramatically increased the size, accuracy and geographic and temporal scope of datasets with which scientists work.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH092.1",
         "AC9M9A03.1",
@@ -3190,9 +3190,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Models and theories are contested and refined or replaced when new evidence challenges them, or when a new model or theory has greater explanatory power",
+      "description": "Explain how this science idea is developed or used: Models and theories are contested and refined or replaced when new evidence challenges them, or when a new model or theory has greater explanatory power.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH122.1"
       ],
@@ -3208,9 +3208,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "The acceptance of science understanding can be influenced by the social, economic and cultural context in which it is considered",
+      "description": "Explain how this science idea is developed or used: The acceptance of science understanding can be influenced by the social, economic and cultural context in which it is considered.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH123.1"
       ],
@@ -3226,9 +3226,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "People can use scientific knowledge to inform the monitoring, assessment and evaluation of risk",
+      "description": "Explain how this science idea is developed or used: People can use scientific knowledge to inform the monitoring, assessment and evaluation of risk.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH124.1"
       ],
@@ -3244,9 +3244,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Science can be limited in its ability to provide definitive answers to public debate; there may be insufficient reliable data available, or interpretation of the data may be open to question",
+      "description": "Explain how this science idea is developed or used: Science can be limited in its ability to provide definitive answers to public debate; there may be insufficient reliable data available, or interpretation of the data may be open to question.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH125.1"
       ],
@@ -3262,9 +3262,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "International collaboration is often required when investing in large-scale science projects or addressing issues for the Asia-Pacific region",
+      "description": "Explain how this science idea is developed or used: International collaboration is often required when investing in large-scale science projects or addressing issues for the Asia-Pacific region.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH126.1",
         "AC9M7N08.2",
@@ -3282,9 +3282,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Science as a human endeavour",
-      "title": "Explain how science knowledge is developed or used",
-      "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
-      "example": "Name one benefit and one risk of using this science idea in a real decision.",
+      "title": "Scientific knowledge can be used to develop and evaluate projected economic, social and environmental impacts and to design action for sustainability",
+      "description": "Explain how this science idea is developed or used: Scientific knowledge can be used to develop and evaluate projected economic, social and environmental impacts and to design action for sustainability.",
+      "example": "Name one way this physics idea is used in a real decision, and one limit or risk of that use.",
       "prerequisites": [
         "ACSPH127.1"
       ],
@@ -3300,9 +3300,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Nuclear physics",
-      "title": "Use half-life to describe radioactive decay",
-      "description": "Use half-life to describe radioactive decay. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "If a sample has a half-life of 2 hours, half of the unstable nuclei remain after 2 hours.",
+      "title": "Observations of objects travelling at very high speeds cannot be explained by Newtonian physics (for example, the dilated half-life of high-speed muons created in the upper atmosphere, and the momentum of high speed particles in particle accelerators)",
+      "description": "Practise this senior physics skill: Observations of objects travelling at very high speeds cannot be explained by Newtonian physics (for example, the dilated half-life of high-speed muons created in the upper atmosphere, and the momentum of high speed particles in particle accelerators).",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH036.1",
         "AC9M7N08.2",
@@ -3320,9 +3320,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Waves",
-      "title": "Use Newton’s laws to relate force and motion",
-      "description": "Use Newton’s laws to relate force and motion. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Einstein's special theory of relativity predicts significantly different results to those of Newtonian physics for velocities approaching the speed of light",
+      "description": "Practise this senior physics skill: Einstein's special theory of relativity predicts significantly different results to those of Newtonian physics for velocities approaching the speed of light.",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH113.1",
         "ACMMM106.1",
@@ -3340,9 +3340,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Waves",
-      "title": "Explain why high-speed motion needs relativity",
-      "description": "Explain why high-speed motion needs relativity. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The special theory of relativity is based on two postulates: that the speed of light in a vacuum is an absolute constant, and that all inertial reference frames are equivalent",
+      "description": "Practise this senior physics skill: The special theory of relativity is based on two postulates: that the speed of light in a vacuum is an absolute constant, and that all inertial reference frames are equivalent.",
+      "example": "Check this Physics skill with a short case: The special theory of relativity is based on two postulates: that the speed of light in a vacuum is an absolute constant, and that all inertial reference frames are equivalent. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH130.1",
         "ACMMM106.1",
@@ -3360,9 +3360,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Motion and forces",
-      "title": "Explain why high-speed motion needs relativity",
-      "description": "Explain why high-speed motion needs relativity. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Motion can only be measured relative to an observer; length and time are relative quantities that depend on the observer's frame of reference",
+      "description": "Practise this senior physics skill: Motion can only be measured relative to an observer; length and time are relative quantities that depend on the observer's frame of reference.",
+      "example": "Check this Physics skill with a short case: Motion can only be measured relative to an observer; length and time are relative quantities that depend on the observer's frame of reference. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH104.1",
         "ACMMM106.1",
@@ -3380,9 +3380,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Motion and forces",
-      "title": "Use momentum and collision ideas",
-      "description": "Use momentum and collision ideas. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Relativistic momentum increases at high relative speed and prevents an object from reaching the speed of light",
+      "description": "Practise this senior physics skill: Relativistic momentum increases at high relative speed and prevents an object from reaching the speed of light.",
+      "example": "Check this Physics skill with a short case: Relativistic momentum increases at high relative speed and prevents an object from reaching the speed of light. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH132.1",
         "ACMMM106.1",
@@ -3400,9 +3400,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Nuclear physics",
-      "title": "Explain why high-speed motion needs relativity",
-      "description": "Explain why high-speed motion needs relativity. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The concept of mass-energy equivalence emerged from the special theory of relativity and explains the source of the energy produced in nuclear reactions",
+      "description": "Practise this senior physics skill: The concept of mass-energy equivalence emerged from the special theory of relativity and explains the source of the energy produced in nuclear reactions.",
+      "example": "Check this Physics skill with a short case: The concept of mass-energy equivalence emerged from the special theory of relativity and explains the source of the energy produced in nuclear reactions. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH129.1",
         "ACMMM106.1",
@@ -3420,9 +3420,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Waves",
-      "title": "Explain a senior physics idea in plain language",
-      "description": "Explain a senior physics idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Atomic phenomena and the interaction of light with matter indicate that states of matter and energy are quantised into discrete values",
+      "description": "Practise this senior physics skill: Atomic phenomena and the interaction of light with matter indicate that states of matter and energy are quantised into discrete values.",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH131.1"
       ],
@@ -3438,9 +3438,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Nuclear physics",
-      "title": "Use magnetic fields and electromagnetic induction",
-      "description": "Use magnetic fields and electromagnetic induction. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "On the atomic level, electromagnetic radiation is emitted or absorbed in discrete packets called photons; the energy of a photon is proportional to its frequency; and the constant of proportionality, Planck's constant, can be determined experimentally (for example, from the photoelectric effect or the threshold voltage of coloured LEDs)",
+      "description": "Practise this senior physics skill: On the atomic level, electromagnetic radiation is emitted or absorbed in discrete packets called photons; the energy of a photon is proportional to its frequency; and the constant of proportionality, Planck's constant, can be determined experimentally (for example, from the photoelectric effect or the threshold voltage of coloured LEDs).",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH134.1",
         "AC9M7N08.2",
@@ -3458,9 +3458,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Nuclear physics",
-      "title": "Use quantum ideas for light and atoms",
-      "description": "Use quantum ideas for light and atoms. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "A wide range of phenomena, including black body radiation and the photoelectric effect, are explained using the concept of light quanta",
+      "description": "Practise this senior physics skill: A wide range of phenomena, including black body radiation and the photoelectric effect, are explained using the concept of light quanta.",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH136.1"
       ],
@@ -3476,9 +3476,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Atoms of an element emit and absorb specific wavelengths of light that are unique to that element; this is the basis of spectral analysis",
+      "description": "Practise this senior physics skill: Atoms of an element emit and absorb specific wavelengths of light that are unique to that element; this is the basis of spectral analysis.",
+      "example": "Check this Physics skill with a short case: Atoms of an element emit and absorb specific wavelengths of light that are unique to that element; this is the basis of spectral analysis. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH135.1"
       ],
@@ -3494,9 +3494,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The Bohr model of the hydrogen atom integrates light quanta and atomic energy states to explain the specific wavelengths in the hydrogen spectrum and in the spectra of other simple atoms; the Bohr model enables line spectra to be correlated with atomic energy-level diagrams",
+      "description": "Practise this senior physics skill: The Bohr model of the hydrogen atom integrates light quanta and atomic energy states to explain the specific wavelengths in the hydrogen spectrum and in the spectra of other simple atoms; the Bohr model enables line spectra to be correlated with atomic energy-level diagrams.",
+      "example": "Check this Physics skill with a short case: The Bohr model of the hydrogen atom integrates light quanta and atomic energy states to explain the specific wavelengths in the hydrogen spectrum and in the spectra of other simple atoms; the Bohr model enables line spectra to be correlated with atomic energy-level diagrams. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH138.1",
         "ACMMM106.1",
@@ -3514,9 +3514,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Waves",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "On the atomic level, energy and matter exhibit the characteristics of both waves and particles (for example, Young's double slit experiment is explained with a wave model but produces the same interference pattern when one photon at a time is passed through the slits)",
+      "description": "Practise this senior physics skill: On the atomic level, energy and matter exhibit the characteristics of both waves and particles (for example, Young's double slit experiment is explained with a wave model but produces the same interference pattern when one photon at a time is passed through the slits).",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH139.1"
       ],
@@ -3532,9 +3532,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Motion and forces",
-      "title": "Use the Standard Model of particles",
-      "description": "Use the Standard Model of particles. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The Standard Model is based on the premise that all matter in the universe is made up from elementary matter particles called quarks and leptons; quarks experience the strong force, leptons do not",
+      "description": "Practise this senior physics skill: The Standard Model is based on the premise that all matter in the universe is made up from elementary matter particles called quarks and leptons; quarks experience the strong force, leptons do not.",
+      "example": "Check this Physics skill with a short case: The Standard Model is based on the premise that all matter in the universe is made up from elementary matter particles called quarks and leptons; quarks experience the strong force, leptons do not. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH133.1"
       ],
@@ -3550,9 +3550,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Motion and forces",
-      "title": "Use magnetic fields and electromagnetic induction",
-      "description": "Use magnetic fields and electromagnetic induction. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The Standard Model explains three of the four fundamental forces (strong, weak and electromagnetic forces) in terms of an exchange of force-carrying particles called gauge bosons; each force is mediated by a different type of gauge boson",
+      "description": "Practise this senior physics skill: The Standard Model explains three of the four fundamental forces (strong, weak and electromagnetic forces) in terms of an exchange of force-carrying particles called gauge bosons; each force is mediated by a different type of gauge boson.",
+      "example": "Check this Physics skill with a short case: The Standard Model explains three of the four fundamental forces (strong, weak and electromagnetic forces) in terms of an exchange of force-carrying particles called gauge bosons; each force is mediated by a different type of gauge boson. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH141.1"
       ],
@@ -3568,9 +3568,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Physics understanding",
-      "title": "Explain a senior physics idea in plain language",
-      "description": "Explain a senior physics idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Reactions between particles can be represented by simple reaction diagrams",
+      "description": "Practise this senior physics skill: Reactions between particles can be represented by simple reaction diagrams.",
+      "example": "Check this Physics skill with a short case: Reactions between particles can be represented by simple reaction diagrams. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH073.1"
       ],
@@ -3586,9 +3586,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Modern physics",
-      "title": "Use the Standard Model of particles",
-      "description": "Use the Standard Model of particles. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Lepton number and baryon number are examples of quantities that are conserved in all reactions between particles; conservation laws can be used to support or invalidate proposed reactions",
+      "description": "Practise this senior physics skill: Lepton number and baryon number are examples of quantities that are conserved in all reactions between particles; conservation laws can be used to support or invalidate proposed reactions.",
+      "example": "Check this Physics skill with a short case: Lepton number and baryon number are examples of quantities that are conserved in all reactions between particles; conservation laws can be used to support or invalidate proposed reactions. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "AC9S10U05.4"
       ],
@@ -3604,9 +3604,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Motion and forces",
-      "title": "Use momentum and collision ideas",
-      "description": "Use momentum and collision ideas. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "Variations of reactions can be found by applying symmetry operations to known reactions. These include reversing the direction of the reaction diagram (time reversal symmetry) and replacing all particles with their antiparticles and vice versa (charge reversal symmetry). Energy and momentum must also be conserved for such a reaction to be possible",
+      "description": "Practise this senior physics skill: Variations of reactions can be found by applying symmetry operations to known reactions. These include reversing the direction of the reaction diagram (time reversal symmetry) and replacing all particles with their antiparticles and vice versa (charge reversal symmetry). Energy and momentum must also be conserved for such a reaction to be possible.",
+      "example": "Check this Physics skill with a short case: Variations of reactions can be found by applying symmetry operations to known reactions. These include reversing the direction of the reaction diagram (time reversal symmetry) and replacing all particles with their antiparticles and vice versa (charge reversal symmetry). Energy and momentum must also be conserved for such a reaction to be possible. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH142.1",
         "AC9M7N08.2",
@@ -3624,9 +3624,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Modern physics",
-      "title": "Use the Standard Model of particles",
-      "description": "Use the Standard Model of particles. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "High-energy particle accelerators are used to test theories of particle physics including the Standard Model",
+      "description": "Practise this senior physics skill: High-energy particle accelerators are used to test theories of particle physics including the Standard Model.",
+      "example": "A solution with hydrogen ion concentration 0.001 mol/L has pH 3.",
       "prerequisites": [
         "ACSPH144.1",
         "ACMMM106.1",
@@ -3644,9 +3644,9 @@
       "course": "Physics",
       "unit": "Unit 4",
       "strand": "Motion and forces",
-      "title": "Use the Standard Model of particles",
-      "description": "Use the Standard Model of particles. Say what the idea means, when it applies, and what evidence would support it.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
+      "title": "The Standard Model is used to describe the evolution of forces and the creation of matter in the Big Bang theory",
+      "description": "Practise this senior physics skill: The Standard Model is used to describe the evolution of forces and the creation of matter in the Big Bang theory.",
+      "example": "Check this Physics skill with a short case: The Standard Model is used to describe the evolution of forces and the creation of matter in the Big Bang theory. Use the values 2, 3 and 5 and confirm the result.",
       "prerequisites": [
         "ACSPH145.1"
       ],
@@ -3721,7 +3721,7 @@
       "strand": "Motion and forces",
       "title": "Resolve a vector into perpendicular components",
       "description": "Split a force or velocity into horizontal and vertical parts using trigonometry.",
-      "example": "A 10 N force at 30° to the horizontal has a horizontal part of about 8.7 N.",
+      "example": "A 10 N force at 30 degrees to the horizontal has a horizontal part of about 8.7 N.",
       "prerequisites": [
         "PML.PHYS.SUPP.vectors-1d",
         "AC9M10M03.2",
@@ -3739,7 +3739,7 @@
       "course": "Physics",
       "unit": "Unit 3",
       "strand": "Motion and forces",
-      "title": "Calculate a projectile’s range or flight time",
+      "title": "Calculate a projectile's range or flight time",
       "description": "Use independent horizontal and vertical motion to find a landing time or range.",
       "example": "A ball thrown horizontally from a cliff uses vertical motion to find the time to fall.",
       "prerequisites": [

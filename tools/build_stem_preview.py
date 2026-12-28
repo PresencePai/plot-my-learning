@@ -77,16 +77,16 @@ def add_skills(new_focus, new_links, new_source, new_content, skills, official, 
             ['Example', '', skill['example'], sid, ''],
         ]
         if official_text:
-            notes.append(['Official ACARA description', '', official_text, code, ''])
+            from skill_text import ascii_safe
+            notes.append(['Official description', '', ascii_safe(official_text), sid, ''])
         if skill.get('foundation_bridge'):
             notes.append(['Note', '', 'Supplementary foundational skill added by Plot My Learning. This is not an official ACARA code.', sid, ''])
         if skill.get('supplementary'):
             notes.append(['Note', '', 'Original supplementary skill added by Plot My Learning for an upper-secondary gap. This is not an official ACARA code.', sid, ''])
         new_content[sid] = notes
         new_source[sid] = ' · '.join(filter(None, [
-            code or 'Plot My Learning supplementary skill',
             skill.get('strand'),
-            'Atomic skill ' + sid,
+            skill.get('level'),
         ]))
         if code:
             skill_by_code.setdefault(code, []).append(sid)
@@ -241,7 +241,7 @@ function makePlan(){
   rows.push(['h2',yearLabel+' · '+stage.course+' ('+stage.items.length+(stage.items.length===1?' step':' steps')+')']);
   stage.items.forEach(([k,i])=>{
    const [topic,course,level,reference]=D[i];
-   rows.push(['sub',(k+1)+'. '+course+' · '+level+(reference?' · '+reference:'')+(i===goal?' · Goal':'')],['p',mathText(topic)]);
+   rows.push(['sub',(k+1)+'. '+course+' · '+level+(i===goal?' · Goal':'')],['p',mathText(topic)]);
   });
  });
  if(routeIDs.length)rows.push(['ref','Official curriculum text © ACARA, Australian Curriculum, CC BY 4.0. Suggested path by Plot My Learning. ACARA does not endorse this product.']);"""
@@ -259,6 +259,32 @@ function makePlan(){
     js += """
 function planMarkdown(rows){return rows.map(([tag,s])=>tag==='title'?'# '+s:tag==='h'||tag==='h2'?'## '+s:tag==='li'?'- '+s:s).join('\\n\\n')+'\\n'}
 function planHTML(rows){return '<!doctype html><meta charset="utf-8"><title>Plot My Learning — Learning Path</title><body>'+rows.map(([tag,s])=>tag==='title'?'<h1>'+s+'</h1>':tag==='h'||tag==='h2'?'<h2>'+s+'</h2>':tag==='li'?'<p>'+s+'</p>':'<p>'+s+'</p>').join('')+'</body>'}
+function pdfSafe(s){return String(s||'').replace(/[—–]/g,'-').replace(/[“”]/g,'"').replace(/[‘’]/g,"'").replace(/©/g,'(c)').replace(/·/g,' | ').replace(/[^\\x20-\\x7E]/g,' ')}
+function makePDF(rows){
+ const pages=[],width=86;let lines=[];
+ const push=(text,gap)=>{const words=pdfSafe(text).split(/\\s+/).filter(Boolean);let line='';
+  for(const word of words){const next=line?line+' '+word:word;if(next.length>width){if(line)lines.push(line);line=word}else line=next}
+  if(line)lines.push(line);if(gap)lines.push('')};
+ for(const [tag,text] of rows)push(text,tag==='title'||tag==='h'||tag==='h2'||tag==='sub');
+ if(!lines.length)lines=['Plot My Learning - Learning Path'];
+ for(let i=0;i<lines.length;i+=46)pages.push(lines.slice(i,i+46));
+ const objs=['<< /Type /Catalog /Pages 2 0 R >>'];
+ const kids=pages.map((_,i)=>(3+i*2)+' 0 R').join(' ');
+ objs.push('<< /Type /Pages /Count '+pages.length+' /Kids ['+kids+'] >>');
+ pages.forEach((page,i)=>{
+  const contentId=4+i*2;
+  objs.push('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents '+contentId+' 0 R /Resources << /Font << /F1 '+(3+pages.length*2)+' 0 R >> >> >>');
+  let stream='BT /F1 11 Tf 50 790 Td 14 TL\\n';
+  page.forEach((line,n)=>{const safe=line.replace(/\\\\/g,'\\\\\\\\').replace(/\\(/g,'\\\\(').replace(/\\)/g,'\\\\)');stream+=(n?'T* ':'')+'('+safe+') Tj\\n'});
+  stream+='ET';
+  objs.push('<< /Length '+stream.length+' >>\\nstream\\n'+stream+'\\nendstream');
+ });
+ objs.push('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>');
+ let pdf='%PDF-1.4\\n',offset=[0];
+ objs.forEach((body,i)=>{offset.push(pdf.length);pdf+=(i+1)+' 0 obj\\n'+body+'\\nendobj\\n'});
+ const at=pdf.length;pdf+='xref\\n0 '+offset.length+'\\n0000000000 65535 f \\n'+offset.slice(1).map(n=>String(n).padStart(10,'0')+' 00000 n \\n').join('')+'trailer\\n<< /Size '+offset.length+' /Root 1 0 R >>\\nstartxref\\n'+at+'\\n%%EOF\\n';
+ return Uint8Array.from(pdf,ch=>ch.charCodeAt(0))
+}
 """
     return js
 

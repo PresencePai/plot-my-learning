@@ -5,6 +5,7 @@ Usage: python3 tests/verify_stem_graph.py
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections import defaultdict, deque
 from pathlib import Path
@@ -86,6 +87,36 @@ def print_chain(title, goal, skills, preds, limit=16):
     return nodes
 
 
+DANGLING = {
+    'the', 'a', 'an', 'of', 'with', 'for', 'to', 'in', 'and', 'or', 'as', 'by',
+    'from', 'such', 'including', 'using', 'between', 'into', 'first', 'second',
+}
+CODE_RE = re.compile(r'\bAC9[A-Z0-9]+|\bACM[A-Z0-9]+|\bACS[A-Z0-9]+|\bNESA\b')
+GARBLED_RE = re.compile(r'_a\^|(?<![A-Za-z0-9])_i|;;|,,|\\frac|\\int|\\sum|\\left|\\right')
+BOILER_RE = re.compile(
+    r'Use this .* skill on a short worked example|State the idea in one sentence|Give one everyday or laboratory case',
+    re.I,
+)
+
+
+def skill_text_problems(skill):
+    problems = []
+    title = str(skill.get('title', '')).strip()
+    blob = ' '.join(str(skill.get(k, '')) for k in ('title', 'description', 'example'))
+    last = re.findall(r"[A-Za-z0-9']+", title)
+    if title.endswith((',', ';', '(', '-', ',,')) or ',,' in title:
+        problems.append('truncated title')
+    elif last and len(last[-1]) > 1 and last[-1].lower() in DANGLING:
+        problems.append('truncated title')
+    if GARBLED_RE.search(blob) or any(ord(ch) > 127 for ch in blob):
+        problems.append('garbled or non-ASCII notation')
+    if BOILER_RE.search(str(skill.get('example', ''))):
+        problems.append('placeholder example')
+    if CODE_RE.search(blob):
+        problems.append('syllabus code in skill text')
+    return problems
+
+
 def official_codes():
     db = load()
     math = {r['code'] for r in db.execute("select code from curriculum where subject='Mathematics'")}
@@ -158,6 +189,9 @@ def main():
         blob = ' '.join(str(skill.get(k, '')) for k in ('title', 'description', 'example', 'id'))
         if 'NESA' in blob or 'NSW' in blob:
             fail('NESA/NSW wording found in ' + skill['id'])
+        problems = skill_text_problems(skill)
+        if problems:
+            fail('%s failed text QA (%s): %s' % (skill['id'], ', '.join(problems), skill['title']))
 
     bad_math_f10 = [c for c in math_f10 if not 3 <= per_code[c] <= 5]
     bad_phys_f10 = [c for c in phys_f10 if not 3 <= per_code[c] <= 5]
@@ -181,6 +215,7 @@ def main():
     if near:
         fail('near-duplicate senior titles under the same code: ' + ', '.join(near[:12]))
     ok('skill titles are free of robotic templates and senior codes have no duplicate titles')
+    ok('every K-12 skill title, description and example is complete, ASCII-safe and free of syllabus codes')
 
     preds = defaultdict(list)
     succs = defaultdict(list)

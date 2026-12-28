@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 
 from math_skill_lib import CATALOG  # noqa: E402
+from skill_text import polish_fields  # noqa: E402
 import math_skills_f_y2  # noqa: F401,E402
 import math_skills_y3_y6  # noqa: F401,E402
 import math_skills_y7_y10  # noqa: F401,E402
@@ -22,6 +23,10 @@ OUT = ROOT / 'data' / 'math_skills.json'
 
 def main():
     skills = list(CATALOG)
+    for skill in skills:
+        skill['title'], skill['description'], skill['example'] = polish_fields(
+            skill['title'], skill['description'], skill['example']
+        )
     ids = {s['id'] for s in skills}
     missing = []
     edges = []

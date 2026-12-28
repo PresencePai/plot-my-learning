@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 
 from stem_skill_lib import CATALOG  # noqa: E402
+from skill_text import polish_fields  # noqa: E402
 import stem_skills_f10  # noqa: F401,E402
 import stem_skills_senior  # noqa: E402
 stem_skills_senior.load_senior()
@@ -54,6 +55,14 @@ def main():
     math = json.loads(MATH.read_text(encoding='utf-8'))
     math_ids = {s['id'] for s in math['skills']}
     stem = list(CATALOG)
+    for skill in stem:
+        skill['title'], skill['description'], skill['example'] = polish_fields(
+            skill['title'], skill['description'], skill['example']
+        )
+    for skill in math['skills']:
+        skill['title'], skill['description'], skill['example'] = polish_fields(
+            skill['title'], skill['description'], skill['example']
+        )
     stem_ids = {s['id'] for s in stem}
     known = math_ids | stem_ids
     missing = []
