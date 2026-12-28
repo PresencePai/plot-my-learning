@@ -215,10 +215,12 @@ def main():
         + '/script></body></html>'
     )
     (OUT / NAME).write_text(html, encoding='utf-8')
+    (OUT / 'index.html').write_text(html, encoding='utf-8')
     counts = {}
     for row in payload[0].values():
         counts[row[4]] = counts.get(row[4], 0) + 1
     print('built', OUT / NAME)
+    print('built', OUT / 'index.html')
     print('topics', len(payload[0]), counts)
 
 
