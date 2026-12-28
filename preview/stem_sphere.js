@@ -80,12 +80,13 @@ function draw(){
    planetHits.push({name:sat.name.toLowerCase(),x:sx,y:sy,r:sr*1.15});
    const rows=groups[sat.key]||[];
    rows.forEach((id,n)=>{
-    const local=pts[id];if(!local)return;
-    const px=sx+local[0]*sr*.82, py=sy+local[1]*sr*.82, z=local[2];
-    if(!front&&z<0)return;
+    const z=1-2*(n+.5)/Math.max(1,rows.length), rr=Math.sqrt(Math.max(0,1-z*z)), phi=n*2.39996323+sat.key;
+    const lx=rr*cos(phi+rot), ly=z, lz=rr*sin(phi+rot);
+    if(!front&&lz<0)return;
+    const px=sx+lx*sr*.86, py=sy+ly*sr*.86;
     shown[id]=[px,py];
-    point(px,py,(z+1)*.55+.38,sat.color,front?(z<0?.22:.55+.35*z):.18);
-    if(front&&z>=-0.05)screenPts.push([px,py,id])
+    point(px,py,(lz+1)*.55+.42,sat.color,front?(lz<0?.28:.58+.32*Math.max(0,lz)):.2);
+    if(front&&lz>=-0.15)screenPts.push([px,py,id])
    })
   }
   labels.forEach(b=>b.hidden=true);

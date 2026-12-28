@@ -85,22 +85,24 @@ def strand_of(subject, desc, kind):
         if re.search(r'relativ|quantum|photon|bohr|standard model|quark|lepton', low):
             return 'Modern physics'
         return 'Physics understanding'
-    if re.search(r'atom|periodic|isotope|electron|ion', low):
-        return 'Atomic structure'
-    if re.search(r'bond|ionic|covalent|metal|nanomaterial|allotrope', low):
-        return 'Bonding and materials'
-    if re.search(r'mole|stoich|yield|percent', low):
-        return 'Stoichiometry'
-    if re.search(r'acid|base|ph |ph scale|indicator|volumetric', low):
+    if re.search(r'\bph\b|acid|base|brønsted|indicator|volumetric|hydrogen ion', low):
         return 'Acids and bases'
     if re.search(r'equilib|le chatelier', low):
         return 'Equilibrium'
     if re.search(r'oxid|reduc|electrochem|galvanic|electrolyt', low):
         return 'Redox and electrochemistry'
-    if re.search(r'organic|hydrocarbon|polymer|protein|fuel', low):
-        return 'Organic chemistry'
+    if re.search(r'concentration|solubility|aqueous', low):
+        return 'Solutions'
+    if re.search(r'mole|stoich|yield|percent', low):
+        return 'Stoichiometry'
     if re.search(r'rate|catalyst|activation|collision', low):
         return 'Reaction rates'
+    if re.search(r'organic|hydrocarbon|polymer|protein|fuel', low):
+        return 'Organic chemistry'
+    if re.search(r'bond|ionic|covalent|metal|nanomaterial|allotrope', low):
+        return 'Bonding and materials'
+    if re.search(r'atom|periodic|isotope|electron', low):
+        return 'Atomic structure'
     return 'Chemistry understanding'
 
 
@@ -178,10 +180,27 @@ TOPIC_TITLES = [
 
 def topic_title(desc, subject):
     low = desc.lower()
+    if subject == 'Chemistry':
+        chem_titles = [
+            (r'\bph\b|logarithmic scale|hydrogen ion', 'Calculate or interpret pH on a logarithmic scale'),
+            (r'acid|base|brønsted|indicator', 'Describe acids, bases and the pH scale'),
+            (r'equilib|le chatelier', 'Describe chemical equilibrium and how it shifts'),
+            (r'oxid|reduc|electrochem|galvanic|electrolyt', 'Describe redox change and electrochemical cells'),
+            (r'concentration|solubility', 'Describe solution concentration and solubility'),
+            (r'mole|avogadro', 'Use the mole to count particles and amounts'),
+            (r'rate|catalyst|activation', 'Explain what changes the rate of a reaction'),
+            (r'organic|hydrocarbon|polymer|functional group', 'Describe organic structure and reactions'),
+            (r'bond|ionic|covalent|metallic', 'Explain properties from the type of bonding'),
+            (r'periodic|electron configuration|isotope', 'Link atomic structure to the periodic table'),
+        ]
+        for pattern, title in chem_titles:
+            if re.search(pattern, low):
+                return title
+        return 'Explain a senior chemistry idea in plain language'
     for pattern, title in TOPIC_TITLES:
         if re.search(pattern, low):
             return title
-    return 'Explain a senior %s idea in plain language' % subject.lower()
+    return 'Explain a senior physics idea in plain language'
 
 
 def original_title(subject, desc, kind, n, total):
@@ -253,21 +272,15 @@ def original_example(subject, desc, kind, n):
 
 
 def skill_count(desc, kind):
-    if kind == 'inquiry':
-        return 2 if len(desc) > 180 else 1
-    if kind == 'she':
-        return 1
-    if len(desc) > 220 or ';' in desc:
-        return 3 if len(desc) > 280 else 2
-    return 2
+    # Senior descriptions are already single skills. Keep one clean skill each.
+    return 1
 
 
 def load_senior():
     if not DATA.exists():
         raise SystemExit('Run python3 tools/extract_senior_physics_chem.py first')
     items = json.loads(DATA.read_text(encoding='utf-8'))['items']
-    last = {'Physics': PHYS_F10[0], 'Chemistry': CHEM_F10[0]}
-    unit_anchor = {'Physics': {}, 'Chemistry': {}}
+    last_topic = {}
 
     for item in items:
         code = item['code']
@@ -279,25 +292,21 @@ def load_senior():
         strand = strand_of(subject, desc, kind)
         course = subject
         n_skills = skill_count(desc, kind)
+        topic_key = (subject, strand if kind == 'understanding' else kind)
         rows = []
-        base_prereqs = []
-        if unit not in unit_anchor[subject]:
-            if item['unit_number'] == 1:
-                base_prereqs = list(PHYS_F10 if subject == 'Physics' else CHEM_F10)
-            elif item['unit_number'] == 3:
-                prev_unit = 'Unit 2'
-                base_prereqs = [unit_anchor[subject].get(prev_unit, last[subject])]
-            else:
-                base_prereqs = [last[subject]]
-            unit_anchor[subject][unit] = code + '.1'
+        if topic_key in last_topic:
+            base_prereqs = [last_topic[topic_key]]
+        elif item['unit_number'] >= 3 and kind == 'understanding':
+            # Year 12 topics continue the matching Year 11 strand when it exists.
+            earlier = last_topic.get((subject, strand))
+            base_prereqs = [earlier] if earlier else list(PHYS_F10[:1] if subject == 'Physics' else CHEM_F10[:1])
         else:
-            base_prereqs = [last[subject]]
-        maths = math_links(subject, year, desc)
+            base_prereqs = list(PHYS_F10[:2] if subject == 'Physics' else CHEM_F10[:2])
+        maths = math_links(subject, year, desc)[:2]
         for n in range(1, n_skills + 1):
             prereqs = list(base_prereqs if n == 1 else [('%s.%d' % (code, n - 1))])
             if n == 1:
                 prereqs.extend(maths)
-            # Keep unique order
             seen = []
             for pre in prereqs:
                 if pre not in seen and pre != '%s.%d' % (code, n):
@@ -309,7 +318,7 @@ def load_senior():
                 seen,
             ))
         senior(code, year, subject, strand, rows, course, unit)
-        last[subject] = '%s.%d' % (code, n_skills)
+        last_topic[topic_key] = '%s.%d' % (code, n_skills)
 
     # Original supplementary bridges for core upper-secondary ideas.
     supplementary(
@@ -423,7 +432,7 @@ def load_senior():
     add_pre('ACSPH063.1', 'PML.PHYS.SUPP.free-body')
     add_pre('ACSPH098.1', 'PML.PHYS.SUPP.components')
     add_pre('ACSPH099.1', 'PML.PHYS.SUPP.components')
-    add_pre('ACSPH099.2', 'PML.PHYS.SUPP.projectile-calc')
+    add_pre('ACSPH099.1', 'PML.PHYS.SUPP.projectile-calc')
     add_pre('ACSPH110.1', 'PML.PHYS.SUPP.em-link')
     add_pre('ACSCH039.1', 'PML.CHEM.SUPP.sig-figs')
     add_pre('ACSCH046.1', 'PML.CHEM.SUPP.mole-ratio')

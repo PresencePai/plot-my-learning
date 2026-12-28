@@ -176,6 +176,107 @@ def patch_search_stem(js, math_by_code):
     return js
 
 
+def patch_family_milestones(js):
+    old = """for(let [j,i] of routeIDs.entries()){
+ let row=el('div','','step'),read=button('',()=>inspect(i,i===goal?currentTerm:''),'read');
+ let no=el('span',j+1,'no');read.append(no);let label=el('div');label.append(el('small',(i===goal?'GOAL · ':!j?'START HERE · ':'')+D[i][1]+' · '+D[i][2]),el('b',title(i)));read.append(label);row.append(read);
+ row.onmouseenter=()=>{highlight=i;refresh()};row.onmouseleave=()=>{highlight=null;refresh()};rows.append(row)
+ }
+ out.append(rows);"""
+    new = """const stages=[];
+ for(let [j,i] of routeIDs.entries()){
+  const year=endYear(i), course=D[i][1]||D[i][4], key=year+'|'+course;
+  if(!stages.length||stages[stages.length-1].key!==key)stages.push({key,year,course,items:[]});
+  stages[stages.length-1].items.push([j,i]);
+ }
+ const tools=el('div','','stage-tools');
+ tools.append(button('Expand all',()=>{out.querySelectorAll('.stage-body').forEach(b=>b.hidden=false);out.querySelectorAll('.stage-toggle').forEach(b=>b.setAttribute('aria-expanded','true'))},'link'));
+ tools.append(button('Collapse all',()=>{out.querySelectorAll('.stage-body').forEach(b=>b.hidden=true);out.querySelectorAll('.stage-toggle').forEach(b=>b.setAttribute('aria-expanded','false'))},'link'));
+ out.append(tools);
+ stages.forEach((stage,si)=>{
+  const wrap=el('section','','stage'), body=el('div','','stage-body');
+  const yearLabel=stage.year===0?'Foundation':stage.year==null?'Later study':'Year '+stage.year;
+  const toggle=button('',()=>{body.hidden=!body.hidden;toggle.setAttribute('aria-expanded',String(!body.hidden))},'stage-toggle');
+  toggle.setAttribute('aria-expanded',si===0?'true':'false');
+  toggle.append(el('b',(si===0?'Start here · ':'')+yearLabel+' · '+stage.course),el('span',stage.items.length+(stage.items.length===1?' step':' steps')));
+  body.hidden=si!==0;
+  for(const [j,i] of stage.items){
+   let row=el('div','','step'),read=button('',()=>inspect(i,i===goal?currentTerm:''),'read');
+   let no=el('span',j+1,'no');read.append(no);let label=el('div');label.append(el('small',(i===goal?'GOAL · ':!j?'START HERE · ':'')+D[i][1]+' · '+D[i][2]),el('b',title(i)));read.append(label);row.append(read);
+   row.onmouseenter=()=>{highlight=i;refresh()};row.onmouseleave=()=>{highlight=null;refresh()};body.append(row)
+  }
+  wrap.append(toggle,body);out.append(wrap)
+ });"""
+    if old not in js:
+        raise SystemExit('Could not patch path rendering for milestone groups')
+    return js.replace(old, new)
+
+
+def patch_export_package(js):
+    old = "function makePlan(){\n const rows=[['title','Learning path'],['tip',AI_TIP]];"
+    new = """function milestoneRows(){
+ const groups=[];
+ routeIDs.forEach((i,k)=>{
+  const year=endYear(i), course=D[i][1]||D[i][4], key=year+'|'+course;
+  if(!groups.length||groups[groups.length-1].key!==key)groups.push({key,year,course,items:[]});
+  groups[groups.length-1].items.push([k,i]);
+ });
+ return groups
+}
+function makePlan(){
+ const rows=[['title','AI Learning Path Package'],['h','Prompt for Your AI Assistant'],
+ ['p','Turn this prerequisite path into a parent-ready home learning plan. Use plain English. Do not skip earlier gaps.'],
+ ['li','1. Write a 4-milestone big-picture overview for the parent.'],
+ ['li','2. Write a 5-minute paper-and-pencil Readiness Check with 5 questions, a Parent Answer Key, and gap routing back to the matching earlier step.'],
+ ['li','3. Write Week 1 as three 20-minute home sessions in plain English.'],
+ ['li','4. Follow a Socratic rule: guide with hints and never give the final answer immediately. End with a 2-minute dinner-table verbal check.'],
+ ['h','Milestone path']];"""
+    if old not in js:
+        raise SystemExit('Could not patch export plan')
+    js = js.replace(old, new)
+    old_loop = """ routeIDs.forEach((i,k)=>{
+  const [topic,course,level,reference]=D[i];
+  rows.push(['sub',(k+1)+'. '+course+' · '+level+(reference?' · '+reference:'')+(i===goal?' · Goal':'')],['p',mathText(topic)]);
+  const ex=(T[i]||[]).map(r=>exportText(r[2])).filter(Boolean);
+  if(ex.length){rows.push(['h2','Examples / elaborations:']);ex.forEach(t=>rows.push(['li','•  '+t]))}
+ });
+ if(routeIDs.length)rows.push(['ref','Topics: © ACARA 2010 to present, Australian Curriculum V9, CC BY 4.0, modified. Suggested path by Plot My Learning. Not endorsed by ACARA.']);"""
+    new_loop = """ milestoneRows().forEach(stage=>{
+  const yearLabel=stage.year===0?'Foundation':stage.year==null?'Later study':'Year '+stage.year;
+  rows.push(['h2',yearLabel+' · '+stage.course+' ('+stage.items.length+' steps)']);
+  stage.items.forEach(([k,i])=>{
+   const [topic,course,level,reference]=D[i];
+   rows.push(['sub',(k+1)+'. '+course+' · '+level+(reference?' · '+reference:'')+(i===goal?' · Goal':'')],['p',mathText(topic)]);
+  });
+ });
+ if(routeIDs.length)rows.push(['ref','Official curriculum text © ACARA, Australian Curriculum, CC BY 4.0. Suggested path by Plot My Learning. ACARA does not endorse this product.']);"""
+    if old_loop not in js:
+        raise SystemExit('Could not patch export milestone grouping')
+    js = js.replace(old_loop, new_loop)
+    js = js.replace(
+        "for(const [name,ext,mime] of [['Word','docx','application/vnd.openxmlformats-officedocument.wordprocessingml.document'],['PDF','pdf','application/pdf']]){",
+        "for(const [name,ext,mime] of [['Word','docx','application/vnd.openxmlformats-officedocument.wordprocessingml.document'],['PDF','pdf','application/pdf'],['HTML','html','text/html'],['Markdown','md','text/markdown']]){",
+    )
+    js = js.replace(
+        "let bytes=ext==='docx'?word(rows):makePDF(rows);",
+        "let bytes=ext==='docx'?word(rows):ext==='pdf'?makePDF(rows):new TextEncoder().encode(ext==='html'?planHTML(rows):planMarkdown(rows));",
+    )
+    js += """
+function planMarkdown(rows){return rows.map(([tag,s])=>tag==='title'?'# '+s:tag==='h'||tag==='h2'?'## '+s:tag==='li'?'- '+s:s).join('\\n\\n')+'\\n'}
+function planHTML(rows){return '<!doctype html><meta charset="utf-8"><title>AI Learning Path Package</title><body>'+rows.map(([tag,s])=>tag==='title'?'<h1>'+s+'</h1>':tag==='h'||tag==='h2'?'<h2>'+s+'</h2>':tag==='li'?'<p>'+s+'</p>':'<p>'+s+'</p>').join('')+'</body>'}
+"""
+    return js
+
+
+STAGE_CSS = """
+.stage{border:1px solid #d5e0da;border-radius:14px;margin:10px 0;background:#fff}
+.stage-toggle{width:100%;display:flex;justify-content:space-between;gap:10px;padding:12px 14px;font-weight:600}
+.stage-toggle span{color:#627570;font-weight:500}
+.stage-body{padding:0 10px 8px}
+.stage-tools{display:flex;gap:14px;margin:8px 0 4px}
+"""
+
+
 def patch_parts_stem(js):
     js = js.replace(
         "Suggested paths use topic relationships and school levels.",
@@ -192,13 +293,14 @@ def main():
         if not path.exists():
             raise SystemExit('Missing ' + str(path))
     payload, math_by_code, phys_by_code, chem_by_code = build_preview_data()
-    family = patch_family_years(patch_family(read('family.js'), math_by_code))
+    family = patch_family_milestones(patch_family_years(patch_family(read('family.js'), math_by_code)))
     family = family.replace("['Newton’s laws','AC9S10U05']", "['Newton’s laws','AC9S10U05.4']")
     search = patch_search_stem(read('search.js'), math_by_code)
     parts = patch_parts_stem(read('parts.js'))
+    export_js = patch_export_package(read('export.js'))
     sphere = (OUT / 'stem_sphere.js').read_text(encoding='utf-8')
     ui = '\n'.join([
-        read('math.js'), read('planner.js'), read('export.js'), parts,
+        read('math.js'), read('planner.js'), export_js, parts,
         sphere, family,
     ]).replace('// SEARCH_MODULE', search)
     packed = json.dumps(payload, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
@@ -210,7 +312,7 @@ def main():
         '<!doctype html><html lang="en"><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
         '<title>Plot My Learning — STEM planets preview</title><style>'
-        + read('style.css') + '</style><body>' + read('home.html')
+        + read('style.css') + STAGE_CSS + '</style><body>' + read('home.html')
         + '<script>(()=>{const offline=true;const data=' + packed + ';\n' + code + '})();<'
         + '/script></body></html>'
     )

@@ -169,6 +169,19 @@ def main():
         fail('senior codes outside 1–3 skills: ' + ', '.join(bad_senior[:12]))
     ok('F–10 codes split into 3–5 skills; senior codes split into 1–3 skills; supplementary skills are uncoded')
 
+    robotic = ('— use it', '— apply it', 'Apply this idea:', 'Predict a result from this idea', '— in practice')
+    bad_titles = [s['id'] for s in skills.values() if any(mark in s['title'] for mark in robotic)]
+    if bad_titles:
+        fail('robotic skill titles: ' + ', '.join(bad_titles[:12]))
+    by_code = defaultdict(list)
+    for skill in skills.values():
+        if skill.get('source_code') and skill['year'] >= 11:
+            by_code[skill['source_code']].append(skill['title'].strip().lower())
+    near = [code for code, titles in by_code.items() if len(titles) != len(set(titles))]
+    if near:
+        fail('near-duplicate senior titles under the same code: ' + ', '.join(near[:12]))
+    ok('skill titles are free of robotic templates and senior codes have no duplicate titles')
+
     preds = defaultdict(list)
     succs = defaultdict(list)
     for edge in edges:
@@ -268,6 +281,32 @@ def main():
         if path[-1] != goal:
             fail('year-first path does not end at ' + goal)
     ok('generated learning paths respect year-level-first topological ordering')
+
+    def year10_steps(goal):
+        return [i for i in year_first_path(goal, skills, preds) if skills[i]['year'] >= 10 or i == goal]
+
+    jumps = [
+        ('Year 10 to Year 12 anti-differentiation', 'ACMMM119.1', 15, 55, ('midpoint', 'direct proportion')),
+        ('Year 10 to Year 12 electromagnetic induction', 'ACSPH110.1', 20, 65, ()),
+        ('Year 10 to Year 12 pH', 'ACSCH100.1', 15, 55, ()),
+    ]
+    for label, goal, low, high, banned in jumps:
+        if goal not in skills:
+            fail('Year 10 jump goal missing: ' + goal)
+        steps = year10_steps(goal)
+        if not low <= len(steps) <= high:
+            fail('%s path has %d steps, outside %d–%d' % (label, len(steps), low, high))
+        titles = ' '.join(skills[i]['title'].lower() for i in steps)
+        for word in banned:
+            if word in titles:
+                fail('%s path includes unrelated topic: %s' % (label, word))
+        if goal.startswith('ACSPH') and not any(skills[i].get('subject') == 'Physics' for i in steps):
+            fail(label + ' does not include Physics')
+        if goal.startswith('ACSCH') and not any(skills[i].get('subject') == 'Chemistry' for i in steps):
+            fail(label + ' does not include Chemistry')
+        if not any(skills[i].get('subject') == 'Mathematics' for i in steps):
+            fail(label + ' does not include Mathematics')
+        ok('%s stays focused: %d steps' % (label, len(steps)))
 
     math_count = sum(1 for s in skills.values() if s.get('subject') == 'Mathematics')
     phys_count = sum(1 for s in skills.values() if s.get('subject') == 'Physics')

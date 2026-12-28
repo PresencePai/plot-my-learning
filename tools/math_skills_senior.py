@@ -89,16 +89,12 @@ def plain(text):
     return text
 
 
-def title_from(text, n, total):
+def title_from(text, n=1, total=1):
     sentence = plain(text)
     sentence = sentence[0].upper() + sentence[1:] if sentence else 'Senior mathematics skill'
-    if len(sentence) > 78:
-        sentence = sentence[:75].rsplit(' ', 1)[0]
-    if total == 1 or n == 1:
-        return sentence
-    if n == 2:
-        return sentence + ' — use it'
-    return sentence + ' — apply it'
+    if len(sentence) > 96:
+        sentence = sentence[:93].rsplit(' ', 1)[0]
+    return sentence
 
 
 def example_for(text, course):
@@ -124,14 +120,35 @@ def example_for(text, course):
     return 'Use this %s skill on a short worked example and check that the answer is reasonable.' % course
 
 
-def split_count(text):
+def topic_for(text):
     low = text.lower()
-    parts = len(re.findall(r';| and |, and ', low))
-    if len(text) < 90 and parts == 0:
-        return 1
-    if len(text) > 180 or parts >= 2:
-        return 3
-    return 2
+    rules = [
+        (r'anti-?diff|integrat|definite integral|fundamental theorem', 'integration'),
+        (r'deriv|differentiat|rate of change|tangent to', 'differentiation'),
+        (r'sequence|series|arithmetic|geometric', 'sequences'),
+        (r'logarithm|\bln\b|exponential function|exponential functions|exponential relation', 'exp-log'),
+        (r'trig|sine|cosine|radian|arcsin|arccos', 'trigonometry'),
+        (r'probab|binomial theorem|random variable|confidence|sample proportion|normal distribution', 'probability'),
+        (r'statistic|boxplot|scatter|time series|standard deviation|survey', 'statistics'),
+        (r'vector|projectile', 'vectors'),
+        (r'complex|argand|locus|loci', 'complex'),
+        (r'matrix|matrices', 'matrices'),
+        (r'network|critical path|assignment problem|flow', 'networks'),
+        (r'loan|annuit|interest|budget|wage|share|currency', 'finance'),
+        (r'proof|induction', 'proof'),
+        (r'function|polynomial|quadratic|graph|domain|range', 'functions'),
+        (r'equation|algebra|factor', 'algebra'),
+        (r'area|volume|perimeter|mensuration', 'measurement'),
+    ]
+    for pattern, topic in rules:
+        if re.search(pattern, low):
+            return topic
+    return 'general'
+
+
+def split_count(text):
+    # Each senior description is already one teachable skill.
+    return 1
 
 
 def load_senior():
@@ -146,10 +163,9 @@ def load_senior():
     }
     items = sorted(items, key=lambda r: (r['unit_number'], course_order[r['subject']], r['code']))
 
-    last_in_unit = {}
+    last_topic = {}
     last_skill_for_code = {}
-    first_methods_u1 = None
-    methods_calc = None
+    last_diff = {}
 
     for item in items:
         code = item['code']
@@ -158,49 +174,39 @@ def load_senior():
         course = item['subject']
         unit = item['unit']
         strand = strand_for(text)
+        topic = topic_for(text)
         n = split_count(text)
+        topic_key = (course, topic)
         prereq_base = []
-        unit_key = (course, unit)
-        if unit_key in last_in_unit:
-            prereq_base.append(last_in_unit[unit_key])
-        elif item['unit_number'] == 1:
-            prereq_base.extend(anchors_for(text))
-            if course == 'Specialist Mathematics' and first_methods_u1:
-                prereq_base.append(first_methods_u1)
+        if topic_key in last_topic:
+            prereq_base.append(last_topic[topic_key])
         else:
-            prev_unit = 'Unit %d' % (item['unit_number'] - 1)
-            prev = last_in_unit.get((course, prev_unit))
-            if prev:
-                prereq_base.append(prev)
-            else:
-                prereq_base.extend(anchors_for(text))
-            if course == 'Specialist Mathematics' and methods_calc:
-                prereq_base.append(methods_calc)
+            prereq_base.extend(anchors_for(text))
+            if topic == 'integration' and course in last_diff:
+                prereq_base.append(last_diff[course])
+            if course == 'Specialist Mathematics':
+                methods_key = ('Mathematical Methods', topic)
+                if methods_key in last_topic:
+                    prereq_base.append(last_topic[methods_key])
 
         skill_ids = []
         for i in range(1, n + 1):
             sid = '%s.%d' % (code, i)
             if i == 1:
                 prereqs = list(dict.fromkeys(prereq_base))
-                title = title_from(text, 1, n)
-                desc = 'Learn the senior skill: %s.' % text
-            elif i == 2:
-                prereqs = [skill_ids[-1]]
-                title = title_from(text, 2, n)
-                desc = 'Use this idea in a calculation or short procedure: %s.' % text
+                title = title_from(text)
+                desc = 'Learn this senior skill in plain language: %s.' % text
             else:
                 prereqs = [skill_ids[-1]]
-                title = title_from(text, 3, n)
-                desc = 'Apply this skill in a practical or multi-step problem: %s.' % text
+                title = 'Solve a short problem that needs this skill'
+                desc = 'Use the same senior idea on a short calculation or worked problem.'
             add(sid, code, year, strand, title, desc, example_for(text, course), prereqs,
                 course=course, unit=unit)
             skill_ids.append(sid)
-        last_in_unit[unit_key] = skill_ids[-1]
+        last_topic[topic_key] = skill_ids[-1]
         last_skill_for_code[code] = skill_ids[-1]
-        if code == 'ACMMM001':
-            first_methods_u1 = skill_ids[0]
-        if code == 'ACMMM097':
-            methods_calc = skill_ids[-1]
+        if topic == 'differentiation':
+            last_diff[course] = skill_ids[-1]
 
     add_supplementary(last_skill_for_code)
 

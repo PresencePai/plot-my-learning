@@ -2,8 +2,8 @@
   "meta": {
     "title": "Plot My Learning Chemistry atomic skills",
     "note": "Atomic skills and suggested prerequisite links are by Plot My Learning. Official content descriptions remain © ACARA, CC BY 4.0. ACARA does not endorse this product.",
-    "skill_count": 308,
-    "edge_count": 493
+    "skill_count": 200,
+    "edge_count": 363
   },
   "skills": [
     {
@@ -1040,8 +1040,7 @@
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
         "AC9S10U07.4",
-        "AC9S10U06.4",
-        "AC9S9U07.4"
+        "AC9S10U06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1065,24 +1064,6 @@
       "supplementary": false
     },
     {
-      "id": "ACSCH002.2",
-      "source_code": "ACSCH002",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Science inquiry",
-      "title": "Design a safe investigation in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH002.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
       "id": "ACSCH003.1",
       "source_code": "ACSCH003",
       "year": 11,
@@ -1095,25 +1076,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH002.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH003.2",
-      "source_code": "ACSCH003",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Science inquiry",
-      "title": "Collect reliable investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH003.1"
+        "ACSCH002.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1131,28 +1094,9 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH003.2",
+        "ACSCH003.1",
         "AC9M8A02.2",
-        "AC9M7A03.1",
-        "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH004.2",
-      "source_code": "ACSCH004",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Science inquiry",
-      "title": "Organise and interpret investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH004.1"
+        "AC9M7A03.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1170,25 +1114,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH004.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH005.2",
-      "source_code": "ACSCH005",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Science inquiry",
-      "title": "Evaluate evidence and scientific claims in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH005.1"
+        "ACSCH004.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1206,29 +1132,9 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH005.2",
+        "ACSCH005.1",
         "AC9M7N08.2",
-        "AC9M7N06.4",
-        "AC9M8A02.2",
-        "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH006.2",
-      "source_code": "ACSCH006",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Science inquiry",
-      "title": "Choose a representation to explain a result in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH006.1"
+        "AC9M7N06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1246,29 +1152,9 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH006.2",
+        "ACSCH006.1",
         "AC9M7N08.2",
-        "AC9M7N06.4",
-        "AC9M8A02.2",
-        "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH007.2",
-      "source_code": "ACSCH007",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Science inquiry",
-      "title": "Use a mathematical model on investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH007.1"
+        "AC9M7N06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1286,7 +1172,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH007.2"
+        "ACSCH007.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1304,7 +1190,8 @@
       "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
       "example": "Name one benefit and one risk of using this science idea in a real decision.",
       "prerequisites": [
-        "ACSCH008.1"
+        "AC9S10U07.4",
+        "AC9S10U06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1432,25 +1319,8 @@
       "description": "Link atomic structure to the periodic table. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH015.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH016.2",
-      "source_code": "ACSCH016",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: link atomic structure to the periodic table",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH016.1"
+        "AC9S10U07.4",
+        "AC9S10U06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1463,32 +1333,15 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Link atomic structure to the periodic table",
-      "description": "Link atomic structure to the periodic table. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Acids and bases",
+      "title": "Describe acids, bases and the pH scale",
+      "description": "Describe acids, bases and the pH scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH016.2",
+        "AC9S10U07.4",
+        "AC9S10U06.4",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH017.2",
-      "source_code": "ACSCH017",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: link atomic structure to the periodic table",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH017.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1502,47 +1355,11 @@
       "course": "Chemistry",
       "unit": "Unit 1",
       "strand": "Atomic structure",
-      "title": "Use the electric field model",
-      "description": "Use the electric field model. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Explain a senior chemistry idea in plain language",
+      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH017.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH018.2",
-      "source_code": "ACSCH018",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the electric field model",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH018.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH018.3",
-      "source_code": "ACSCH018",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Predict a result from this idea",
-      "description": "Use the related measurement or equation to predict an unknown quantity and check that the units make sense.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
-      "prerequisites": [
-        "ACSCH018.2"
+        "ACSCH016.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1560,25 +1377,7 @@
       "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH018.3"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH019.2",
-      "source_code": "ACSCH019",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain a senior chemistry idea in plain language",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH019.1"
+        "ACSCH018.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1591,30 +1390,13 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Explain a senior chemistry idea in plain language",
-      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Bonding and materials",
+      "title": "Explain properties from the type of bonding",
+      "description": "Explain properties from the type of bonding. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH019.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH020.2",
-      "source_code": "ACSCH020",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain a senior chemistry idea in plain language",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH020.1"
+        "AC9S10U07.4",
+        "AC9S10U06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1628,29 +1410,11 @@
       "course": "Chemistry",
       "unit": "Unit 1",
       "strand": "Atomic structure",
-      "title": "Use isotopes and atomic mass",
-      "description": "Use isotopes and atomic mass. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Link atomic structure to the periodic table",
+      "description": "Link atomic structure to the periodic table. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH020.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH021.2",
-      "source_code": "ACSCH021",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use isotopes and atomic mass",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH021.1"
+        "ACSCH019.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1668,27 +1432,9 @@
       "description": "Link atomic structure to the periodic table. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH021.2",
+        "ACSCH021.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH022.2",
-      "source_code": "ACSCH022",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: link atomic structure to the periodic table",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH022.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1701,30 +1447,13 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Use quantum ideas for light and atoms",
-      "description": "Use quantum ideas for light and atoms. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Reaction rates",
+      "title": "Explain what changes the rate of a reaction",
+      "description": "Explain what changes the rate of a reaction. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH022.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH023.2",
-      "source_code": "ACSCH023",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use quantum ideas for light and atoms",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH023.1"
+        "AC9S10U07.4",
+        "AC9S10U06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1738,31 +1467,13 @@
       "course": "Chemistry",
       "unit": "Unit 1",
       "strand": "Atomic structure",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Explain a senior chemistry idea in plain language",
+      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH023.2",
+        "ACSCH022.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH024.2",
-      "source_code": "ACSCH024",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: describe wave behaviour and wave quantities",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH024.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1776,29 +1487,12 @@
       "course": "Chemistry",
       "unit": "Unit 1",
       "strand": "Chemistry understanding",
-      "title": "Explain why high-speed motion needs relativity",
-      "description": "Explain why high-speed motion needs relativity. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Explain a senior chemistry idea in plain language",
+      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH024.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH025.2",
-      "source_code": "ACSCH025",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Chemistry understanding",
-      "title": "Apply this idea: explain why high-speed motion needs relativity",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH025.1"
+        "AC9S10U07.4",
+        "AC9S10U06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1811,30 +1505,13 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Use the electric field model",
-      "description": "Use the electric field model. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Solutions",
+      "title": "Describe solution concentration and solubility",
+      "description": "Describe solution concentration and solubility. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH025.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH026.2",
-      "source_code": "ACSCH026",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the electric field model",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH026.1"
+        "AC9S10U07.4",
+        "AC9S10U06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1852,25 +1529,7 @@
       "description": "Explain properties from the type of bonding. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH026.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH027.2",
-      "source_code": "ACSCH027",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Bonding and materials",
-      "title": "Apply this idea: explain properties from the type of bonding",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH027.1"
+        "ACSCH020.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1888,25 +1547,7 @@
       "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH027.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH028.2",
-      "source_code": "ACSCH028",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Bonding and materials",
-      "title": "Apply this idea: explain a senior chemistry idea in plain language",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH028.1"
+        "ACSCH027.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1919,30 +1560,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Use the electric field model",
-      "description": "Use the electric field model. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Bonding and materials",
+      "title": "Explain properties from the type of bonding",
+      "description": "Explain properties from the type of bonding. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH028.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH029.2",
-      "source_code": "ACSCH029",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the electric field model",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH029.1"
+        "ACSCH028.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1960,27 +1583,9 @@
       "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH029.2",
+        "ACSCH024.1",
         "AC9M8A02.2",
         "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH030.2",
-      "source_code": "ACSCH030",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain a senior chemistry idea in plain language",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH030.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -1993,48 +1598,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
+      "strand": "Bonding and materials",
       "title": "Explain properties from the type of bonding",
       "description": "Explain properties from the type of bonding. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH030.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH031.2",
-      "source_code": "ACSCH031",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain properties from the type of bonding",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH031.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH031.3",
-      "source_code": "ACSCH031",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Predict a result from this idea",
-      "description": "Use the related measurement or equation to predict an unknown quantity and check that the units make sense.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
-      "prerequisites": [
-        "ACSCH031.2"
+        "ACSCH029.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2047,48 +1616,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Use the electric field model",
-      "description": "Use the electric field model. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Bonding and materials",
+      "title": "Explain properties from the type of bonding",
+      "description": "Explain properties from the type of bonding. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH031.3"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH032.2",
-      "source_code": "ACSCH032",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the electric field model",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH032.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH032.3",
-      "source_code": "ACSCH032",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Predict a result from this idea",
-      "description": "Use the related measurement or equation to predict an unknown quantity and check that the units make sense.",
-      "example": "State the idea in one sentence, then give one number or observation that would test it.",
-      "prerequisites": [
-        "ACSCH032.2"
+        "ACSCH031.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2101,32 +1634,15 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Use the electric field model",
-      "description": "Use the electric field model. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Stoichiometry",
+      "title": "Use the mole to count particles and amounts",
+      "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH032.3",
+        "AC9S10U07.4",
+        "AC9S10U06.4",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH033.2",
-      "source_code": "ACSCH033",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the electric field model",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH033.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2144,26 +1660,8 @@
       "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH033.2",
+        "ACSCH032.1",
         "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH034.2",
-      "source_code": "ACSCH034",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Bonding and materials",
-      "title": "Apply this idea: explain a senior chemistry idea in plain language",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH034.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2176,32 +1674,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Bonding and materials",
-      "title": "Explain properties from the type of bonding",
-      "description": "Explain properties from the type of bonding. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Stoichiometry",
+      "title": "Use the mole to count particles and amounts",
+      "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH034.2",
+        "ACSCH033.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH035.2",
-      "source_code": "ACSCH035",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Bonding and materials",
-      "title": "Apply this idea: explain properties from the type of bonding",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH035.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2214,30 +1694,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Relate temperature to particle kinetic energy",
-      "description": "Relate temperature to particle kinetic energy. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Chemistry understanding",
+      "title": "Explain a senior chemistry idea in plain language",
+      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH035.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH036.2",
-      "source_code": "ACSCH036",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: relate temperature to particle kinetic energy",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH036.1"
+        "ACSCH025.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2250,32 +1712,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Explain a senior chemistry idea in plain language",
-      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Bonding and materials",
+      "title": "Explain properties from the type of bonding",
+      "description": "Explain properties from the type of bonding. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH036.2",
+        "ACSCH034.1",
         "AC9M8A02.2",
         "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH037.2",
-      "source_code": "ACSCH037",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain a senior chemistry idea in plain language",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH037.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2288,30 +1732,13 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
+      "strand": "Organic chemistry",
       "title": "Explain a senior chemistry idea in plain language",
       "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH037.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH038.2",
-      "source_code": "ACSCH038",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain a senior chemistry idea in plain language",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH038.1"
+        "AC9S10U07.4",
+        "AC9S10U06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2324,35 +1751,15 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 1",
-      "strand": "Atomic structure",
+      "strand": "Stoichiometry",
       "title": "Use the mole to count particles and amounts",
       "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH038.2",
+        "ACSCH035.1",
         "AC9M7N08.2",
         "AC9M7N06.4",
-        "AC9M8A02.2",
-        "AC9M7A03.1",
         "PML.CHEM.SUPP.sig-figs"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH039.2",
-      "source_code": "ACSCH039",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 1",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the mole to count particles and amounts",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH039.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2370,7 +1777,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH039.2"
+        "ACSCH008.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2394,24 +1801,6 @@
       "supplementary": false
     },
     {
-      "id": "ACSCH041.2",
-      "source_code": "ACSCH041",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Science inquiry",
-      "title": "Design a safe investigation in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH041.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
       "id": "ACSCH042.1",
       "source_code": "ACSCH042",
       "year": 11,
@@ -2424,26 +1813,8 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH041.2",
+        "ACSCH041.1",
         "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH042.2",
-      "source_code": "ACSCH042",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Science inquiry",
-      "title": "Collect reliable investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH042.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2461,28 +1832,9 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH042.2",
+        "ACSCH042.1",
         "AC9M8A02.2",
-        "AC9M7A03.1",
-        "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH043.2",
-      "source_code": "ACSCH043",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Science inquiry",
-      "title": "Organise and interpret investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH043.1"
+        "AC9M7A03.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2500,25 +1852,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH043.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH044.2",
-      "source_code": "ACSCH044",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Science inquiry",
-      "title": "Evaluate evidence and scientific claims in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH044.1"
+        "ACSCH043.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2536,29 +1870,9 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH044.2",
+        "ACSCH044.1",
         "AC9M7N08.2",
-        "AC9M7N06.4",
-        "AC9M8A02.2",
-        "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH045.2",
-      "source_code": "ACSCH045",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Science inquiry",
-      "title": "Choose a representation to explain a result in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH045.1"
+        "AC9M7N06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2576,30 +1890,10 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH045.2",
+        "ACSCH045.1",
         "AC9M7N08.2",
         "AC9M7N06.4",
-        "AC9M8A02.2",
-        "AC9M7A03.1",
         "PML.CHEM.SUPP.mole-ratio"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH046.2",
-      "source_code": "ACSCH046",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Science inquiry",
-      "title": "Use a mathematical model on investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH046.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2617,7 +1911,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH046.2"
+        "ACSCH046.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2635,7 +1929,7 @@
       "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
       "example": "Name one benefit and one risk of using this science idea in a real decision.",
       "prerequisites": [
-        "ACSCH047.1"
+        "ACSCH015.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2758,32 +2052,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Stoichiometry",
-      "title": "Use the mole to count particles and amounts",
-      "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Solutions",
+      "title": "Describe solution concentration and solubility",
+      "description": "Describe solution concentration and solubility. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH054.1",
+        "ACSCH026.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH055.2",
-      "source_code": "ACSCH055",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Stoichiometry",
-      "title": "Apply this idea: use the mole to count particles and amounts",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH055.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2796,32 +2072,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
+      "strand": "Stoichiometry",
       "title": "Use the mole to count particles and amounts",
       "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH055.2",
+        "ACSCH039.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH056.2",
-      "source_code": "ACSCH056",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the mole to count particles and amounts",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH056.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2834,32 +2092,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Describe wave behaviour and wave quantities",
-      "description": "Describe wave behaviour and wave quantities. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Stoichiometry",
+      "title": "Use the mole to count particles and amounts",
+      "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH056.2",
+        "ACSCH056.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH057.2",
-      "source_code": "ACSCH057",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: describe wave behaviour and wave quantities",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH057.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2872,32 +2112,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Explain properties from the type of bonding",
-      "description": "Explain properties from the type of bonding. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Stoichiometry",
+      "title": "Use the mole to count particles and amounts",
+      "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH057.2",
+        "ACSCH057.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH058.2",
-      "source_code": "ACSCH058",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain properties from the type of bonding",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH058.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2910,52 +2132,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
+      "strand": "Stoichiometry",
       "title": "Use the mole to count particles and amounts",
       "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH058.2",
+        "ACSCH058.1",
         "AC9M7N08.2",
-        "AC9M7N06.4",
-        "AC9M10M03.2",
-        "AC9M8M06.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH059.2",
-      "source_code": "ACSCH059",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the mole to count particles and amounts",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH059.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH059.3",
-      "source_code": "ACSCH059",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Predict a result from this idea",
-      "description": "Use the related measurement or equation to predict an unknown quantity and check that the units make sense.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH059.2"
+        "AC9M7N06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -2968,32 +2152,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Relate temperature to particle kinetic energy",
-      "description": "Relate temperature to particle kinetic energy. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Chemistry understanding",
+      "title": "Explain a senior chemistry idea in plain language",
+      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH059.3",
+        "ACSCH036.1",
         "AC9M8A02.2",
         "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH060.2",
-      "source_code": "ACSCH060",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: relate temperature to particle kinetic energy",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH060.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3006,32 +2172,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
+      "strand": "Chemistry understanding",
       "title": "Explain a senior chemistry idea in plain language",
       "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH060.2",
+        "ACSCH060.1",
         "AC9M8A02.2",
         "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH061.2",
-      "source_code": "ACSCH061",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain a senior chemistry idea in plain language",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH061.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3044,32 +2192,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Bonding and materials",
-      "title": "Explain properties from the type of bonding",
-      "description": "Explain properties from the type of bonding. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Stoichiometry",
+      "title": "Use the mole to count particles and amounts",
+      "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH061.2",
+        "ACSCH059.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH062.2",
-      "source_code": "ACSCH062",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Bonding and materials",
-      "title": "Apply this idea: explain properties from the type of bonding",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH062.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3082,51 +2212,15 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Use the mole to count particles and amounts",
-      "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Solutions",
+      "title": "Describe solution concentration and solubility",
+      "description": "Describe solution concentration and solubility. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH062.2",
+        "ACSCH055.1",
         "AC9M7N08.2",
         "AC9M7N06.4",
         "PML.CHEM.SUPP.dilution"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH063.2",
-      "source_code": "ACSCH063",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the mole to count particles and amounts",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH063.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH063.3",
-      "source_code": "ACSCH063",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Predict a result from this idea",
-      "description": "Use the related measurement or equation to predict an unknown quantity and check that the units make sense.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH063.2"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3139,30 +2233,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
+      "strand": "Acids and bases",
       "title": "Describe acids, bases and the pH scale",
       "description": "Describe acids, bases and the pH scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH063.3"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH064.2",
-      "source_code": "ACSCH064",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: describe acids, bases and the pH scale",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH064.1"
+        "ACSCH017.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3175,32 +2251,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Relate temperature to particle kinetic energy",
-      "description": "Relate temperature to particle kinetic energy. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Solutions",
+      "title": "Describe solution concentration and solubility",
+      "description": "Describe solution concentration and solubility. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH064.2",
+        "ACSCH063.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH065.2",
-      "source_code": "ACSCH065",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: relate temperature to particle kinetic energy",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH065.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3213,32 +2271,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
+      "strand": "Acids and bases",
       "title": "Calculate or interpret pH on a logarithmic scale",
       "description": "Calculate or interpret pH on a logarithmic scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH065.2",
+        "ACSCH064.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH066.2",
-      "source_code": "ACSCH066",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: calculate or interpret pH on a logarithmic scale",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH066.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3251,30 +2291,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
+      "strand": "Acids and bases",
       "title": "Describe acids, bases and the pH scale",
       "description": "Describe acids, bases and the pH scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH066.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH067.2",
-      "source_code": "ACSCH067",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: describe acids, bases and the pH scale",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH067.1"
+        "ACSCH066.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3287,31 +2309,13 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
+      "strand": "Reaction rates",
       "title": "Explain what changes the rate of a reaction",
       "description": "Explain what changes the rate of a reaction. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH067.2",
+        "ACSCH023.1",
         "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH068.2",
-      "source_code": "ACSCH068",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain what changes the rate of a reaction",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH068.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3324,31 +2328,13 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
+      "strand": "Reaction rates",
       "title": "Explain what changes the rate of a reaction",
       "description": "Explain what changes the rate of a reaction. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH068.2",
+        "ACSCH068.1",
         "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH069.2",
-      "source_code": "ACSCH069",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain what changes the rate of a reaction",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH069.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3361,33 +2347,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Relate temperature to particle kinetic energy",
-      "description": "Relate temperature to particle kinetic energy. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Solutions",
+      "title": "Describe solution concentration and solubility",
+      "description": "Describe solution concentration and solubility. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH069.2",
+        "ACSCH065.1",
         "AC9M7N08.2",
-        "AC9M7N06.4",
-        "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH070.2",
-      "source_code": "ACSCH070",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: relate temperature to particle kinetic energy",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH070.1"
+        "AC9M7N06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3400,31 +2367,13 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
+      "strand": "Reaction rates",
       "title": "Explain what changes the rate of a reaction",
       "description": "Explain what changes the rate of a reaction. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH070.2",
+        "ACSCH069.1",
         "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH071.2",
-      "source_code": "ACSCH071",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain what changes the rate of a reaction",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH071.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3437,30 +2386,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
+      "strand": "Reaction rates",
       "title": "Explain what changes the rate of a reaction",
       "description": "Explain what changes the rate of a reaction. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH071.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH072.2",
-      "source_code": "ACSCH072",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain what changes the rate of a reaction",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH072.1"
+        "ACSCH071.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3473,33 +2404,15 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Use momentum and collision ideas",
-      "description": "Use momentum and collision ideas. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Redox and electrochemistry",
+      "title": "Describe redox change and electrochemical cells",
+      "description": "Describe redox change and electrochemical cells. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH072.2",
+        "AC9S10U07.4",
+        "AC9S10U06.4",
         "AC9M7N08.2",
-        "AC9M7N06.4",
-        "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH073.2",
-      "source_code": "ACSCH073",
-      "year": 11,
-      "level": "Year 11 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 2",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use momentum and collision ideas",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH073.1"
+        "AC9M7N06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3517,7 +2430,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH040.1"
+        "ACSCH047.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3541,24 +2454,6 @@
       "supplementary": false
     },
     {
-      "id": "ACSCH075.2",
-      "source_code": "ACSCH075",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Science inquiry",
-      "title": "Design a safe investigation in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH075.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
       "id": "ACSCH076.1",
       "source_code": "ACSCH076",
       "year": 12,
@@ -3571,25 +2466,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH075.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH076.2",
-      "source_code": "ACSCH076",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Science inquiry",
-      "title": "Collect reliable investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH076.1"
+        "ACSCH075.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3607,28 +2484,9 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH076.2",
+        "ACSCH076.1",
         "AC9M8A02.2",
-        "AC9M7A03.1",
-        "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH077.2",
-      "source_code": "ACSCH077",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Science inquiry",
-      "title": "Organise and interpret investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH077.1"
+        "AC9M7A03.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3646,25 +2504,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH077.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH078.2",
-      "source_code": "ACSCH078",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Science inquiry",
-      "title": "Evaluate evidence and scientific claims in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH078.1"
+        "ACSCH077.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3682,27 +2522,9 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH078.2",
+        "ACSCH078.1",
         "AC9M8A02.2",
         "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH079.2",
-      "source_code": "ACSCH079",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Science inquiry",
-      "title": "Choose a representation to explain a result in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH079.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3720,29 +2542,9 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH079.2",
+        "ACSCH079.1",
         "AC9M7N08.2",
-        "AC9M7N06.4",
-        "AC9M8A02.2",
-        "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH080.2",
-      "source_code": "ACSCH080",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Science inquiry",
-      "title": "Use a mathematical model on investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH080.1"
+        "AC9M7N06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3760,7 +2562,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH080.2"
+        "ACSCH080.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3778,10 +2580,9 @@
       "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
       "example": "A solution with [H+] = 1.0 × 10^-3 mol/L has pH 3.",
       "prerequisites": [
-        "ACSCH081.1",
+        "ACSCH054.1",
         "AC9M9A03.1",
-        "ACMMM152.1",
-        "ACMMM159.1"
+        "ACMMM152.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3904,30 +2705,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Chemistry understanding",
       "title": "Explain a senior chemistry idea in plain language",
       "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH088.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH089.2",
-      "source_code": "ACSCH089",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain a senior chemistry idea in plain language",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH089.1"
+        "ACSCH061.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3940,30 +2723,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Chemistry understanding",
       "title": "Explain a senior chemistry idea in plain language",
       "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH089.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH090.2",
-      "source_code": "ACSCH090",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain a senior chemistry idea in plain language",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH090.1"
+        "ACSCH089.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -3976,32 +2741,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Explain why high-speed motion needs relativity",
-      "description": "Explain why high-speed motion needs relativity. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Equilibrium",
+      "title": "Describe chemical equilibrium and how it shifts",
+      "description": "Describe chemical equilibrium and how it shifts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH090.2",
+        "AC9S10U07.4",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH091.2",
-      "source_code": "ACSCH091",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain why high-speed motion needs relativity",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH091.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4014,30 +2761,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Reaction rates",
       "title": "Explain what changes the rate of a reaction",
       "description": "Explain what changes the rate of a reaction. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH091.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH092.2",
-      "source_code": "ACSCH092",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain what changes the rate of a reaction",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH092.1"
+        "ACSCH072.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4050,30 +2779,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Relate temperature to particle kinetic energy",
-      "description": "Relate temperature to particle kinetic energy. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Equilibrium",
+      "title": "Describe chemical equilibrium and how it shifts",
+      "description": "Describe chemical equilibrium and how it shifts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH092.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH093.2",
-      "source_code": "ACSCH093",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: relate temperature to particle kinetic energy",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH093.1"
+        "ACSCH091.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4086,32 +2797,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Use momentum and collision ideas",
-      "description": "Use momentum and collision ideas. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Equilibrium",
+      "title": "Describe chemical equilibrium and how it shifts",
+      "description": "Describe chemical equilibrium and how it shifts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH093.2",
+        "ACSCH093.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH094.2",
-      "source_code": "ACSCH094",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use momentum and collision ideas",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH094.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4124,32 +2817,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Relate temperature to particle kinetic energy",
-      "description": "Relate temperature to particle kinetic energy. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Equilibrium",
+      "title": "Describe chemical equilibrium and how it shifts",
+      "description": "Describe chemical equilibrium and how it shifts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH094.2",
+        "ACSCH094.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH095.2",
-      "source_code": "ACSCH095",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: relate temperature to particle kinetic energy",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH095.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4162,31 +2837,13 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Equilibrium",
       "title": "Describe chemical equilibrium and how it shifts",
       "description": "Describe chemical equilibrium and how it shifts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH095.2",
+        "ACSCH095.1",
         "PML.CHEM.SUPP.kc-use"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH096.2",
-      "source_code": "ACSCH096",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: describe chemical equilibrium and how it shifts",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH096.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4199,32 +2856,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Acids and bases",
       "title": "Calculate or interpret pH on a logarithmic scale",
       "description": "Calculate or interpret pH on a logarithmic scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH096.2",
+        "ACSCH067.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH097.2",
-      "source_code": "ACSCH097",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: calculate or interpret pH on a logarithmic scale",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH097.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4237,32 +2876,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Acids and bases",
       "title": "Describe acids, bases and the pH scale",
       "description": "Describe acids, bases and the pH scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH097.2",
+        "ACSCH097.1",
         "AC9M8A02.2",
         "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH098.2",
-      "source_code": "ACSCH098",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: describe acids, bases and the pH scale",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH098.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4275,32 +2896,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Acids and bases",
       "title": "Calculate or interpret pH on a logarithmic scale",
       "description": "Calculate or interpret pH on a logarithmic scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH098.2",
+        "ACSCH098.1",
         "AC9M8A02.2",
         "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH099.2",
-      "source_code": "ACSCH099",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: calculate or interpret pH on a logarithmic scale",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH099.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4313,35 +2916,15 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Acids and bases",
       "title": "Calculate or interpret pH on a logarithmic scale",
       "description": "Calculate or interpret pH on a logarithmic scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "A solution with [H+] = 1.0 × 10^-3 mol/L has pH 3.",
       "prerequisites": [
-        "ACSCH099.2",
+        "ACSCH099.1",
         "AC9M7N08.2",
         "AC9M7N06.4",
-        "AC9M8A02.2",
-        "AC9M7A03.1",
         "PML.CHEM.SUPP.ph-calc"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH100.2",
-      "source_code": "ACSCH100",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: calculate or interpret pH on a logarithmic scale",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "A solution with [H+] = 1.0 × 10^-3 mol/L has pH 3.",
-      "prerequisites": [
-        "ACSCH100.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4359,25 +2942,7 @@
       "description": "Describe acids, bases and the pH scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH100.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH101.2",
-      "source_code": "ACSCH101",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Acids and bases",
-      "title": "Apply this idea: describe acids, bases and the pH scale",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH101.1"
+        "ACSCH100.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4390,32 +2955,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Acids and bases",
       "title": "Calculate or interpret pH on a logarithmic scale",
       "description": "Calculate or interpret pH on a logarithmic scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH101.2",
+        "ACSCH101.1",
         "ACMMM152.1",
         "ACMMM159.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH102.2",
-      "source_code": "ACSCH102",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: calculate or interpret pH on a logarithmic scale",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH102.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4428,30 +2975,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Redox and electrochemistry",
       "title": "Describe redox change and electrochemical cells",
       "description": "Describe redox change and electrochemical cells. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH102.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH103.2",
-      "source_code": "ACSCH103",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: describe redox change and electrochemical cells",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH103.1"
+        "ACSCH073.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4464,32 +2993,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Redox and electrochemistry",
       "title": "Describe redox change and electrochemical cells",
       "description": "Describe redox change and electrochemical cells. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH103.2",
+        "ACSCH103.1",
         "AC9M8A02.2",
         "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH104.2",
-      "source_code": "ACSCH104",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: describe redox change and electrochemical cells",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH104.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4507,27 +3018,9 @@
       "description": "Link atomic structure to the periodic table. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH104.2",
+        "ACSCH030.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH105.2",
-      "source_code": "ACSCH105",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: link atomic structure to the periodic table",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH105.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4541,29 +3034,11 @@
       "course": "Chemistry",
       "unit": "Unit 3",
       "strand": "Redox and electrochemistry",
-      "title": "Explain why high-speed motion needs relativity",
-      "description": "Explain why high-speed motion needs relativity. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Describe redox change and electrochemical cells",
+      "description": "Describe redox change and electrochemical cells. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH105.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH106.2",
-      "source_code": "ACSCH106",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Redox and electrochemistry",
-      "title": "Apply this idea: explain why high-speed motion needs relativity",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH106.1"
+        "ACSCH104.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4576,30 +3051,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Analyse current, potential difference and resistance",
-      "description": "Analyse current, potential difference and resistance. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Redox and electrochemistry",
+      "title": "Describe redox change and electrochemical cells",
+      "description": "Describe redox change and electrochemical cells. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH106.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH107.2",
-      "source_code": "ACSCH107",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: analyse current, potential difference and resistance",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH107.1"
+        "ACSCH106.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4612,32 +3069,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Analyse current, potential difference and resistance",
-      "description": "Analyse current, potential difference and resistance. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Redox and electrochemistry",
+      "title": "Describe redox change and electrochemical cells",
+      "description": "Describe redox change and electrochemical cells. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH107.2",
+        "ACSCH107.1",
         "AC9M8A02.2",
         "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH108.2",
-      "source_code": "ACSCH108",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: analyse current, potential difference and resistance",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH108.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4650,32 +3089,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Reaction rates",
       "title": "Explain what changes the rate of a reaction",
       "description": "Explain what changes the rate of a reaction. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH108.2",
+        "ACSCH092.1",
         "AC9M5N04.1",
         "AC9M6N07.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH109.2",
-      "source_code": "ACSCH109",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain what changes the rate of a reaction",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH109.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4688,32 +3109,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
+      "strand": "Chemistry understanding",
       "title": "Explain a senior chemistry idea in plain language",
       "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH109.2",
+        "ACSCH090.1",
         "AC9M8A02.2",
         "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH110.2",
-      "source_code": "ACSCH110",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: explain a senior chemistry idea in plain language",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH110.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4726,30 +3129,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Analyse current, potential difference and resistance",
-      "description": "Analyse current, potential difference and resistance. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Redox and electrochemistry",
+      "title": "Describe redox change and electrochemical cells",
+      "description": "Describe redox change and electrochemical cells. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH110.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH111.2",
-      "source_code": "ACSCH111",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 3",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: analyse current, potential difference and resistance",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH111.1"
+        "ACSCH108.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4767,7 +3152,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH111.2"
+        "ACSCH081.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4791,24 +3176,6 @@
       "supplementary": false
     },
     {
-      "id": "ACSCH113.2",
-      "source_code": "ACSCH113",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Science inquiry",
-      "title": "Design a safe investigation in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH113.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
       "id": "ACSCH114.1",
       "source_code": "ACSCH114",
       "year": 12,
@@ -4821,25 +3188,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH113.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH114.2",
-      "source_code": "ACSCH114",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Science inquiry",
-      "title": "Collect reliable investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH114.1"
+        "ACSCH113.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4857,28 +3206,9 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH114.2",
+        "ACSCH114.1",
         "AC9M8A02.2",
-        "AC9M7A03.1",
-        "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH115.2",
-      "source_code": "ACSCH115",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Science inquiry",
-      "title": "Organise and interpret investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH115.1"
+        "AC9M7A03.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4896,25 +3226,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH115.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH116.2",
-      "source_code": "ACSCH116",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Science inquiry",
-      "title": "Evaluate evidence and scientific claims in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH116.1"
+        "ACSCH115.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4932,28 +3244,9 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH116.2",
+        "ACSCH116.1",
         "AC9M8A02.2",
-        "AC9M7A03.1",
-        "AC9M9A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH117.2",
-      "source_code": "ACSCH117",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Science inquiry",
-      "title": "Choose a representation to explain a result in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "Write one question, one measured variable, and one way to keep the test fair.",
-      "prerequisites": [
-        "ACSCH117.1"
+        "AC9M7A03.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -4971,29 +3264,9 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH117.2",
+        "ACSCH117.1",
         "AC9M7N08.2",
-        "AC9M7N06.4",
-        "AC9M8A02.2",
-        "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH118.2",
-      "source_code": "ACSCH118",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Science inquiry",
-      "title": "Use a mathematical model on investigation data in practice",
-      "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH118.1"
+        "AC9M7N06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5011,7 +3284,7 @@
       "description": "Practise this senior chemistry inquiry habit in a school investigation, using clear questions, fair tests and careful records.",
       "example": "Write one question, one measured variable, and one way to keep the test fair.",
       "prerequisites": [
-        "ACSCH118.2"
+        "ACSCH118.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5029,10 +3302,9 @@
       "description": "Discuss how this science idea is built, shared or used, and name one way people or society are affected.",
       "example": "A solution with [H+] = 1.0 × 10^-3 mol/L has pH 3.",
       "prerequisites": [
-        "ACSCH119.1",
+        "ACSCH088.1",
         "AC9M9A03.1",
-        "ACMMM152.1",
-        "ACMMM159.1"
+        "ACMMM152.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5155,32 +3427,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Use the mole to count particles and amounts",
-      "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Acids and bases",
+      "title": "Describe acids, bases and the pH scale",
+      "description": "Describe acids, bases and the pH scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH126.1",
+        "ACSCH102.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH127.2",
-      "source_code": "ACSCH127",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the mole to count particles and amounts",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH127.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5193,30 +3447,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 4",
-      "strand": "Atomic structure",
+      "strand": "Acids and bases",
       "title": "Describe acids, bases and the pH scale",
       "description": "Describe acids, bases and the pH scale. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH127.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH128.2",
-      "source_code": "ACSCH128",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: describe acids, bases and the pH scale",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH128.1"
+        "ACSCH127.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5229,30 +3465,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 4",
-      "strand": "Organic chemistry",
+      "strand": "Reaction rates",
       "title": "Explain what changes the rate of a reaction",
       "description": "Explain what changes the rate of a reaction. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH128.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH129.2",
-      "source_code": "ACSCH129",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Organic chemistry",
-      "title": "Apply this idea: explain what changes the rate of a reaction",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH129.1"
+        "ACSCH109.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5266,33 +3484,13 @@
       "course": "Chemistry",
       "unit": "Unit 4",
       "strand": "Stoichiometry",
-      "title": "Use isotopes and atomic mass",
-      "description": "Use isotopes and atomic mass. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Use the mole to count particles and amounts",
+      "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "A solution with [H+] = 1.0 × 10^-3 mol/L has pH 3.",
       "prerequisites": [
-        "ACSCH129.2",
+        "ACSCH062.1",
         "AC9M7N08.2",
-        "AC9M7N06.4",
-        "AC9M9A03.1",
-        "ACMMM152.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH130.2",
-      "source_code": "ACSCH130",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Stoichiometry",
-      "title": "Apply this idea: use isotopes and atomic mass",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "A solution with [H+] = 1.0 × 10^-3 mol/L has pH 3.",
-      "prerequisites": [
-        "ACSCH130.1"
+        "AC9M7N06.4"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5305,30 +3503,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Plan or evaluate a chemical synthesis",
-      "description": "Plan or evaluate a chemical synthesis. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Organic chemistry",
+      "title": "Explain a senior chemistry idea in plain language",
+      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH130.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH131.2",
-      "source_code": "ACSCH131",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: plan or evaluate a chemical synthesis",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH131.1"
+        "ACSCH038.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5341,30 +3521,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Plan or evaluate a chemical synthesis",
-      "description": "Plan or evaluate a chemical synthesis. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Chemistry understanding",
+      "title": "Explain a senior chemistry idea in plain language",
+      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH131.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH132.2",
-      "source_code": "ACSCH132",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: plan or evaluate a chemical synthesis",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH132.1"
+        "ACSCH110.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5377,32 +3539,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Plan or evaluate a chemical synthesis",
-      "description": "Plan or evaluate a chemical synthesis. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Stoichiometry",
+      "title": "Explain a senior chemistry idea in plain language",
+      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH132.2",
+        "ACSCH130.1",
         "AC9M5N04.1",
         "AC9M6N07.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH133.2",
-      "source_code": "ACSCH133",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: plan or evaluate a chemical synthesis",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH133.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5415,35 +3559,15 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Plan or evaluate a chemical synthesis",
-      "description": "Plan or evaluate a chemical synthesis. Say what the idea means, when it applies, and what evidence would support it.",
+      "strand": "Stoichiometry",
+      "title": "Explain a senior chemistry idea in plain language",
+      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH133.2",
+        "ACSCH133.1",
         "AC9M7N08.2",
         "AC9M7N06.4",
-        "AC9M8A02.2",
-        "AC9M7A03.1",
         "PML.CHEM.SUPP.limiting"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH134.2",
-      "source_code": "ACSCH134",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: plan or evaluate a chemical synthesis",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH134.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5457,31 +3581,13 @@
       "course": "Chemistry",
       "unit": "Unit 4",
       "strand": "Chemistry understanding",
-      "title": "Plan or evaluate a chemical synthesis",
-      "description": "Plan or evaluate a chemical synthesis. Say what the idea means, when it applies, and what evidence would support it.",
+      "title": "Explain a senior chemistry idea in plain language",
+      "description": "Explain a senior chemistry idea in plain language. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH134.2",
+        "ACSCH132.1",
         "AC9M8A02.2",
         "AC9M7A03.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH135.2",
-      "source_code": "ACSCH135",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Chemistry understanding",
-      "title": "Apply this idea: plan or evaluate a chemical synthesis",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH135.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5494,32 +3600,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 4",
-      "strand": "Atomic structure",
+      "strand": "Stoichiometry",
       "title": "Use the mole to count particles and amounts",
       "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH135.2",
+        "ACSCH134.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH136.2",
-      "source_code": "ACSCH136",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the mole to count particles and amounts",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH136.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5532,30 +3620,12 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 4",
-      "strand": "Atomic structure",
+      "strand": "Redox and electrochemistry",
       "title": "Describe redox change and electrochemical cells",
       "description": "Describe redox change and electrochemical cells. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "State the idea in one sentence, then give one number or observation that would test it.",
       "prerequisites": [
-        "ACSCH136.2"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH137.2",
-      "source_code": "ACSCH137",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: describe redox change and electrochemical cells",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "Give one everyday or laboratory case that shows the idea, then say what evidence supports it.",
-      "prerequisites": [
-        "ACSCH137.1"
+        "ACSCH111.1"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -5568,50 +3638,14 @@
       "subject": "Chemistry",
       "course": "Chemistry",
       "unit": "Unit 4",
-      "strand": "Atomic structure",
+      "strand": "Stoichiometry",
       "title": "Use the mole to count particles and amounts",
       "description": "Use the mole to count particles and amounts. Say what the idea means, when it applies, and what evidence would support it.",
       "example": "18 g of water is 1 mole of water molecules.",
       "prerequisites": [
-        "ACSCH137.2",
+        "ACSCH136.1",
         "AC9M7N08.2",
         "AC9M7N06.4"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH138.2",
-      "source_code": "ACSCH138",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Apply this idea: use the mole to count particles and amounts",
-      "description": "Use the same chemistry idea on a concrete laboratory or everyday case, and say what changes and what stays the same.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH138.1"
-      ],
-      "foundation_bridge": false,
-      "supplementary": false
-    },
-    {
-      "id": "ACSCH138.3",
-      "source_code": "ACSCH138",
-      "year": 12,
-      "level": "Year 12 · Chemistry",
-      "subject": "Chemistry",
-      "course": "Chemistry",
-      "unit": "Unit 4",
-      "strand": "Atomic structure",
-      "title": "Predict a result from this idea",
-      "description": "Use the related measurement or equation to predict an unknown quantity and check that the units make sense.",
-      "example": "18 g of water is 1 mole of water molecules.",
-      "prerequisites": [
-        "ACSCH138.2"
       ],
       "foundation_bridge": false,
       "supplementary": false
@@ -6092,37 +4126,22 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH001.1",
-      "prerequisite": "AC9S9U07.4",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH002.1",
       "prerequisite": "ACSCH001.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH002.2",
+      "goal": "ACSCH003.1",
       "prerequisite": "ACSCH002.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH003.1",
-      "prerequisite": "ACSCH002.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH003.2",
+      "goal": "ACSCH004.1",
       "prerequisite": "ACSCH003.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH004.1",
-      "prerequisite": "ACSCH003.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH004.1",
       "prerequisite": "AC9M8A02.2",
       "kind": "suggested"
     },
@@ -6132,32 +4151,17 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH004.1",
-      "prerequisite": "AC9M9A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH004.2",
+      "goal": "ACSCH005.1",
       "prerequisite": "ACSCH004.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH005.1",
-      "prerequisite": "ACSCH004.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH005.2",
+      "goal": "ACSCH006.1",
       "prerequisite": "ACSCH005.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH006.1",
-      "prerequisite": "ACSCH005.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH006.1",
       "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
     },
@@ -6167,27 +4171,12 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH006.1",
-      "prerequisite": "AC9M8A02.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH006.1",
-      "prerequisite": "AC9M7A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH006.2",
+      "goal": "ACSCH007.1",
       "prerequisite": "ACSCH006.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH007.1",
-      "prerequisite": "ACSCH006.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH007.1",
       "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
     },
@@ -6197,28 +4186,18 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH007.1",
-      "prerequisite": "AC9M8A02.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH007.1",
-      "prerequisite": "AC9M7A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH007.2",
+      "goal": "ACSCH008.1",
       "prerequisite": "ACSCH007.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH008.1",
-      "prerequisite": "ACSCH007.2",
+      "goal": "ACSCH009.1",
+      "prerequisite": "AC9S10U07.4",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH009.1",
-      "prerequisite": "ACSCH008.1",
+      "prerequisite": "AC9S10U06.4",
       "kind": "suggested"
     },
     {
@@ -6263,17 +4242,22 @@
     },
     {
       "goal": "ACSCH016.1",
-      "prerequisite": "ACSCH015.1",
+      "prerequisite": "AC9S10U07.4",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH016.2",
-      "prerequisite": "ACSCH016.1",
+      "goal": "ACSCH016.1",
+      "prerequisite": "AC9S10U06.4",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH017.1",
-      "prerequisite": "ACSCH016.2",
+      "prerequisite": "AC9S10U07.4",
+      "kind": "suggested"
+    },
+    {
+      "goal": "ACSCH017.1",
+      "prerequisite": "AC9S10U06.4",
       "kind": "suggested"
     },
     {
@@ -6287,88 +4271,58 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH017.2",
-      "prerequisite": "ACSCH017.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH018.1",
-      "prerequisite": "ACSCH017.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH018.2",
-      "prerequisite": "ACSCH018.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH018.3",
-      "prerequisite": "ACSCH018.2",
+      "prerequisite": "ACSCH016.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH019.1",
-      "prerequisite": "ACSCH018.3",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH019.2",
-      "prerequisite": "ACSCH019.1",
+      "prerequisite": "ACSCH018.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH020.1",
-      "prerequisite": "ACSCH019.2",
+      "prerequisite": "AC9S10U07.4",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH020.2",
-      "prerequisite": "ACSCH020.1",
+      "goal": "ACSCH020.1",
+      "prerequisite": "AC9S10U06.4",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH021.1",
-      "prerequisite": "ACSCH020.2",
+      "prerequisite": "ACSCH019.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH021.2",
+      "goal": "ACSCH022.1",
       "prerequisite": "ACSCH021.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH022.1",
-      "prerequisite": "ACSCH021.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH022.1",
       "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH022.1",
       "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH022.2",
-      "prerequisite": "ACSCH022.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH023.1",
-      "prerequisite": "ACSCH022.2",
+      "prerequisite": "AC9S10U07.4",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH023.2",
-      "prerequisite": "ACSCH023.1",
+      "goal": "ACSCH023.1",
+      "prerequisite": "AC9S10U06.4",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH024.1",
-      "prerequisite": "ACSCH023.2",
+      "prerequisite": "ACSCH022.1",
       "kind": "suggested"
     },
     {
@@ -6382,63 +4336,43 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH024.2",
-      "prerequisite": "ACSCH024.1",
+      "goal": "ACSCH025.1",
+      "prerequisite": "AC9S10U07.4",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH025.1",
-      "prerequisite": "ACSCH024.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH025.2",
-      "prerequisite": "ACSCH025.1",
+      "prerequisite": "AC9S10U06.4",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH026.1",
-      "prerequisite": "ACSCH025.2",
+      "prerequisite": "AC9S10U07.4",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH026.2",
-      "prerequisite": "ACSCH026.1",
+      "goal": "ACSCH026.1",
+      "prerequisite": "AC9S10U06.4",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH027.1",
-      "prerequisite": "ACSCH026.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH027.2",
-      "prerequisite": "ACSCH027.1",
+      "prerequisite": "ACSCH020.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH028.1",
-      "prerequisite": "ACSCH027.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH028.2",
-      "prerequisite": "ACSCH028.1",
+      "prerequisite": "ACSCH027.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH029.1",
-      "prerequisite": "ACSCH028.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH029.2",
-      "prerequisite": "ACSCH029.1",
+      "prerequisite": "ACSCH028.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH030.1",
-      "prerequisite": "ACSCH029.2",
+      "prerequisite": "ACSCH024.1",
       "kind": "suggested"
     },
     {
@@ -6452,43 +4386,23 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH030.2",
-      "prerequisite": "ACSCH030.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH031.1",
-      "prerequisite": "ACSCH030.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH031.2",
-      "prerequisite": "ACSCH031.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH031.3",
-      "prerequisite": "ACSCH031.2",
+      "prerequisite": "ACSCH029.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH032.1",
-      "prerequisite": "ACSCH031.3",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH032.2",
-      "prerequisite": "ACSCH032.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH032.3",
-      "prerequisite": "ACSCH032.2",
+      "prerequisite": "ACSCH031.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH033.1",
-      "prerequisite": "ACSCH032.3",
+      "prerequisite": "AC9S10U07.4",
+      "kind": "suggested"
+    },
+    {
+      "goal": "ACSCH033.1",
+      "prerequisite": "AC9S10U06.4",
       "kind": "suggested"
     },
     {
@@ -6502,13 +4416,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH033.2",
-      "prerequisite": "ACSCH033.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH034.1",
-      "prerequisite": "ACSCH033.2",
+      "prerequisite": "ACSCH032.1",
       "kind": "suggested"
     },
     {
@@ -6517,13 +4426,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH034.2",
-      "prerequisite": "ACSCH034.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH035.1",
-      "prerequisite": "ACSCH034.2",
+      "prerequisite": "ACSCH033.1",
       "kind": "suggested"
     },
     {
@@ -6534,26 +4438,16 @@
     {
       "goal": "ACSCH035.1",
       "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH035.2",
-      "prerequisite": "ACSCH035.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH036.1",
-      "prerequisite": "ACSCH035.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH036.2",
-      "prerequisite": "ACSCH036.1",
+      "prerequisite": "ACSCH025.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH037.1",
-      "prerequisite": "ACSCH036.2",
+      "prerequisite": "ACSCH034.1",
       "kind": "suggested"
     },
     {
@@ -6567,23 +4461,18 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH037.2",
-      "prerequisite": "ACSCH037.1",
+      "goal": "ACSCH038.1",
+      "prerequisite": "AC9S10U07.4",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH038.1",
-      "prerequisite": "ACSCH037.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH038.2",
-      "prerequisite": "ACSCH038.1",
+      "prerequisite": "AC9S10U06.4",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH039.1",
-      "prerequisite": "ACSCH038.2",
+      "prerequisite": "ACSCH035.1",
       "kind": "suggested"
     },
     {
@@ -6594,16 +4483,6 @@
     {
       "goal": "ACSCH039.1",
       "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH039.1",
-      "prerequisite": "AC9M8A02.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH039.1",
-      "prerequisite": "AC9M7A03.1",
       "kind": "suggested"
     },
     {
@@ -6612,13 +4491,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH039.2",
-      "prerequisite": "ACSCH039.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH040.1",
-      "prerequisite": "ACSCH039.2",
+      "prerequisite": "ACSCH008.1",
       "kind": "suggested"
     },
     {
@@ -6627,32 +4501,22 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH041.2",
+      "goal": "ACSCH042.1",
       "prerequisite": "ACSCH041.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH042.1",
-      "prerequisite": "ACSCH041.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH042.1",
       "prerequisite": "AC9M9A03.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH042.2",
+      "goal": "ACSCH043.1",
       "prerequisite": "ACSCH042.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH043.1",
-      "prerequisite": "ACSCH042.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH043.1",
       "prerequisite": "AC9M8A02.2",
       "kind": "suggested"
     },
@@ -6662,32 +4526,17 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH043.1",
-      "prerequisite": "AC9M9A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH043.2",
+      "goal": "ACSCH044.1",
       "prerequisite": "ACSCH043.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH044.1",
-      "prerequisite": "ACSCH043.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH044.2",
+      "goal": "ACSCH045.1",
       "prerequisite": "ACSCH044.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH045.1",
-      "prerequisite": "ACSCH044.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH045.1",
       "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
     },
@@ -6697,43 +4546,18 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH045.1",
-      "prerequisite": "AC9M8A02.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH045.1",
-      "prerequisite": "AC9M7A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH045.2",
+      "goal": "ACSCH046.1",
       "prerequisite": "ACSCH045.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH046.1",
-      "prerequisite": "ACSCH045.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH046.1",
       "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH046.1",
       "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH046.1",
-      "prerequisite": "AC9M8A02.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH046.1",
-      "prerequisite": "AC9M7A03.1",
       "kind": "suggested"
     },
     {
@@ -6742,18 +4566,13 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH046.2",
+      "goal": "ACSCH047.1",
       "prerequisite": "ACSCH046.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH047.1",
-      "prerequisite": "ACSCH046.2",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH048.1",
-      "prerequisite": "ACSCH047.1",
+      "prerequisite": "ACSCH015.1",
       "kind": "suggested"
     },
     {
@@ -6798,7 +4617,7 @@
     },
     {
       "goal": "ACSCH055.1",
-      "prerequisite": "ACSCH054.1",
+      "prerequisite": "ACSCH026.1",
       "kind": "suggested"
     },
     {
@@ -6812,13 +4631,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH055.2",
-      "prerequisite": "ACSCH055.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH056.1",
-      "prerequisite": "ACSCH055.2",
+      "prerequisite": "ACSCH039.1",
       "kind": "suggested"
     },
     {
@@ -6832,17 +4646,12 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH056.2",
+      "goal": "ACSCH057.1",
       "prerequisite": "ACSCH056.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH057.1",
-      "prerequisite": "ACSCH056.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH057.1",
       "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
     },
@@ -6852,17 +4661,12 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH057.2",
+      "goal": "ACSCH058.1",
       "prerequisite": "ACSCH057.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH058.1",
-      "prerequisite": "ACSCH057.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH058.1",
       "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
     },
@@ -6872,17 +4676,12 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH058.2",
+      "goal": "ACSCH059.1",
       "prerequisite": "ACSCH058.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH059.1",
-      "prerequisite": "ACSCH058.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH059.1",
       "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
     },
@@ -6892,28 +4691,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH059.1",
-      "prerequisite": "AC9M10M03.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH059.1",
-      "prerequisite": "AC9M8M06.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH059.2",
-      "prerequisite": "ACSCH059.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH059.3",
-      "prerequisite": "ACSCH059.2",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH060.1",
-      "prerequisite": "ACSCH059.3",
+      "prerequisite": "ACSCH036.1",
       "kind": "suggested"
     },
     {
@@ -6927,17 +4706,12 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH060.2",
+      "goal": "ACSCH061.1",
       "prerequisite": "ACSCH060.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH061.1",
-      "prerequisite": "ACSCH060.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH061.1",
       "prerequisite": "AC9M8A02.2",
       "kind": "suggested"
     },
@@ -6947,13 +4721,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH061.2",
-      "prerequisite": "ACSCH061.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH062.1",
-      "prerequisite": "ACSCH061.2",
+      "prerequisite": "ACSCH059.1",
       "kind": "suggested"
     },
     {
@@ -6967,13 +4736,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH062.2",
-      "prerequisite": "ACSCH062.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH063.1",
-      "prerequisite": "ACSCH062.2",
+      "prerequisite": "ACSCH055.1",
       "kind": "suggested"
     },
     {
@@ -6992,51 +4756,31 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH063.2",
+      "goal": "ACSCH064.1",
+      "prerequisite": "ACSCH017.1",
+      "kind": "suggested"
+    },
+    {
+      "goal": "ACSCH065.1",
       "prerequisite": "ACSCH063.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH063.3",
-      "prerequisite": "ACSCH063.2",
+      "goal": "ACSCH065.1",
+      "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH064.1",
-      "prerequisite": "ACSCH063.3",
+      "goal": "ACSCH065.1",
+      "prerequisite": "AC9M7N06.4",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH064.2",
+      "goal": "ACSCH066.1",
       "prerequisite": "ACSCH064.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH065.1",
-      "prerequisite": "ACSCH064.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH065.1",
-      "prerequisite": "AC9M7N08.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH065.1",
-      "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH065.2",
-      "prerequisite": "ACSCH065.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH066.1",
-      "prerequisite": "ACSCH065.2",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH066.1",
       "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
@@ -7044,26 +4788,16 @@
     {
       "goal": "ACSCH066.1",
       "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH066.2",
-      "prerequisite": "ACSCH066.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH067.1",
-      "prerequisite": "ACSCH066.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH067.2",
-      "prerequisite": "ACSCH067.1",
+      "prerequisite": "ACSCH066.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH068.1",
-      "prerequisite": "ACSCH067.2",
+      "prerequisite": "ACSCH023.1",
       "kind": "suggested"
     },
     {
@@ -7072,78 +4806,53 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH068.2",
+      "goal": "ACSCH069.1",
       "prerequisite": "ACSCH068.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH069.1",
-      "prerequisite": "ACSCH068.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH069.1",
       "prerequisite": "AC9M9A03.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH069.2",
+      "goal": "ACSCH070.1",
+      "prerequisite": "ACSCH065.1",
+      "kind": "suggested"
+    },
+    {
+      "goal": "ACSCH070.1",
+      "prerequisite": "AC9M7N08.2",
+      "kind": "suggested"
+    },
+    {
+      "goal": "ACSCH070.1",
+      "prerequisite": "AC9M7N06.4",
+      "kind": "suggested"
+    },
+    {
+      "goal": "ACSCH071.1",
       "prerequisite": "ACSCH069.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH070.1",
-      "prerequisite": "ACSCH069.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH070.1",
-      "prerequisite": "AC9M7N08.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH070.1",
-      "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH070.1",
-      "prerequisite": "AC9M9A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH070.2",
-      "prerequisite": "ACSCH070.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH071.1",
-      "prerequisite": "ACSCH070.2",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH071.1",
       "prerequisite": "AC9M9A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH071.2",
-      "prerequisite": "ACSCH071.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH072.1",
-      "prerequisite": "ACSCH071.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH072.2",
-      "prerequisite": "ACSCH072.1",
+      "prerequisite": "ACSCH071.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH073.1",
-      "prerequisite": "ACSCH072.2",
+      "prerequisite": "AC9S10U07.4",
+      "kind": "suggested"
+    },
+    {
+      "goal": "ACSCH073.1",
+      "prerequisite": "AC9S10U06.4",
       "kind": "suggested"
     },
     {
@@ -7157,18 +4866,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH073.1",
-      "prerequisite": "AC9M9A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH073.2",
-      "prerequisite": "ACSCH073.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH074.1",
-      "prerequisite": "ACSCH040.1",
+      "prerequisite": "ACSCH047.1",
       "kind": "suggested"
     },
     {
@@ -7177,27 +4876,17 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH075.2",
+      "goal": "ACSCH076.1",
       "prerequisite": "ACSCH075.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH076.1",
-      "prerequisite": "ACSCH075.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH076.2",
+      "goal": "ACSCH077.1",
       "prerequisite": "ACSCH076.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH077.1",
-      "prerequisite": "ACSCH076.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH077.1",
       "prerequisite": "AC9M8A02.2",
       "kind": "suggested"
     },
@@ -7207,32 +4896,17 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH077.1",
-      "prerequisite": "AC9M9A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH077.2",
+      "goal": "ACSCH078.1",
       "prerequisite": "ACSCH077.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH078.1",
-      "prerequisite": "ACSCH077.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH078.2",
+      "goal": "ACSCH079.1",
       "prerequisite": "ACSCH078.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH079.1",
-      "prerequisite": "ACSCH078.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH079.1",
       "prerequisite": "AC9M8A02.2",
       "kind": "suggested"
     },
@@ -7242,13 +4916,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH079.2",
-      "prerequisite": "ACSCH079.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH080.1",
-      "prerequisite": "ACSCH079.2",
+      "prerequisite": "ACSCH079.1",
       "kind": "suggested"
     },
     {
@@ -7262,28 +4931,13 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH080.1",
-      "prerequisite": "AC9M8A02.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH080.1",
-      "prerequisite": "AC9M7A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH080.2",
+      "goal": "ACSCH081.1",
       "prerequisite": "ACSCH080.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH081.1",
-      "prerequisite": "ACSCH080.2",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH082.1",
-      "prerequisite": "ACSCH081.1",
+      "prerequisite": "ACSCH054.1",
       "kind": "suggested"
     },
     {
@@ -7294,11 +4948,6 @@
     {
       "goal": "ACSCH082.1",
       "prerequisite": "ACMMM152.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH082.1",
-      "prerequisite": "ACMMM159.1",
       "kind": "suggested"
     },
     {
@@ -7343,27 +4992,17 @@
     },
     {
       "goal": "ACSCH089.1",
-      "prerequisite": "ACSCH088.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH089.2",
-      "prerequisite": "ACSCH089.1",
+      "prerequisite": "ACSCH061.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH090.1",
-      "prerequisite": "ACSCH089.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH090.2",
-      "prerequisite": "ACSCH090.1",
+      "prerequisite": "ACSCH089.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH091.1",
-      "prerequisite": "ACSCH090.2",
+      "prerequisite": "AC9S10U07.4",
       "kind": "suggested"
     },
     {
@@ -7377,37 +5016,22 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH091.2",
-      "prerequisite": "ACSCH091.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH092.1",
-      "prerequisite": "ACSCH091.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH092.2",
-      "prerequisite": "ACSCH092.1",
+      "prerequisite": "ACSCH072.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH093.1",
-      "prerequisite": "ACSCH092.2",
+      "prerequisite": "ACSCH091.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH093.2",
+      "goal": "ACSCH094.1",
       "prerequisite": "ACSCH093.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH094.1",
-      "prerequisite": "ACSCH093.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH094.1",
       "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
     },
@@ -7417,17 +5041,12 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH094.2",
+      "goal": "ACSCH095.1",
       "prerequisite": "ACSCH094.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH095.1",
-      "prerequisite": "ACSCH094.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH095.1",
       "prerequisite": "AC9M7N08.2",
       "kind": "suggested"
     },
@@ -7437,13 +5056,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH095.2",
-      "prerequisite": "ACSCH095.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH096.1",
-      "prerequisite": "ACSCH095.2",
+      "prerequisite": "ACSCH095.1",
       "kind": "suggested"
     },
     {
@@ -7452,13 +5066,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH096.2",
-      "prerequisite": "ACSCH096.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH097.1",
-      "prerequisite": "ACSCH096.2",
+      "prerequisite": "ACSCH067.1",
       "kind": "suggested"
     },
     {
@@ -7472,17 +5081,12 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH097.2",
+      "goal": "ACSCH098.1",
       "prerequisite": "ACSCH097.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH098.1",
-      "prerequisite": "ACSCH097.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH098.1",
       "prerequisite": "AC9M8A02.2",
       "kind": "suggested"
     },
@@ -7492,17 +5096,12 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH098.2",
+      "goal": "ACSCH099.1",
       "prerequisite": "ACSCH098.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH099.1",
-      "prerequisite": "ACSCH098.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH099.1",
       "prerequisite": "AC9M8A02.2",
       "kind": "suggested"
     },
@@ -7512,13 +5111,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH099.2",
-      "prerequisite": "ACSCH099.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH100.1",
-      "prerequisite": "ACSCH099.2",
+      "prerequisite": "ACSCH099.1",
       "kind": "suggested"
     },
     {
@@ -7529,16 +5123,6 @@
     {
       "goal": "ACSCH100.1",
       "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH100.1",
-      "prerequisite": "AC9M8A02.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH100.1",
-      "prerequisite": "AC9M7A03.1",
       "kind": "suggested"
     },
     {
@@ -7547,23 +5131,13 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH100.2",
+      "goal": "ACSCH101.1",
       "prerequisite": "ACSCH100.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH101.1",
-      "prerequisite": "ACSCH100.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH101.2",
-      "prerequisite": "ACSCH101.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH102.1",
-      "prerequisite": "ACSCH101.2",
+      "prerequisite": "ACSCH101.1",
       "kind": "suggested"
     },
     {
@@ -7577,23 +5151,13 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH102.2",
-      "prerequisite": "ACSCH102.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH103.1",
-      "prerequisite": "ACSCH102.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH103.2",
-      "prerequisite": "ACSCH103.1",
+      "prerequisite": "ACSCH073.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH104.1",
-      "prerequisite": "ACSCH103.2",
+      "prerequisite": "ACSCH103.1",
       "kind": "suggested"
     },
     {
@@ -7607,13 +5171,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH104.2",
-      "prerequisite": "ACSCH104.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH105.1",
-      "prerequisite": "ACSCH104.2",
+      "prerequisite": "ACSCH030.1",
       "kind": "suggested"
     },
     {
@@ -7627,33 +5186,18 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH105.2",
-      "prerequisite": "ACSCH105.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH106.1",
-      "prerequisite": "ACSCH105.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH106.2",
-      "prerequisite": "ACSCH106.1",
+      "prerequisite": "ACSCH104.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH107.1",
-      "prerequisite": "ACSCH106.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH107.2",
-      "prerequisite": "ACSCH107.1",
+      "prerequisite": "ACSCH106.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH108.1",
-      "prerequisite": "ACSCH107.2",
+      "prerequisite": "ACSCH107.1",
       "kind": "suggested"
     },
     {
@@ -7667,13 +5211,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH108.2",
-      "prerequisite": "ACSCH108.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH109.1",
-      "prerequisite": "ACSCH108.2",
+      "prerequisite": "ACSCH092.1",
       "kind": "suggested"
     },
     {
@@ -7687,13 +5226,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH109.2",
-      "prerequisite": "ACSCH109.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH110.1",
-      "prerequisite": "ACSCH109.2",
+      "prerequisite": "ACSCH090.1",
       "kind": "suggested"
     },
     {
@@ -7707,23 +5241,13 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH110.2",
-      "prerequisite": "ACSCH110.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH111.1",
-      "prerequisite": "ACSCH110.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH111.2",
-      "prerequisite": "ACSCH111.1",
+      "prerequisite": "ACSCH108.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH112.1",
-      "prerequisite": "ACSCH111.2",
+      "prerequisite": "ACSCH081.1",
       "kind": "suggested"
     },
     {
@@ -7732,27 +5256,17 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH113.2",
+      "goal": "ACSCH114.1",
       "prerequisite": "ACSCH113.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH114.1",
-      "prerequisite": "ACSCH113.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH114.2",
+      "goal": "ACSCH115.1",
       "prerequisite": "ACSCH114.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH115.1",
-      "prerequisite": "ACSCH114.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH115.1",
       "prerequisite": "AC9M8A02.2",
       "kind": "suggested"
     },
@@ -7762,32 +5276,17 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH115.1",
-      "prerequisite": "AC9M9A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH115.2",
+      "goal": "ACSCH116.1",
       "prerequisite": "ACSCH115.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH116.1",
-      "prerequisite": "ACSCH115.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH116.2",
+      "goal": "ACSCH117.1",
       "prerequisite": "ACSCH116.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH117.1",
-      "prerequisite": "ACSCH116.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH117.1",
       "prerequisite": "AC9M8A02.2",
       "kind": "suggested"
     },
@@ -7797,18 +5296,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH117.1",
-      "prerequisite": "AC9M9A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH117.2",
-      "prerequisite": "ACSCH117.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH118.1",
-      "prerequisite": "ACSCH117.2",
+      "prerequisite": "ACSCH117.1",
       "kind": "suggested"
     },
     {
@@ -7822,28 +5311,13 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH118.1",
-      "prerequisite": "AC9M8A02.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH118.1",
-      "prerequisite": "AC9M7A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH118.2",
+      "goal": "ACSCH119.1",
       "prerequisite": "ACSCH118.1",
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH119.1",
-      "prerequisite": "ACSCH118.2",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH120.1",
-      "prerequisite": "ACSCH119.1",
+      "prerequisite": "ACSCH088.1",
       "kind": "suggested"
     },
     {
@@ -7854,11 +5328,6 @@
     {
       "goal": "ACSCH120.1",
       "prerequisite": "ACMMM152.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH120.1",
-      "prerequisite": "ACMMM159.1",
       "kind": "suggested"
     },
     {
@@ -7903,7 +5372,7 @@
     },
     {
       "goal": "ACSCH127.1",
-      "prerequisite": "ACSCH126.1",
+      "prerequisite": "ACSCH102.1",
       "kind": "suggested"
     },
     {
@@ -7914,36 +5383,21 @@
     {
       "goal": "ACSCH127.1",
       "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH127.2",
-      "prerequisite": "ACSCH127.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH128.1",
-      "prerequisite": "ACSCH127.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH128.2",
-      "prerequisite": "ACSCH128.1",
+      "prerequisite": "ACSCH127.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH129.1",
-      "prerequisite": "ACSCH128.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH129.2",
-      "prerequisite": "ACSCH129.1",
+      "prerequisite": "ACSCH109.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH130.1",
-      "prerequisite": "ACSCH129.2",
+      "prerequisite": "ACSCH062.1",
       "kind": "suggested"
     },
     {
@@ -7957,43 +5411,18 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH130.1",
-      "prerequisite": "AC9M9A03.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH130.1",
-      "prerequisite": "ACMMM152.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH130.2",
-      "prerequisite": "ACSCH130.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH131.1",
-      "prerequisite": "ACSCH130.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH131.2",
-      "prerequisite": "ACSCH131.1",
+      "prerequisite": "ACSCH038.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH132.1",
-      "prerequisite": "ACSCH131.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH132.2",
-      "prerequisite": "ACSCH132.1",
+      "prerequisite": "ACSCH110.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH133.1",
-      "prerequisite": "ACSCH132.2",
+      "prerequisite": "ACSCH130.1",
       "kind": "suggested"
     },
     {
@@ -8007,13 +5436,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH133.2",
-      "prerequisite": "ACSCH133.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH134.1",
-      "prerequisite": "ACSCH133.2",
+      "prerequisite": "ACSCH133.1",
       "kind": "suggested"
     },
     {
@@ -8024,16 +5448,6 @@
     {
       "goal": "ACSCH134.1",
       "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH134.1",
-      "prerequisite": "AC9M8A02.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH134.1",
-      "prerequisite": "AC9M7A03.1",
       "kind": "suggested"
     },
     {
@@ -8042,13 +5456,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH134.2",
-      "prerequisite": "ACSCH134.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH135.1",
-      "prerequisite": "ACSCH134.2",
+      "prerequisite": "ACSCH132.1",
       "kind": "suggested"
     },
     {
@@ -8062,13 +5471,8 @@
       "kind": "suggested"
     },
     {
-      "goal": "ACSCH135.2",
-      "prerequisite": "ACSCH135.1",
-      "kind": "suggested"
-    },
-    {
       "goal": "ACSCH136.1",
-      "prerequisite": "ACSCH135.2",
+      "prerequisite": "ACSCH134.1",
       "kind": "suggested"
     },
     {
@@ -8079,26 +5483,16 @@
     {
       "goal": "ACSCH136.1",
       "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH136.2",
-      "prerequisite": "ACSCH136.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH137.1",
-      "prerequisite": "ACSCH136.2",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH137.2",
-      "prerequisite": "ACSCH137.1",
+      "prerequisite": "ACSCH111.1",
       "kind": "suggested"
     },
     {
       "goal": "ACSCH138.1",
-      "prerequisite": "ACSCH137.2",
+      "prerequisite": "ACSCH136.1",
       "kind": "suggested"
     },
     {
@@ -8109,16 +5503,6 @@
     {
       "goal": "ACSCH138.1",
       "prerequisite": "AC9M7N06.4",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH138.2",
-      "prerequisite": "ACSCH138.1",
-      "kind": "suggested"
-    },
-    {
-      "goal": "ACSCH138.3",
-      "prerequisite": "ACSCH138.2",
       "kind": "suggested"
     },
     {
