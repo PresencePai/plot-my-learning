@@ -300,12 +300,16 @@ STAGE_CSS = """
 
 def patch_parts_stem(js):
     js = js.replace(
+        "Plot My Learning 6.8 Public Edition",
+        "Plot My Learning 7.0 Public Edition",
+    )
+    js = js.replace(
         "Suggested paths use topic relationships and school levels.",
-        "Mathematics, Physics and Chemistry use atomic skills from Foundation to Year 12. Physics and Chemistry paths include the Mathematics skills they need. Other subjects keep the v6.8 topics.",
+        "Mathematics, Physics and Chemistry use atomic skills from Foundation to Year 12. Physics and Chemistry paths include the Mathematics skills they need. Other subjects keep the Foundation to Year 10 topics.",
     )
     return js.replace(
         'Foundation to Year 10.',
-        'Foundation to Year 10, with Mathematics, Physics and Chemistry extended through Year 12 in this preview.',
+        'Foundation to Year 10, with Mathematics, Physics and Chemistry extended through Year 12.',
     )
 
 

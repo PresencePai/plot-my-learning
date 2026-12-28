@@ -6,34 +6,42 @@ Choose your child's current level and what they'd like to learn. Plot My Learnin
 
 **Free. Offline. No account required.**
 
-![Plot My Learning home page](docs/screenshots/home.png)
+![Plot My Learning 7.0 home page with the central globe and Mathematics, Physics and Chemistry satellite planets](docs/screenshots/home.png)
 
-You can save the suggested path as a Word or PDF file.
+You can save the suggested path as a Word, PDF, HTML or Markdown file.
 
-![A suggested learning path for electrical circuits, starting from Year 2](docs/screenshots/learning-path.png)
+![A clean serpentine learning path with numbered steps and collapsible year stages](docs/screenshots/learning-path.png)
 
-- 2,445 topics from the **Australian Curriculum, Version 9.0, Foundation to Year 10**
-- Search using everyday language, such as “adding fractions” or “water cycle”, even with minor spelling mistakes
-- A rotating 3D map of topics, coloured by subject
-- Save a path as **Word** or **PDF**
-- Works **completely offline**. No account, no sign-in, no payment, no tracking. Your learning data stays on your device. Feedback is only sent if you choose to send it.
+**Plot My Learning 7.0** covers:
+
+- Foundation to Year 10 across all Australian Curriculum Version 9.0 subjects
+- Foundation through Year 12 for Mathematics, Physics and Chemistry, using ACARA Senior Secondary v8.3
+- A 3D map with Mathematics, Physics and Chemistry satellite planets orbiting the central globe
+- A clean serpentine learning-path view, with a hover card that stays open while you move onto it and a click that pins the card
+- A collapsible year and stage path list, with skill steps shown without syllabus-code clutter
+- **Save path** export as Word `.docx`, PDF `.pdf`, HTML `.html` and Markdown `.md`, ready to paste into an AI assistant
+
+Search uses everyday language, such as “adding fractions” or “water cycle”, even with minor spelling mistakes. The app works **completely offline**. No account, no sign-in, no payment, no tracking. Your learning data stays on your device. Feedback is only sent if you choose to send it.
+
+The online version is at [https://presence.presencepai.workers.dev/tools/plot-my-learning/app/](https://presence.presencepai.workers.dev/tools/plot-my-learning/app/).
 
 ## Download and use in 3 steps
 
-1. **Download.** Open the [Releases](../../releases) page and download `PlotMyLearning-6.8-Public.html` (or the `.zip`, then unzip it).
+1. **Download.** Open the [Releases](../../releases) page and download `PlotMyLearning-7.0-Public.html` (or `PlotMyLearning-7.0-Public.zip`, then unzip it).
 2. **Double-click the file.**
    - **Windows:** it opens in Edge, Chrome or Firefox.
    - **Mac:** it opens in Safari or Chrome. If it opens in another app, right-click the file, choose **Open With**, then **Safari**.
-3. **Use it.** Pick a level, type what your child wants to learn, choose a topic, and look at the suggested steps. Use **Save path** to download the path as Word or PDF.
+3. **Use it.** Pick a level, type what your child wants to learn, choose a topic, and look at the suggested steps. Use **Save path** to download the path as Word, PDF, HTML or Markdown.
 
-The file is about 5 MB. After downloading, it does not need the internet.
+The file is about 6 MB. After downloading, it does not need the internet.
 
 ## Good to know
 
-- **Foundation to Year 10 only.** Senior years (11–12) are not included.
+- **Foundation to Year 10** is included for every Australian Curriculum Version 9.0 subject. **Mathematics, Physics and Chemistry** continue through Year 12.
 - **Not official.** Plot My Learning is not made, checked or endorsed by ACARA or any education authority.
 - **Paths are suggestions.** Most links between topics were generated from school level and subject similarity and have not been checked one by one by a teacher. Adapt the suggested path to your child's needs.
 - A grade is only a starting estimate. It never stops you choosing a harder goal.
+- Saved paths keep the ACARA attribution footer. Syllabus codes are kept inside the app data and are not shown on the path steps.
 
 ## Send feedback
 
@@ -50,30 +58,22 @@ Want to help improve it? See [CONTRIBUTING.md](CONTRIBUTING.md).
 You need Python 3 and Node.js. No packages to install.
 
 ```sh
-python3 tools/build.py            # builds release/PlotMyLearning-6.8-Public.html
-sh tests/run-all.sh               # builds into a temporary folder and runs all offline tests
-python3 tests/browser_test.py release/PlotMyLearning-6.8-Public.html    # optional, needs Playwright
-python3 tests/feedback_test.py release/PlotMyLearning-6.8-Public.html   # optional, needs Playwright
+python3 tools/compile_math_skills.py
+python3 tools/compile_stem_skills.py
+python3 tools/build_stem_preview.py   # builds preview/PlotMyLearning-stem-planets-preview.html
+sh tests/run-all.sh                   # builds, then runs the offline tests
 ```
+
+`tools/build.py` still builds the earlier Foundation to Year 10 file `release/PlotMyLearning-6.8-Public.html`. The 7.0 public download is the STEM planets file built by `tools/build_stem_preview.py`.
 
 - `src/` — the app (HTML, CSS and JavaScript).
-- `data/curriculum.sql` — all curriculum data as plain SQL text.
-- `data/math_skills.json` — Mathematics atomic skills and the rebuilt prerequisite graph (preview only).
-- `tools/` — build script, route reference (`route.py`) and link builders (`link.py`, `map.py`).
-- `data/acara_senior_math.json` — senior ACARA Mathematics codes and official descriptions used by the Year 11–12 preview.
-- `preview/PlotMyLearning-math-skills-preview.html` — offline preview that keeps the other 7 subjects and uses the Foundation to Year 12 Mathematics skills.
+- `data/curriculum.sql` — Foundation to Year 10 curriculum data as plain SQL text.
+- `data/math_skills.json`, `data/physics_skills.json`, `data/chemistry_skills.json`, `data/stem_skills.json` — K–12 Mathematics, Physics and Chemistry atomic skills and prerequisite links.
+- `data/acara_senior_math.json` and `data/acara_senior_physics_chem.json` — senior ACARA codes and official descriptions.
+- `preview/PlotMyLearning-stem-planets-preview.html` — the offline 7.0 app.
+- `tools/` — build scripts, route reference (`route.py`) and link builders (`link.py`, `map.py`).
 - `tests/` — offline tests.
 - `docs/screenshots/` — screenshots used in this README.
-
-Rebuild the Mathematics preview:
-
-```sh
-python3 tools/extract_senior_math.py
-python3 tools/compile_math_skills.py
-python3 tests/verify_math_graph.py
-python3 tools/build_math_preview.py
-python3 tools/write_math_report.py
-```
 
 ## Licence
 

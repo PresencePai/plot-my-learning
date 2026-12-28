@@ -1,5 +1,15 @@
 # Changelog
 
+## [7.0.0] - 2026-12-28
+
+- Mathematics, Physics and Chemistry now run from Foundation through Year 12. Foundation to Year 10 still covers every Australian Curriculum Version 9.0 subject. Senior Mathematics, Physics and Chemistry use ACARA Senior Secondary v8.3.
+- Senior descriptions are split into standalone skills with readable ASCII notation and short subject examples. Physics and Chemistry paths include the Mathematics skills they need.
+- The home map is a central globe with Mathematics, Physics and Chemistry satellite planets.
+- The learning path is a clean serpentine track of numbered steps. The path list is grouped into collapsible year and stage sections.
+- The hover card stays open while the pointer moves from a dot onto the card, and a click pins the card open.
+- Path steps no longer show syllabus codes. The ACARA attribution footer remains on saved paths.
+- **Save path** can download Word `.docx`, PDF `.pdf`, HTML `.html` and Markdown `.md`. Each file starts with a short “How to use this file” note so it can be pasted into an AI assistant.
+
 ## [6.8.0] - 2026-12-18
 
 - 3D map: mouse wheel and trackpad now zoom, and the map can be zoomed much further in (up to 24x on the globe, 10x on the learning path). Dragging is gentler when zoomed in, and on the learning path you can drag to move around.
